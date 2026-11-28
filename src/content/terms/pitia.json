@@ -13,7 +13,7 @@
   "complianceNotes": "Build PITIA from the note payment, the tax bill, the insurance binder, mortgage insurance if any, and the HOA invoice. Use that figure for both the ratio and the reserve months.",
   "example": {
     "setting": "Underwriting worksheet, proposed monthly housing expense",
-    "text": "A sample PITIA might be example principal and interest of $1,700, taxes of $350, insurance of $120, and HOA dues of $80, totaling $2,250. That total is the full monthly housing cost used for the debt ratio and for counting months of reserves. Leaving out dues or mortgage insurance understates the ratio. Example figures."
+    "text": "A sample PITIA might be example principal and interest of $1,700, taxes of $350, insurance of $120, and HOA dues of $80, totaling $2,250. That total is the full monthly housing cost used for the debt ratio and for counting months of reserves. Leaving out dues or mortgage insurance understates the ratio. Build PITIA from the note payment, the tax bill, the insurance binder, mortgage insurance if any, and the HOA invoice. Example figures."
   },
   "citations": [
     "fannie-b3-6-03",
@@ -47,7 +47,7 @@
     "complianceNotes": "Arme el PITIA con el pago del pagaré, la factura de impuestos, el comprobante del seguro, el seguro hipotecario si lo hay y la factura de la asociación. Use esa cifra tanto para la relación como para los meses de reservas.",
     "example": {
       "setting": "Hoja de suscripción, gasto mensual de vivienda propuesto",
-      "text": "Un PITIA de muestra puede ser capital e interés de ejemplo de $1,700, impuestos de $350, seguro de $120 y cuotas de la asociación de $80, para un total de $2,250. Ese total es el costo mensual completo de la vivienda que se usa para la relación de deudas y para contar los meses de reservas. Dejar fuera las cuotas o el seguro hipotecario subestima la relación. Cifras de ejemplo."
+      "text": "Un PITIA de muestra puede ser capital e interés de ejemplo de $1,700, impuestos de $350, seguro de $120 y cuotas de la asociación de $80, para un total de $2,250. Ese total es el costo mensual completo de la vivienda que se usa para la relación de deudas y para contar los meses de reservas. Dejar fuera las cuotas o el seguro hipotecario subestima la relación. Arme el PITIA con el pago del pagaré, la factura de impuestos, el comprobante del seguro, el seguro hipotecario si lo hay y la factura de la asociación. Cifras de ejemplo."
     }
   }
 }
