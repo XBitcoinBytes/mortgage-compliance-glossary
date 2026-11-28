@@ -11,7 +11,7 @@
   "complianceNotes": "Tell every borrower to call the settlement agent at a number from the agent's website or from the Closing Disclosure they already trust, before sending money. Do not confirm wires by replying to the email that contained the instructions.",
   "example": {
     "setting": "Wiring instructions for cash to close, verified by a phone call to a known number",
-    "text": "A sample genuine cash to close of $32,000 should be wired only after a call to a number from the agent's website or a Closing Disclosure the borrower already trusts, not a number in a last-minute email that changes the bank. Example figures. Any account number in a training story should be treated as fake."
+    "text": "A sample genuine cash to close of $32,000 should be wired only after a call to a number from the agent's website or a Closing Disclosure the borrower already trusts, not a number in a last-minute email that changes the bank. Do not confirm a wire by replying to the email that contained the instructions. This is a security practice, not a TRID rule. Example figures. Any account number in a training story should be treated as fake."
   },
   "citations": [
     "practice-cfpb",
@@ -36,7 +36,7 @@
     "complianceNotes": "Dígale a cada prestatario que llame al agente de liquidación a un número del sitio del agente o de la Divulgación del cierre en la que ya confía, antes de enviar dinero. No confirme transferencias respondiendo al correo que contenía las instrucciones.",
     "example": {
       "setting": "Instrucciones de transferencia del efectivo para el cierre, verificadas por una llamada a un número conocido",
-      "text": "Un efectivo para el cierre genuino de muestra de $32,000 debe transferirse solo después de una llamada a un número del sitio del agente o de una Divulgación del cierre en la que el prestatario ya confía, no a un número de un correo de último minuto que cambia el banco. Cifras de ejemplo. Cualquier número de cuenta en una historia de capacitación debe tratarse como falso."
+      "text": "Un efectivo para el cierre genuino de muestra de $32,000 debe transferirse solo después de una llamada a un número del sitio del agente o de una Divulgación del cierre en la que el prestatario ya confía, no a un número de un correo de último minuto que cambia el banco. No confirme una transferencia respondiendo al correo que contenía las instrucciones. Es una práctica de seguridad, no una regla de TRID. Cifras de ejemplo. Cualquier número de cuenta en una historia de capacitación debe tratarse como falso."
     }
   }
 }
