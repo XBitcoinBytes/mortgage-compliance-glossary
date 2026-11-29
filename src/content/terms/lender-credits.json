@@ -1,7 +1,9 @@
 {
   "slug": "lender-credits",
   "term": "Lender credits",
-  "aliases": [],
+  "aliases": [
+    "lender credit"
+  ],
   "category": "origination",
   "definition": "Lender credits are amounts the creditor contributes toward your closing costs. A common reason is that you accepted a higher interest rate. A credit reduces what you bring to closing. It is not a gift and it is not the same thing as the originator's paycheck.",
   "details": "12 CFR 1026.37 and 12 CFR 1026.38 prescribe where lender credits appear on the Loan Estimate and Closing Disclosure. A specific credit for a specific fee and a general credit are disclosed differently. Credits interact with tolerance cures: a general credit can be part of how the creditor makes the consumer whole if a charge increased too much. Lowering a credit can be an increase in the consumer's cost.",

@@ -1,7 +1,10 @@
 {
   "slug": "fully-indexed-rate",
   "term": "Fully indexed rate",
-  "aliases": [],
+  "aliases": [
+    "fully-indexed rate",
+    "fully indexed interest rate"
+  ],
   "category": "loan-programs",
   "definition": "The fully indexed rate is the index plus the ARM margin, before caps and before any discounted start rate. It is a way to see the rate the loan points toward. It is not always the rate used to qualify the borrower, and it is not always the rate charged in year one.",
   "details": "Fannie Mae B3-6-04 states which rate is used to qualify an ARM. Do not assume every ARM is qualified at the fully indexed rate. Ability to repay under 12 CFR 1026.43 has its own payment rule for covered loans. The adjustment notice estimates the upcoming rate, which may be the fully indexed rate limited by a cap.",

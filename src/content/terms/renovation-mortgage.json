@@ -1,7 +1,12 @@
 {
   "slug": "renovation-mortgage",
   "term": "Renovation mortgage",
-  "aliases": [],
+  "aliases": [
+    "rehab loan",
+    "renovation loan",
+    "rehabilitation mortgage",
+    "HomeStyle renovation"
+  ],
   "category": "loan-programs",
   "definition": "A renovation mortgage finances the home and the repairs in one loan. FHA's version is the 203(k). Fannie Mae's version includes HomeStyle. The eligible repairs, the inspections, and the holdback are different. Do not mix the programs.",
   "details": "Use HUD 4000.1 for an FHA 203(k) and the Fannie Mae Selling Guide for a HomeStyle renovation. The as-completed value is often what the loan-to-value uses, subject to the guide. Repair funds are disbursed as work is done. They are not given to the borrower as unrestricted cash.",

@@ -1,7 +1,11 @@
 {
   "slug": "prorations",
   "term": "Prorations",
-  "aliases": [],
+  "aliases": [
+    "prorated items",
+    "tax prorations",
+    "proration"
+  ],
   "category": "closing",
   "definition": "Prorations divide taxes, association dues, or rents between the buyer and the seller for the part of the period each one owns the property. They are contract and local-custom items. They change cash to close. They are not a TRID tolerance category by that name.",
   "details": "12 CFR 1026.38 shows prorations in the summaries of transactions. A tax proration can be a credit to the buyer or to the seller depending on whether the tax was already paid. The annual escrow deposit in Section G is a different collection. Do not count the same tax both as a proration and as an extra prepaid without looking at the bills.",

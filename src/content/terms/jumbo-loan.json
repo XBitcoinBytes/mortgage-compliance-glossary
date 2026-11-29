@@ -1,7 +1,10 @@
 {
   "slug": "jumbo-loan",
   "term": "Jumbo loan",
-  "aliases": [],
+  "aliases": [
+    "jumbo mortgage",
+    "jumbo"
+  ],
   "category": "loan-programs",
   "definition": "A jumbo loan is larger than the conforming limit for the county. Fannie Mae and Freddie Mac do not buy it under standard conforming guidelines. A bank or private investor sets the rules. There is no single federal jumbo regulation. Ability to repay still applies.",
   "details": "The line between jumbo and conforming is the current FHFA limit, including the high-cost limit if the county has one. Jumbo underwriting often wants more reserves and a larger down payment, but those numbers are investor overlays, not statutes. A qualified-mortgage test under 12 CFR 1026.43 is separate from the conforming limit. The higher-priced mortgage spread for jumbo first liens is in 12 CFR 1026.35 and should be confirmed in the current text.",

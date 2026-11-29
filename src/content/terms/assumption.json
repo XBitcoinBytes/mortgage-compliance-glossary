@@ -1,7 +1,10 @@
 {
   "slug": "assumption",
   "term": "Assumption",
-  "aliases": [],
+  "aliases": [
+    "loan assumption",
+    "mortgage assumption"
+  ],
   "category": "closing",
   "definition": "An assumption is a later buyer's taking over your loan, usually with the lender's approval. The Loan Estimate and Closing Disclosure say whether the loan can be assumed. Many FHA and VA loans can be assumed with approval. Many conventional loans cannot, because of a due-on-sale clause.",
   "details": "12 CFR 1026.37 requires the assumption disclosure. FHA assumption rules are in HUD 4000.1, and VA rules are in the VA handbook. Credit approval is still required. An assumable loan is not a loan a buyer can take over in secret. The seller may remain liable until the agency or the lender releases them.",

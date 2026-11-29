@@ -1,7 +1,10 @@
 {
   "slug": "foreclosure-seasoning",
   "term": "Foreclosure seasoning",
-  "aliases": [],
+  "aliases": [
+    "foreclosure waiting period",
+    "seasoning after foreclosure"
+  ],
   "category": "underwriting",
   "definition": "Foreclosure seasoning is the waiting period after a foreclosure, and often after a deed in lieu or a short sale, before a new agency mortgage. The events are not identical, and the guide may assign them different periods. Extenuating circumstances, when the guide defines them, can shorten a period.",
   "details": "Fannie Mae B3-5.3-07 is the conventional reference. FHA, VA, and USDA handbooks have their own waiting periods and their own definitions of the completion date. A foreclosure inside a bankruptcy can be governed by the longer applicable period. Do not collapse every loss of a home into a single seven-year story.",

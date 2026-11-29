@@ -1,7 +1,12 @@
 {
   "slug": "appraisal-delivery",
   "term": "Appraisal delivery",
-  "aliases": [],
+  "aliases": [
+    "copy of appraisal",
+    "appraisal copy",
+    "ECOA valuation",
+    "valuation delivery"
+  ],
   "category": "compliance",
   "definition": "The creditor must give the applicant a copy of appraisals and other written valuations. The deadline is promptly upon completion, or three business days before consummation, whichever is earlier. The applicant may waive the timing, but must still receive the copy at or before consummation.",
   "details": "12 CFR 1002.14 is the rule. It applies whether the loan is approved or denied. Promptly upon completion is its own branch. Waiting until three days before closing when the appraisal was finished weeks earlier can miss the rule. A waiver must be obtained as the section allows. Electronic delivery still needs the E-SIGN consent if it replaces a written copy.",

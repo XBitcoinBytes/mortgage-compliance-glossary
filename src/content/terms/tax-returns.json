@@ -1,7 +1,12 @@
 {
   "slug": "tax-returns",
   "term": "Tax returns",
-  "aliases": [],
+  "aliases": [
+    "tax return",
+    "income tax returns",
+    "1040s",
+    "Form 1040"
+  ],
   "category": "underwriting",
   "definition": "Tax returns are the returns you file with the IRS, usually Form 1040 and its schedules. Lenders ask for them when income is not a simple wage, including self-employment, rental income, and some commission income.",
   "details": "Fannie Mae B3-3.1-02 covers tax returns and transcripts. Section B3-3.5 covers self-employment. The guide states how many years are needed and when a transcript must confirm the return. Personal returns are not business returns. A Schedule C or a K-1 may also be required. Do not describe a two-year history as a statute. It is a guide standard with exceptions the section spells out.",

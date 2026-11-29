@@ -1,7 +1,11 @@
 {
   "slug": "state-licensing",
   "term": "State mortgage licensing",
-  "aliases": [],
+  "aliases": [
+    "state MLO license",
+    "state mortgage license",
+    "mortgage originator license"
+  ],
   "category": "compliance",
   "definition": "State mortgage licensing is the state statute that sits on top of the SAFE Act. It decides who in that state must hold a license, what bond or net worth the state requires, and which activities need authority. Those bond and net-worth amounts are state law. Do not quote one national bond amount.",
   "details": "12 USC 5104 and Regulation H, 12 CFR 1008, are the federal floor. The state regulator issues the license through NMLS. Depository institutions and their registered originators follow Regulation G instead of a state license in the situations the SAFE Act describes. Working in a state without authority, even for one loan, is a licensing problem.",

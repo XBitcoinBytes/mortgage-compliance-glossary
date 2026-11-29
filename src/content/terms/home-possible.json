@@ -1,7 +1,9 @@
 {
   "slug": "home-possible",
   "term": "Home Possible",
-  "aliases": [],
+  "aliases": [
+    "Freddie Mac Home Possible"
+  ],
   "category": "loan-programs",
   "definition": "Home Possible is Freddie Mac's affordable conventional mortgage. Like HomeReady, it is aimed at borrowers within an income limit and can offer a low down payment. The income-limit percentage is in the Freddie Mac Guide and can change. It is not an FHA loan and not a Fannie Mae HomeReady loan.",
   "details": "The Seller/Servicer Guide states the income test, the property types, and the underwriting, including Loan Product Advisor feedback. Education requirements, if any, are in the guide. Mixing HomeReady rules into a Home Possible delivery is a defect. Do not state a current area-median-income percentage here.",

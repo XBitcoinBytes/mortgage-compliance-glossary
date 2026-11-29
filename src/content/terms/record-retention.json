@@ -1,7 +1,11 @@
 {
   "slug": "record-retention",
   "term": "Record retention",
-  "aliases": [],
+  "aliases": [
+    "recordkeeping",
+    "document retention",
+    "records retention"
+  ],
   "category": "compliance",
   "definition": "Record retention is how long a creditor must keep application and disclosure records. The period depends on the regulation. This glossary does not state a number of months or years, because quoting the wrong period is a common error. The periods are in the sections.",
   "details": "Regulation B, 12 CFR 1002.12, states how long application and notice records must be kept, and the period is not the same for every type of credit. Regulation C, 12 CFR 1003.5, addresses HMDA data retention. Other rules, including Regulation Z, have their own evidence expectations for disclosures. Read the section that applies to the document. Do not adopt a single three-year slogan for every paper.",

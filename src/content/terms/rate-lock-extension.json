@@ -1,7 +1,10 @@
 {
   "slug": "rate-lock-extension",
   "term": "Rate lock extension",
-  "aliases": [],
+  "aliases": [
+    "lock extension",
+    "rate lock extend"
+  ],
   "category": "origination",
   "definition": "A rate lock extension continues a lock past its original expiration, usually for a fee or a price adjustment. It is a contract change. It does not by itself give the creditor a right to issue a revised Loan Estimate.",
   "details": "Revised estimates are allowed only for the reasons in 12 CFR 1026.19(e)(3)(iv). An extension the creditor offers because its own lock expired is often a creditor-caused delay, which the rule treats differently from a changed circumstance outside the creditor's control. Read the section before increasing fees. The new expiration still has to be disclosed if the rate-lock information on the Loan Estimate changes.",

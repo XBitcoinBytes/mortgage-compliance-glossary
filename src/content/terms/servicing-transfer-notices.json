@@ -1,7 +1,10 @@
 {
   "slug": "servicing-transfer-notices",
   "term": "Servicing transfer notices",
-  "aliases": [],
+  "aliases": [
+    "notice of transfer of servicing",
+    "servicing transfer notice"
+  ],
   "category": "servicing",
   "definition": "The goodbye notice comes from the servicer that is transferring your loan. The hello notice comes from the servicer that will collect next. Together they tell you the effective date, the new address, and how to question the transfer. The timing of each notice is in Regulation X.",
   "details": "12 CFR 1024.33 states when each notice is due relative to the effective date of transfer. Quote those day counts from the section when you build the letter, rather than from memory. The notices must include the content the section lists, including a statement that the transfer does not affect the terms or the continuing escrow duties.",

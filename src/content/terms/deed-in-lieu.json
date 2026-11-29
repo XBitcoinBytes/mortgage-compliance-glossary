@@ -1,7 +1,11 @@
 {
   "slug": "deed-in-lieu",
   "term": "Deed in lieu of foreclosure",
-  "aliases": [],
+  "aliases": [
+    "DIL",
+    "deed in lieu",
+    "deed-in-lieu"
+  ],
   "category": "servicing",
   "definition": "A deed in lieu of foreclosure is a transfer of the home to the lender or investor to avoid a foreclosure sale. It requires the investor's agreement. It is not available just because the borrower offers the keys. Junior liens and occupants can block it.",
   "details": "Investor guides and 12 CFR 1024.41 place the deed in lieu in the loss-mitigation menu. The agreement should state whether a deficiency is waived. Credit reporting and the waiting period for the next mortgage follow the new creditor's rules and the applicable seasoning section, which is not the same for every program.",
@@ -24,7 +28,9 @@
   "reviewed": "2026-11-19",
   "es": {
     "term": "Escritura en lugar de ejecución hipotecaria",
-    "aliases": [],
+    "aliases": [
+      "DIL"
+    ],
     "definition": "Una escritura en lugar de ejecución hipotecaria es una transferencia de la vivienda al prestamista o al inversionista para evitar una venta de ejecución. Exige el acuerdo del inversionista. No está disponible solo porque el prestatario ofrece las llaves. Los gravámenes secundarios y los ocupantes pueden bloquearla.",
     "details": "Las guías de los inversionistas y 12 CFR 1024.41 colocan la escritura en lugar de ejecución en el menú de mitigación de pérdidas. El acuerdo debe indicar si se condona una deficiencia. El reporte de crédito y el período de espera para la siguiente hipoteca siguen las reglas del nuevo acreedor y la sección de antigüedad aplicable, que no es la misma para todo programa.",
     "complianceNotes": "Limpie los gravámenes secundarios o documente por qué el inversionista los aceptará. No prometa una condonación de la deficiencia sin el acuerdo escrito. Dé al prestatario el acuerdo antes de que se registre la escritura.",

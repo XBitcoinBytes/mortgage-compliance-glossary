@@ -1,7 +1,10 @@
 {
   "slug": "prepaid-interest",
   "term": "Prepaid interest",
-  "aliases": [],
+  "aliases": [
+    "pre-paid interest",
+    "interest prepaid at closing"
+  ],
   "category": "closing",
   "definition": "Prepaid interest is the interest from the day the loan funds through the day before your first payment period starts. It is collected at closing and appears on the Loan Estimate and the Closing Disclosure because mortgage interest is paid in arrears. If the closing date moves, the amount changes.",
   "details": "12 CFR 1026.37 places it in Section F. 12 CFR 1026.19(e)(3)(iii) allows it to change because it depends on the disbursement date. The estimate still has to be made in good faith from a realistic closing date. A large increase because the creditor delayed without a permitted reason is not automatically harmless.",

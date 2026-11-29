@@ -1,7 +1,11 @@
 {
   "slug": "cash-out-refinance",
   "term": "Cash-out refinance",
-  "aliases": [],
+  "aliases": [
+    "cash out refinance",
+    "cash-out refi",
+    "cashout refinance"
+  ],
   "category": "loan-programs",
   "definition": "A cash-out refinance gives you money from your home equity or pays off debts in a way the guide treats as cash-out. The loan-to-value limit, the reserves, and any waiting period after a purchase are in the investor guide. They are not one national 12-month rule you should recite without the section.",
   "details": "The Fannie Mae Selling Guide defines cash-out and states seasoning, occupancy, and maximum LTV. A delayed-financing exception, if the guide still has one, is a specific path and must be read before it is used. TRID disclosures apply. Rescission generally applies when the home is a principal dwelling. The cash the borrower receives is not a seller credit.",

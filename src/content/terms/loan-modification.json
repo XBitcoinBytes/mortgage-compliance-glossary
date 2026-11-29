@@ -1,7 +1,11 @@
 {
   "slug": "loan-modification",
   "term": "Loan modification",
-  "aliases": [],
+  "aliases": [
+    "mortgage modification",
+    "loan mod",
+    "modification agreement"
+  ],
   "category": "servicing",
   "definition": "A loan modification permanently changes one or more terms of the mortgage, such as the rate, the term, or the principal, so the payment is more affordable. It is not a refinance, because you generally do not sign a new loan with a new lender's closing disclosure in the same way, and it is not a forbearance.",
   "details": "12 CFR 1024.41 governs the review of a complete application. Fannie Mae, Freddie Mac, FHA, VA, and USDA each publish the modification they will accept. Capitalizing arrears increases the balance. Extending the term lowers the payment and can increase total interest. A denial of a loan-modification option can carry an appeal right under 1024.41 when the section's conditions are met.",

@@ -1,7 +1,11 @@
 {
   "slug": "reserves",
   "term": "Reserves",
-  "aliases": [],
+  "aliases": [
+    "cash reserves",
+    "months of reserves",
+    "asset reserves"
+  ],
   "category": "underwriting",
   "definition": "Reserves are liquid assets you will still have after you pay the cash to close. Lenders measure them in months of the housing payment. They are a cushion. They are not the down payment, which is spent at closing.",
   "details": "Fannie Mae B3-4.1-01 defines liquid reserves and says the required months depend on the transaction, occupancy, number of units, and other financed properties. Desktop Underwriter applies its own reserve rules, including extra reserves in some cash-out and investment cases. Gift funds may be allowed as reserves in some cases. A gift of equity may not be used as reserves. Do not quote one number of months for every file.",

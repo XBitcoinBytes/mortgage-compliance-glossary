@@ -1,7 +1,10 @@
 {
   "slug": "source-of-funds",
   "term": "Source of funds",
-  "aliases": [],
+  "aliases": [
+    "source of down payment",
+    "sourcing funds"
+  ],
   "category": "origination",
   "definition": "Source of funds means showing where the money for closing came from and that it is allowed. Savings, documented gift funds, and sale proceeds can qualify. Undisclosed borrowed money generally does not.",
   "details": "Agency guides require documentation of funds to close and of reserves. Large deposits must be sourced when the guide says so. Gift funds need a letter and transfer evidence under B3-4.3-04. Borrowed funds secured by the subject property are subordinate financing and change the combined loan-to-value ratio. The guide, not a habit, decides what paper is enough.",

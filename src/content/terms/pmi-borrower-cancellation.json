@@ -1,7 +1,11 @@
 {
   "slug": "pmi-borrower-cancellation",
   "term": "Borrower-requested PMI cancellation",
-  "aliases": [],
+  "aliases": [
+    "HPA borrower cancellation",
+    "80 percent PMI cancellation",
+    "PMI 80% cancellation"
+  ],
   "category": "servicing",
   "definition": "You may ask the servicer to cancel borrower-paid PMI on the cancellation date, which is when the principal balance is first scheduled to reach 80 percent of the original value. You must be current, have a good payment history as the statute defines it, and satisfy the other conditions in the law. A new appraisal does not automatically move that date.",
   "details": "12 USC 4902(a) is the borrower-requested cancellation provision. Good payment history and current status are statutory conditions, not extras the servicer invented. The servicer may require evidence that the property value has not declined below original value, as the statute allows. Lender-paid mortgage insurance and FHA MIP are outside this request.",

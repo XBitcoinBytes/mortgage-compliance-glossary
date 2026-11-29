@@ -1,7 +1,10 @@
 {
   "slug": "occupancy",
   "term": "Occupancy",
-  "aliases": [],
+  "aliases": [
+    "occupancy type",
+    "occupancy status"
+  ],
   "category": "underwriting",
   "definition": "Occupancy is whether you will live in the home as your primary residence, use it as a second home, or hold it as an investment. The answer changes the down payment, the reserves, the mortgage insurance, and the price. It is a fact, not a label you pick for a better rate.",
   "details": "The Fannie Mae Selling Guide defines each occupancy type and the evidence the lender should consider, including the application declaration. Misstating occupancy to obtain investment-property terms on a home you will not occupy, or the reverse, is a serious eligibility and fraud issue. The guide's occupancy timeline for a primary residence should be read from the current section.",

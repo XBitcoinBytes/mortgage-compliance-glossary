@@ -1,7 +1,10 @@
 {
   "slug": "wholesale-lending",
   "term": "Wholesale lending",
-  "aliases": [],
+  "aliases": [
+    "wholesale channel",
+    "wholesale originations"
+  ],
   "category": "origination",
   "definition": "Wholesale lending is the channel in which a creditor funds loans that a mortgage broker originates. The broker meets the consumer. The wholesale creditor is the lender on the Loan Estimate if the note will be payable to it.",
   "details": "The channel is industry structure, not a separate disclosure form. Loan-originator compensation under 12 CFR 1026.36 still applies to the broker and to any individual originator. The wholesale creditor is responsible for the Loan Estimate if it is the creditor. Dual compensation, term-based pay, and steering rules do not relax because the file is wholesale.",

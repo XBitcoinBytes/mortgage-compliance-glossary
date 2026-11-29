@@ -1,7 +1,10 @@
 {
   "slug": "prepayment-penalty",
   "term": "Prepayment penalty",
-  "aliases": [],
+  "aliases": [
+    "prepay penalty",
+    "pre-payment penalty"
+  ],
   "category": "compliance",
   "definition": "A prepayment penalty is a charge for paying the loan off early. Many mortgages do not have one. If the Loan Estimate says yes, the form must describe the penalty. Adding one late in the process can reset the Closing Disclosure waiting period.",
   "details": "Qualified mortgages may have a prepayment penalty only within the limits of 12 CFR 1026.43. High-cost mortgages have a stricter ban under the HOEPA rules. Adding a prepayment penalty is one of the three Closing Disclosure changes in 12 CFR 1026.19(f)(2) that require a new three-business-day wait. The Loan Estimate discloses whether the loan has a penalty under 12 CFR 1026.37.",

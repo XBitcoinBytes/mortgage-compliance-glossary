@@ -1,7 +1,9 @@
 {
   "slug": "escrow-shortage",
   "term": "Escrow shortage",
-  "aliases": [],
+  "aliases": [
+    "escrow deficit"
+  ],
   "category": "servicing",
   "definition": "An escrow shortage means the account will not have enough to pay taxes and insurance when they come due, even after the allowed cushion. The servicer collects the shortage. You can usually pay it over time rather than in one bill. The rule states when a lump sum may be required.",
   "details": "12 CFR 1024.17 distinguishes a shortage from a deficiency, which is a negative balance. The section allows the shortage to be collected in equal monthly payments over at least 12 months, and it limits when the servicer may require a quicker payoff. Read those conditions before you demand a lump sum. The new monthly payment includes the regular escrow plus the shortage installment.",

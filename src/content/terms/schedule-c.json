@@ -1,7 +1,11 @@
 {
   "slug": "schedule-c",
   "term": "Schedule C income",
-  "aliases": [],
+  "aliases": [
+    "Schedule C",
+    "1040 Schedule C",
+    "sole proprietorship income"
+  ],
   "category": "underwriting",
   "definition": "Schedule C is the IRS form a sole proprietor uses to report business profit or loss on the personal tax return. Lenders start the self-employment calculation there. Deposits in the business account are not a substitute for the Schedule C.",
   "details": "Fannie Mae section B3-3.5 explains which Schedule C lines are income and which expenses may be added back, such as depreciation, when the section allows it. A loss reduces qualifying income. The transcript from Form 4506-C should support the return. A year-to-date profit-and-loss statement does not replace the return unless the guide's exception is met.",

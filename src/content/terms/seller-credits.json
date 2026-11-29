@@ -1,7 +1,10 @@
 {
   "slug": "seller-credits",
   "term": "Seller credits",
-  "aliases": [],
+  "aliases": [
+    "seller credit",
+    "credit from seller"
+  ],
   "category": "closing",
   "definition": "A seller credit is money the seller contributes toward your costs or other amounts due at closing. It appears on the Closing Disclosure summaries, not as a lender credit. It can lower your cash to close. Agency guides still cap how much an interested party may contribute.",
   "details": "12 CFR 1026.38 places seller credits in the summaries of transactions and in the cash-to-close comparison. The dollar cap is not in Regulation Z. It is in the Fannie Mae and Freddie Mac guides and depends on occupancy and loan-to-value. Read the current guide. A credit that exceeds the cap may have to be treated as a sales concession that reduces value.",

@@ -1,7 +1,9 @@
 {
   "slug": "assumable-mortgage",
   "term": "Assumable mortgage",
-  "aliases": [],
+  "aliases": [
+    "assumable loan"
+  ],
   "category": "loan-programs",
   "definition": "An assumable mortgage can be taken over by a later buyer if the lender and, for FHA or VA, the agency approve the new borrower. The buyer is not free to take the loan without that review. Many conventional loans are not assumable because of a due-on-sale clause.",
   "details": "HUD 4000.1 and the VA handbook state the assumption process, including creditworthiness and whether the seller is released. 12 CFR 1026.37 requires the Loan Estimate to say whether assumption is allowed. An assumption is not a refinance. The existing note stays in place if the assumption is approved. The rate does not automatically become a market rate.",

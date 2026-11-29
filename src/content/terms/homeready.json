@@ -1,7 +1,10 @@
 {
   "slug": "homeready",
   "term": "HomeReady",
-  "aliases": [],
+  "aliases": [
+    "Fannie Mae HomeReady",
+    "HomeReady mortgage"
+  ],
   "category": "loan-programs",
   "definition": "HomeReady is Fannie Mae's affordable conventional mortgage. It can allow a lower down payment and more flexible sources of funds for borrowers within an income limit. That income limit is a percentage of area median income set in the Selling Guide. The percentage can change. Do not quote it from memory.",
   "details": "Selling Guide B5-6-02 is the underwriting topic. HomeReady is not FHA and not Freddie Mac's Home Possible. Income eligibility uses the guide's method. Homeownership education may be required. Pricing and mortgage insurance can differ from standard conventional loans. A borrower over the income limit is not eligible even if the rest of the file is strong.",

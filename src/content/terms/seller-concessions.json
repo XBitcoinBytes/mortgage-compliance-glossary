@@ -1,7 +1,10 @@
 {
   "slug": "seller-concessions",
   "term": "Seller concessions",
-  "aliases": [],
+  "aliases": [
+    "seller concession",
+    "seller paid concessions"
+  ],
   "category": "origination",
   "definition": "Seller concessions are amounts the seller agrees to pay toward your costs or other charges. They can lower your cash to close. They do not lower the price unless the contract actually changes the price. Lenders limit how large they can be.",
   "details": "On the Closing Disclosure, seller credits appear in the summaries of transactions. Agency guides cap interested-party contributions by occupancy and loan-to-value ratio. Those percentages are guide policy and should be read from the current Selling Guide rather than memorized. A concession that exceeds the cap has to be reduced, or the price restructured, before delivery.",

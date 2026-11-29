@@ -1,7 +1,12 @@
 {
   "slug": "title-commitment",
   "term": "Title commitment",
-  "aliases": [],
+  "aliases": [
+    "title binder",
+    "commitment for title insurance",
+    "preliminary title report",
+    "title report"
+  ],
   "category": "closing",
   "definition": "A title commitment is the title company's promise to insure the title if listed requirements are met, and it lists the exceptions the policy will not cover. It is a closing condition. It is not the title insurance policy itself and not the deed.",
   "details": "Requirements might include paying off a lien, recording the new mortgage, or obtaining a survey. Exceptions might include easements and covenants. The lender's instructions tell the settlement agent which exceptions are acceptable. A commitment with an open mortgage that is not being paid off is not clear to close. This is title practice, cited here as industry practice alongside the form disclosure of the premium.",

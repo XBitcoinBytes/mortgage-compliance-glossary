@@ -1,7 +1,10 @@
 {
   "slug": "simultaneous-issue",
   "term": "Simultaneous issue",
-  "aliases": [],
+  "aliases": [
+    "simultaneous title issue",
+    "simultaneous-issue title"
+  ],
   "category": "closing",
   "definition": "Simultaneous issue is the title pricing practice of charging less for an owner's policy when it is issued at the same time as the lender's policy. The discount is a state title practice. It is not a federal rate and not a tolerance category.",
   "details": "The Loan Estimate still has to disclose the owner's and lender's title charges the way 12 CFR 1026.37 requires. A title quote that assumes simultaneous issue will be wrong if the owner declines the policy. The file should show both the invoice and the TRID disclosure figure.",

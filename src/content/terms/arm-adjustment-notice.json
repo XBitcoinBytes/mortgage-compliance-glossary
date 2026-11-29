@@ -1,7 +1,11 @@
 {
   "slug": "arm-adjustment-notice",
   "term": "ARM adjustment notice",
-  "aliases": [],
+  "aliases": [
+    "interest rate adjustment notice",
+    "ARM payment adjustment notice",
+    "initial interest rate adjustment disclosure"
+  ],
   "category": "servicing",
   "definition": "An ARM adjustment notice tells you that the interest rate and payment on an adjustable-rate mortgage are about to change. There is a notice before the first adjustment and a notice before later adjustments. The lookback and the timing are in Regulation Z and in the note.",
   "details": "12 CFR 1026.20(c) and (d) require the notices. They state how far in advance the notice must be provided. Read the current day counts from the section and from the note's index rules rather than from a remembered 60 or 210 days. The notice estimates the new rate and payment. The index and the margin come from the note.",

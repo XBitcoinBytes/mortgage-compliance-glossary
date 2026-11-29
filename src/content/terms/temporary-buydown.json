@@ -1,7 +1,12 @@
 {
   "slug": "temporary-buydown",
   "term": "Temporary buydown",
-  "aliases": [],
+  "aliases": [
+    "temp buydown",
+    "temporary rate buydown",
+    "rate buydown",
+    "2-1 buydown"
+  ],
   "category": "loan-programs",
   "definition": "A temporary buydown uses money, often from the seller or the lender, to reduce the payment for the first years. The note rate does not change. When the subsidy ends, the payment rises to the note payment. It is not a permanent discount point.",
   "details": "The Fannie Mae Selling Guide states how temporary buydowns are documented and which payment is used to qualify. Do not assume the borrower is qualified at the reduced payment. A seller-paid buydown is an interested-party contribution and must fit the guide's cap. The Loan Estimate should not describe the reduced rate as the product's permanent rate.",

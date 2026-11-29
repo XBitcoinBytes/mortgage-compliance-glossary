@@ -1,7 +1,11 @@
 {
   "slug": "services-you-cannot-shop-for",
   "term": "Services you cannot shop for",
-  "aliases": [],
+  "aliases": [
+    "Section B services",
+    "non-shoppable services",
+    "services you cannot shop"
+  ],
   "category": "origination",
   "definition": "Section B lists required services for which the creditor picks the provider, or for which you are not permitted to shop. A typical example is the appraisal ordered by the creditor, or the credit report.",
   "details": "Under 12 CFR 1026.19(e)(3)(i), charges paid to the creditor's affiliate, or to a provider the consumer cannot shop for, generally cannot increase above the Loan Estimate. That is the zero-tolerance rule, subject to the section's exceptions such as a changed circumstance. 12 CFR 1026.37 places the charges in Section B. Putting a shoppable title fee in Section B by mistake freezes a fee the consumer was entitled to shop.",

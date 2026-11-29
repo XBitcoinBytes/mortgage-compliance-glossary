@@ -1,7 +1,10 @@
 {
   "slug": "debts-paid-at-closing",
   "term": "Debts paid at closing",
-  "aliases": [],
+  "aliases": [
+    "debts paid off at closing",
+    "payoffs at closing"
+  ],
   "category": "underwriting",
   "definition": "A debt paid off at or before closing can be left out of the debt ratio if the guide's conditions are met, including proof it will be paid and proof of where the money comes from. A promise to pay it later is not enough.",
   "details": "Fannie Mae B3-6-07 states the conditions, including source of funds. Paying a debt with a new unsecured loan can add a new payment. Paying it from gift funds or from cash-out proceeds has to fit both this section and the refinance rules. The payoff should appear on the Closing Disclosure when it is paid at closing.",

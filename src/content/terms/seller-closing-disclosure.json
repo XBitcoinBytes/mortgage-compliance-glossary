@@ -1,7 +1,10 @@
 {
   "slug": "seller-closing-disclosure",
   "term": "Seller Closing Disclosure",
-  "aliases": [],
+  "aliases": [
+    "seller CD",
+    "seller's Closing Disclosure"
+  ],
   "category": "closing",
   "definition": "The seller receives a Closing Disclosure that shows the seller's costs, credits, and the amount the seller will receive. The buyer and the seller do not have to receive each other's full form. The buyer's form is the one that carries the loan terms.",
   "details": "12 CFR 1026.38 allows a separate seller's disclosure. The seller's form is not a Loan Estimate and does not restart the buyer's three-day wait. Seller credits and prorations should match the buyer's page 3. The seller does not get the buyer's APR or loan-terms pages in the separate-disclosure approach.",

@@ -1,7 +1,11 @@
 {
   "slug": "loss-mitigation-application",
   "term": "Loss mitigation application",
-  "aliases": [],
+  "aliases": [
+    "loss mit application",
+    "complete loss mitigation application",
+    "loss-mitigation application"
+  ],
   "category": "servicing",
   "definition": "A loss-mitigation application is the package you send the servicer to be reviewed for an alternative to foreclosure. When it is complete, deadlines and foreclosure protections start. An incomplete package gets a notice of what is missing. The acknowledgment timing is in the regulation.",
   "details": "12 CFR 1024.41 generally requires acknowledgment within five business days and, for a complete application, an evaluation within 30 days, with exceptions in the section. Those day counts are the regulatory text. A servicer must tell the borrower what documents are missing. Foreclosure referrals and sales are restricted once the application is complete in the window the section describes.",

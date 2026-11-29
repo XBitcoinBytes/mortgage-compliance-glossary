@@ -1,7 +1,10 @@
 {
   "slug": "safeguards-rule",
   "term": "Safeguards Rule",
-  "aliases": [],
+  "aliases": [
+    "FTC Safeguards Rule",
+    "GLBA Safeguards Rule"
+  ],
   "category": "compliance",
   "definition": "The Safeguards Rule requires many nonbank financial institutions to keep a written information-security program for customer information. It is an FTC rule, 16 CFR Part 314, under the Gramm-Leach-Bliley Act. It is not a CFPB disclosure rule and it is not Regulation P.",
   "details": "The program must be appropriate to the institution's size and complexity and must address the elements in the current Part 314, including a qualified individual, a risk assessment, and safeguards. Mortgage lenders that are financial institutions under the rule should not look for this program in Regulation Z. Banks have separate security expectations from their prudential regulators.",

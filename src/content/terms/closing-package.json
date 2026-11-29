@@ -1,7 +1,10 @@
 {
   "slug": "closing-package",
   "term": "Closing package",
-  "aliases": [],
+  "aliases": [
+    "closing documents",
+    "closing docs"
+  ],
   "category": "closing",
   "definition": "The closing package is the set of documents signed to finish the loan. It includes the note, the mortgage or deed of trust, and the Closing Disclosure, plus riders and affidavits the lender and the title company require. It is an industry term. It is not a single federal form.",
   "details": "The Closing Disclosure is the document with the three-day rule. The note is the promise to pay. The security instrument is the lien. Signing the package is often consummation, if state law says so, but funding may be later. A right of rescission, if it applies, runs after the package is complete and the notices are given.",

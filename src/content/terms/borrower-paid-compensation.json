@@ -1,7 +1,10 @@
 {
   "slug": "borrower-paid-compensation",
   "term": "Borrower-paid compensation",
-  "aliases": [],
+  "aliases": [
+    "borrower-paid LO compensation",
+    "borrower paid compensation"
+  ],
   "category": "origination",
   "definition": "Borrower-paid compensation is originator pay that the consumer pays, usually as a charge in Section A of the Loan Estimate. Choosing this method does not lift the ban on pay that varies with the rate or product.",
   "details": "Under 12 CFR 1026.36(d), if the consumer pays the loan originator, another person may not pay that originator in connection with the same transaction. The charge is generally in the zero-tolerance category when it is a creditor or broker charge under 12 CFR 1026.19(e)(3)(i). The agreement should state the amount before the consumer is committed.",

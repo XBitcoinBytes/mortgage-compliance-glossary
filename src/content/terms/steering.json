@@ -1,7 +1,10 @@
 {
   "slug": "steering",
   "term": "Steering",
-  "aliases": [],
+  "aliases": [
+    "loan steering",
+    "mortgage steering"
+  ],
   "category": "compliance",
   "definition": "Steering means directing a borrower to a loan, a product, or a neighborhood for an improper reason. In compensation law, the improper reason is increasing the originator's pay. In fair lending, the improper reason is a protected characteristic. The word is used for both, and the files are different.",
   "details": "12 CFR 1026.36(e) is the compensation anti-steering rule. The Fair Housing Act, including 42 USC 3604, reaches steering in housing. A broker can violate one, the other, or both. Presenting the loan options required by the compensation safe harbor does not answer a claim that borrowers were sent to different neighborhoods because of race.",

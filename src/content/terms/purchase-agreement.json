@@ -1,7 +1,11 @@
 {
   "slug": "purchase-agreement",
   "term": "Purchase agreement",
-  "aliases": [],
+  "aliases": [
+    "purchase contract",
+    "sales contract",
+    "purchase and sale agreement"
+  ],
   "category": "origination",
   "definition": "The purchase agreement is the contract between buyer and seller. It states the price, the property, the closing date, and any seller help with costs. The lender uses it for the loan amount, the value comparison, and the Loan Estimate.",
   "details": "On a purchase, Fannie Mae B2-1.2-01 uses the lower of the price or the appraised value for the loan-to-value ratio. Seller concessions in the contract are interested-party contributions and are capped by the guide. A price change or a concession added after the Loan Estimate can be new information that requires a disclosure review under 12 CFR 1026.19(e).",

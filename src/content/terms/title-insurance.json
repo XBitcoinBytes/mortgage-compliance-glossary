@@ -1,7 +1,10 @@
 {
   "slug": "title-insurance",
   "term": "Title insurance",
-  "aliases": [],
+  "aliases": [
+    "title policy",
+    "title insurance policy"
+  ],
   "category": "closing",
   "definition": "Title insurance protects against covered defects in the ownership record, such as a missing heir or a forged deed. The lender's policy protects the lender. The owner's policy protects you. They are different policies. State law regulates the premium. There is no national federal rate.",
   "details": "On the Loan Estimate the premium sits in Section B if you cannot shop and in Section C if you can. That choice controls the tolerance bucket under 12 CFR 1026.19. The owner's policy on a purchase is disclosed in the manner 12 CFR 1026.37 requires, which is not always the full premium on the owner's line. Read the form instruction before you enter the number.",

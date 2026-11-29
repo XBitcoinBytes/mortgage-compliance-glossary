@@ -1,7 +1,11 @@
 {
   "slug": "forbearance",
   "term": "Forbearance",
-  "aliases": [],
+  "aliases": [
+    "mortgage forbearance",
+    "forbearance plan",
+    "forbearance agreement"
+  ],
   "category": "servicing",
   "definition": "A forbearance is a temporary reduction or pause of your mortgage payments. It is not forgiveness. The missed amounts are still owed and are handled later by a repayment plan, a deferral, a modification, or another option the investor allows.",
   "details": "Regulation X, 12 CFR 1024.41, is the procedure when a forbearance is reviewed as loss mitigation. The product terms come from the investor guide. A pandemic-era program that has ended should not be offered as if it were still open. Interest may continue to accrue. The agreement should say what happens when the forbearance ends.",

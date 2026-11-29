@@ -1,7 +1,10 @@
 {
   "slug": "primary-residence",
   "term": "Primary residence",
-  "aliases": [],
+  "aliases": [
+    "principal residence",
+    "primary home"
+  ],
   "category": "underwriting",
   "definition": "A primary residence is the home you will occupy as your main home. Agency guides give it the most favorable down payment and mortgage-insurance options, and they expect you to move in within the period the guide states. That period is guide text and can change.",
   "details": "The Selling Guide defines principal-residence eligibility, including the expectation of occupancy. Gift funds are generally allowed on a principal residence in situations where they are not allowed on an investment property. A borrower who already claims another home as primary must explain the move. FHA and VA have their own occupancy rules in their handbooks.",

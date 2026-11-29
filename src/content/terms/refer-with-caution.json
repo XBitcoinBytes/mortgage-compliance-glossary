@@ -1,7 +1,10 @@
 {
   "slug": "refer-with-caution",
   "term": "Refer with Caution",
-  "aliases": [],
+  "aliases": [
+    "RWC",
+    "DU Refer with Caution"
+  ],
   "category": "underwriting",
   "definition": "Refer with Caution is a Desktop Underwriter recommendation that is not an approval. Fannie Mae describes it in Selling Guide B3-2-07. It is not an automatic denial, and it is not a manual-underwriting worksheet by itself.",
   "details": "The lender must follow B3-2-07 rather than treat the words as a casual caution. Many loans with this recommendation are not eligible for delivery to Fannie Mae. If the lender denies the application, Regulation B's adverse-action notice still applies. Do not describe the recommendation as Approve with conditions.",
@@ -26,7 +29,8 @@
   "es": {
     "term": "Refer with Caution",
     "aliases": [
-      "Referir con precaución"
+      "Referir con precaución",
+      "RWC"
     ],
     "definition": "Refer with Caution es una recomendación de Desktop Underwriter que no es una aprobación. Fannie Mae la describe en la Selling Guide B3-2-07. No es una denegación automática, y no es por sí misma una hoja de suscripción manual.",
     "details": "El prestamista debe seguir B3-2-07 en lugar de tratar las palabras como una advertencia casual. Muchos préstamos con esta recomendación no son elegibles para la entrega a Fannie Mae. Si el prestamista niega la solicitud, el aviso de acción adversa del Reglamento B igual se aplica. No describa la recomendación como Approve con condiciones.",

@@ -1,7 +1,9 @@
 {
   "slug": "compensating-factor",
   "term": "Compensating factor",
-  "aliases": [],
+  "aliases": [
+    "compensating factors"
+  ],
   "category": "underwriting",
   "definition": "A compensating factor is a strength in the file, such as reserves or a long job history, that can offset a weakness when a person underwrites the loan manually. It is not a way to ignore a rule the automated system already failed, and it is not available for every weakness.",
   "details": "Fannie Mae B3-1-01 describes comprehensive risk assessment for manual underwriting. HUD 4000.1 lists the compensating factors that may be used on a manual FHA loan and the documentation for each. An Approve/Eligible DU finding is not a manual underwrite and does not need the same factor write-up. A factor cannot cure a disqualifying credit event the guide forbids.",

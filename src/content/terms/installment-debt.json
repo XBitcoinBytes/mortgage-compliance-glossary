@@ -1,7 +1,11 @@
 {
   "slug": "installment-debt",
   "term": "Installment debt",
-  "aliases": [],
+  "aliases": [
+    "installment loans",
+    "installment debts",
+    "installment loan"
+  ],
   "category": "underwriting",
   "definition": "Installment debt is a loan you repay in regular payments until it ends, such as a car loan or a personal loan. The payment is usually counted in your debt-to-income ratio. A loan with only a few payments left may be left out if the guide's conditions are met.",
   "details": "Fannie Mae B3-6-05 tells the lender which installment payments to include and when a debt with few remaining payments may be omitted. The number of remaining payments is in that section and should be read there, not remembered. Paying the debt off at closing is a different rule, covered in B3-6-07, and the funds used to pay it must be documented.",

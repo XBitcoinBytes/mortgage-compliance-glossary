@@ -1,7 +1,10 @@
 {
   "slug": "retail-lending",
   "term": "Retail lending",
-  "aliases": [],
+  "aliases": [
+    "retail channel",
+    "retail originations"
+  ],
   "category": "origination",
   "definition": "Retail lending is the channel in which the creditor's own loan officers take the application and the creditor makes the loan. There is no outside broker. The loan officer is still a mortgage loan originator.",
   "details": "Retail does not exempt the file from 12 CFR 1026.36. Individual originators may not be paid based on a term of the transaction. The consumer sees the creditor's origination charges in Section A. The same TRID timing, tolerance, and ability-to-repay rules apply as in wholesale.",

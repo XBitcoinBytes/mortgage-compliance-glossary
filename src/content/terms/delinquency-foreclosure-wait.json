@@ -1,7 +1,11 @@
 {
   "slug": "delinquency-foreclosure-wait",
   "term": "120-day foreclosure wait",
-  "aliases": [],
+  "aliases": [
+    "120-day rule",
+    "120 day foreclosure wait",
+    "120-day delinquency wait"
+  ],
   "category": "servicing",
   "definition": "The 120-day rule generally prohibits a servicer from making the first notice or filing required for foreclosure until the borrower is more than 120 days delinquent. The purpose is to give the borrower time to seek loss mitigation. Exceptions are in the regulation.",
   "details": "12 CFR 1024.41(f) is the rule. The 120 days is regulatory. Delinquency for this purpose is defined in Regulation X and is not identical to a contractual default in every detail. Small servicers have a different relationship to some of the loss-mitigation rules. Do not start the foreclosure clock from the first missed payment without reading the definition.",

@@ -1,7 +1,10 @@
 {
   "slug": "usda-annual-fee",
   "term": "USDA annual fee",
-  "aliases": [],
+  "aliases": [
+    "USDA annual guarantee fee",
+    "RD annual fee"
+  ],
   "category": "loan-programs",
   "definition": "The USDA annual fee is a charge collected with the monthly payment for the life the program requires. It is similar in feel to FHA annual MIP and different in the rate. The rate changes. Do not promise that it cancels at 80 percent loan-to-value.",
   "details": "HB-1-3555 and 7 CFR Part 3555 describe the annual fee. It is not private mortgage insurance and not the Homeowners Protection Act product. The servicer collects it. A payoff stops future fees. The percentage in effect at closing should match the disclosure.",

@@ -1,7 +1,10 @@
 {
   "slug": "continuity-of-contact",
   "term": "Continuity of contact",
-  "aliases": [],
+  "aliases": [
+    "single point of contact",
+    "SPOC"
+  ],
   "category": "servicing",
   "definition": "Continuity of contact means the servicer must have personnel available who can answer a delinquent borrower's questions and help with loss mitigation. The market calls this a single point of contact. The regulation does not always require one named person who never changes.",
   "details": "12 CFR 1024.40 describes the personnel, their access to the file, and their ability to tell the borrower whether an application is complete. A call-center transfer that loses the file each time can violate the rule even if a name was assigned on paper. Small-servicer exemptions, if any, must be read from the regulation.",
@@ -23,7 +26,9 @@
   "reviewed": "2026-11-19",
   "es": {
     "term": "Continuidad del contacto",
-    "aliases": [],
+    "aliases": [
+      "SPOC"
+    ],
     "definition": "La continuidad del contacto significa que el administrador debe tener personal disponible que pueda responder las preguntas de un prestatario en mora y ayudar con la mitigación de pérdidas. El mercado llama a esto un punto único de contacto. El reglamento no siempre exige una sola persona nombrada que nunca cambia.",
     "details": "12 CFR 1024.40 describe el personal, su acceso al expediente y su capacidad de decirle al prestatario si una solicitud está completa. Una transferencia del centro de llamadas que pierde el expediente cada vez puede violar la regla aunque se haya asignado un nombre en el papel. Las exenciones de administrador pequeño, si existen, deben leerse en el reglamento.",
     "complianceNotes": "Asigne personal que pueda ver la solicitud y el estado de la ejecución hipotecaria. No haga que el prestatario vuelva a contar la dificultad a una persona nueva sin expediente. Actualice la asignación si el empleado se va.",

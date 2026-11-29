@@ -1,7 +1,11 @@
 {
   "slug": "origination-charges",
   "term": "Origination charges",
-  "aliases": [],
+  "aliases": [
+    "origination fees",
+    "origination charge",
+    "Section A charges"
+  ],
   "category": "origination",
   "definition": "Origination charges are the lender and broker fees in Section A of the Loan Estimate. They include an origination fee, discount points, and a broker fee. They are the charges the creditor controls most directly.",
   "details": "12 CFR 1026.37 places these charges in Section A. Under 12 CFR 1026.19(e)(3)(i), charges paid to the creditor or mortgage broker are generally in the zero-tolerance category: they may not increase from the Loan Estimate to the Closing Disclosure except as that section allows. A lender credit for a higher rate is disclosed with these charges, not added into them as a fee.",

@@ -1,7 +1,11 @@
 {
   "slug": "rate-lock-confirmation",
   "term": "Rate lock confirmation",
-  "aliases": [],
+  "aliases": [
+    "lock confirmation",
+    "rate lock confirmation letter",
+    "lock confirm"
+  ],
   "category": "origination",
   "definition": "The rate lock confirmation is the creditor's written record of the locked rate, points, product, and expiration. The Loan Estimate tells you whether the rate is locked and until when. The confirmation is the internal proof of that promise.",
   "details": "12 CFR 1026.37 requires the lock status, and the expiration date and time if locked, on the Loan Estimate. The confirmation should match those fields and the later note. There is no required federal form for the confirmation itself. If the confirmation and the Loan Estimate disagree, the file is not ready to close.",

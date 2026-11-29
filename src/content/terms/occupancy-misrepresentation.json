@@ -1,7 +1,10 @@
 {
   "slug": "occupancy-misrepresentation",
   "term": "Occupancy misrepresentation",
-  "aliases": [],
+  "aliases": [
+    "occupancy fraud",
+    "occupancy misrep"
+  ],
   "category": "compliance",
   "definition": "Occupancy misrepresentation is stating that you will live in the home, or that you will not, when that statement is not true, in order to get loan terms. It is fraud and a repurchase problem. That is the prohibition. It does not describe how to conceal where someone lives.",
   "details": "The application declaration and the agency guides make occupancy a condition of the product. A primary-residence price on a property that will be rented can breach the sales contract with the investor. Indicators include a nearby residence that is not being sold, a lease already signed, or mail that goes elsewhere. The lender investigates indicators. It does not coach the borrower to remove them.",

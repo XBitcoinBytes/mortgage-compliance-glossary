@@ -1,7 +1,9 @@
 {
   "slug": "dual-tracking",
   "term": "Dual tracking",
-  "aliases": [],
+  "aliases": [
+    "dual-tracking"
+  ],
   "category": "servicing",
   "definition": "Dual tracking means moving a foreclosure forward while a complete loss-mitigation application is still being reviewed. Regulation X restricts that. It does not ban every foreclosure, and it does not apply before the application is complete or outside the section's protections.",
   "details": "12 CFR 1024.41 limits referrals, motions, and sales while a complete application submitted in time is pending, and during certain appeal periods. If the application is incomplete, the servicer's duty is to say what is missing. If the borrower misses the section's deadline, the foreclosure protections may not attach. Read the timing before you tell a borrower the sale cannot happen.",

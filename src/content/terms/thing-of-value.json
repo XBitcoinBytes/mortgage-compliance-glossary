@@ -1,7 +1,10 @@
 {
   "slug": "thing-of-value",
   "term": "Thing of value",
-  "aliases": [],
+  "aliases": [
+    "thing of value (RESPA)",
+    "Section 8 thing of value"
+  ],
   "category": "compliance",
   "definition": "A thing of value under RESPA is broad. It includes money, discounts, trips, free advertising, reduced rent, and other benefits. If it is given for a referral of settlement-service business, it is the thing Section 8 prohibits. It does not have to be a check.",
   "details": "12 CFR 1024.14 and its official interpretations describe the breadth of the term. A thing of value can be small. There is no general de minimis exception you should invent. Ordinary business entertainment that is not tied to referrals is a different analysis and should be reviewed, not assumed to be safe.",

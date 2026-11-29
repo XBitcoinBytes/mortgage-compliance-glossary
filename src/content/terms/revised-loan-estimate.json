@@ -1,7 +1,11 @@
 {
   "slug": "revised-loan-estimate",
   "term": "Revised Loan Estimate",
-  "aliases": [],
+  "aliases": [
+    "revised LE",
+    "redisclosed Loan Estimate",
+    "reissued Loan Estimate"
+  ],
   "category": "origination",
   "definition": "A revised Loan Estimate is a new Loan Estimate the creditor may issue only for reasons the rule allows, such as a changed circumstance or a borrower-requested change. It replaces the charges it is permitted to reset. It is not a fresh start for every fee.",
   "details": "12 CFR 1026.19(e)(3)(iv) lists the reasons, including changed circumstances, borrower-requested changes, and rate locks in the situations the section describes. Timing is generally three business days from receiving the information. The creditor may not provide a revised Loan Estimate on or after the date it provides the Closing Disclosure. Technical errors and tolerance cures are handled on the Closing Disclosure side, not by quietly reprinting the Loan Estimate.",

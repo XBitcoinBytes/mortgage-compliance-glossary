@@ -1,7 +1,10 @@
 {
   "slug": "required-use",
   "term": "Required use",
-  "aliases": [],
+  "aliases": [
+    "required use of a provider",
+    "RESPA required use"
+  ],
   "category": "compliance",
   "definition": "Required use means requiring a consumer to use a particular settlement-service provider. RESPA generally prohibits required use of an affiliate. A consumer who is free to shop may still choose the affiliate. Telling the consumer the loan will be denied if they pick another title company is required use.",
   "details": "12 CFR 1024.2 defines required use, and 12 CFR 1024.15 uses that idea in the affiliated-business conditions. A written list of providers under TRID is a different rule about tolerance buckets. Putting only the affiliate on that list, with no real chance to shop, can be both a tolerance problem and a required-use problem.",

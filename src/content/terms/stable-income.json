@@ -1,7 +1,9 @@
 {
   "slug": "stable-income",
   "term": "Stable monthly income",
-  "aliases": [],
+  "aliases": [
+    "stable income"
+  ],
   "category": "underwriting",
   "definition": "Stable monthly income is earnings the lender can document and reasonably expect to continue. It is the income in the denominator of the debt-to-income ratio. A one-time bonus or a job that is about to end is not stable just because it appears on a stub.",
   "details": "Fannie Mae B3-3.1-01 requires income that is stable, has a documented history, and is expected to continue. If the income has a defined expiration, the lender generally must document that it will continue for at least three years from application. If the borrower is moving to a lower pay, the lower amount is used. That three-year test is for income with an end date, not for ordinary wages.",

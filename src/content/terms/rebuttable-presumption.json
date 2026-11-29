@@ -1,7 +1,10 @@
 {
   "slug": "rebuttable-presumption",
   "term": "Rebuttable presumption QM",
-  "aliases": [],
+  "aliases": [
+    "rebuttable presumption qualified mortgage",
+    "rebuttable-presumption QM"
+  ],
   "category": "compliance",
   "definition": "A rebuttable presumption is the weaker protection a creditor receives on a higher-priced qualified mortgage. The law presumes the creditor complied with ability to repay, but the consumer can rebut that presumption. It is not a safe harbor.",
   "details": "Regulation Z states the distinction in 12 CFR 1026.43. Higher-priced status comes from 12 CFR 1026.35. The consumer's rebuttal looks at whether the creditor disregarded information showing the consumer could not repay, under the residual income and obligations left after the mortgage. Do not describe the presumption as immunity from a lawsuit.",

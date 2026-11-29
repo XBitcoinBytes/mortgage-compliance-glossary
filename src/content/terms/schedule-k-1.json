@@ -1,7 +1,11 @@
 {
   "slug": "schedule-k-1",
   "term": "Schedule K-1 income",
-  "aliases": [],
+  "aliases": [
+    "K-1",
+    "K-1 income",
+    "Schedule K-1"
+  ],
   "category": "underwriting",
   "definition": "A Schedule K-1 reports your share of a partnership or S corporation. Whether that income can qualify you depends on your ownership percentage, your access to the money, and the history the guide requires. Ordinary wages on a W-2 from the same company are a separate calculation.",
   "details": "Fannie Mae's self-employment section, B3-3.5, and the K-1 topic address ownership thresholds and when business returns are required. Do not invent the ownership percentage that changes the analysis. Read the current topic. Distributions that are not documented as stable may not be qualifying income even if they appear on the K-1.",

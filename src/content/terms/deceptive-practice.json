@@ -1,7 +1,10 @@
 {
   "slug": "deceptive-practice",
   "term": "Deceptive act or practice",
-  "aliases": [],
+  "aliases": [
+    "deceptive practice",
+    "deceptive acts or practices"
+  ],
   "category": "compliance",
   "definition": "A deceptive act or practice is a representation, omission, or practice that misleads or is likely to mislead a consumer acting reasonably, and that is material. The standard comes from the Bureau's examination and enforcement materials under 12 USC 5531. It is not a numbered section of Regulation Z.",
   "details": "Material means the information is likely to affect the consumer's choice. A fine-print correction does not cure a headline that is likely to mislead. Mortgage advertisements are also covered by Regulation Z trigger terms and by the MAP Rule, Regulation N. A practice can violate more than one of those. Do not invent a CFR section titled deceptive practices.",

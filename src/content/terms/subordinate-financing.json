@@ -1,7 +1,12 @@
 {
   "slug": "subordinate-financing",
   "term": "Subordinate financing",
-  "aliases": [],
+  "aliases": [
+    "subordinate lien",
+    "second mortgage",
+    "junior lien",
+    "secondary financing"
+  ],
   "category": "underwriting",
   "definition": "Subordinate financing is another loan secured by the same home that is paid after the first mortgage, such as a home-equity loan or a down-payment assistance lien. It is included in the combined loan-to-value ratio. It can also add a payment to the debt ratio.",
   "details": "Fannie Mae B2-1.2-01 explains how subordinate balances enter CLTV and how a HELOC limit enters HCLTV. The payment is generally included under B3-6-05 unless the guide allows otherwise. A silent second that is not disclosed is a fraud problem as well as a ratio problem. Community seconds have additional rules.",

@@ -1,7 +1,11 @@
 {
   "slug": "non-occupant-co-borrower",
   "term": "Non-occupant co-borrower",
-  "aliases": [],
+  "aliases": [
+    "non-occupying co-borrower",
+    "non-occupant coborrower",
+    "nonoccupant co-borrower"
+  ],
   "category": "origination",
   "definition": "A non-occupant co-borrower is a borrower on the note who will not live in the home. Parents sometimes do this for a child. Their income may help the file. The home is still the occupant's primary residence only if the occupant actually lives there.",
   "details": "Agency guides, including the Fannie Mae Selling Guide, limit how a non-occupant co-borrower's income is used and often require the occupant to qualify in part on their own. Gift rules and minimum borrower contributions can differ from an occupant-only file. Misstating that the non-occupant will live in the home is an occupancy misrepresentation.",

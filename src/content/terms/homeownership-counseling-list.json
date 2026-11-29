@@ -1,7 +1,11 @@
 {
   "slug": "homeownership-counseling-list",
   "term": "Homeownership counseling list",
-  "aliases": [],
+  "aliases": [
+    "HUD counseling list",
+    "homeownership counseling organizations list",
+    "counseling organizations list"
+  ],
   "category": "origination",
   "definition": "The homeownership counseling list is a written list of nearby HUD-approved housing counselors that the lender must give you shortly after you apply. It helps you find independent advice. It is not the Loan Estimate and it is not the toolkit.",
   "details": "12 CFR 1024.20 requires the list for most federally related mortgage loans. The timing, the number of counselors, and the data source are in that section. High-cost mortgages and reverse mortgages have additional counseling rules of their own. Giving a generic national phone number without the required list does not complete the duty.",

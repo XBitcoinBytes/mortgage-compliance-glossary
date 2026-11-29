@@ -1,7 +1,10 @@
 {
   "slug": "wet-settlement",
   "term": "Wet settlement",
-  "aliases": [],
+  "aliases": [
+    "wet closing",
+    "wet funding"
+  ],
   "category": "closing",
   "definition": "A wet settlement is a closing at which the money is disbursed when the documents are signed, or so close to signing that the borrower leaves with the transaction funded, unlike dry funding. Some states require this. It is a state practice, not a federal form.",
   "details": "Consummation under Regulation Z is still the moment the borrower becomes obligated, which state law defines. Funding can be the same moment or a later one. The Closing Disclosure wait runs to consummation, not to the wire. A wet closing does not waive that wait. Good-funds laws in some states require collected funds before disbursement.",

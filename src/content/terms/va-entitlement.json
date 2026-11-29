@@ -1,7 +1,11 @@
 {
   "slug": "va-entitlement",
   "term": "VA entitlement",
-  "aliases": [],
+  "aliases": [
+    "VA guaranty entitlement",
+    "VA loan entitlement",
+    "veteran entitlement"
+  ],
   "category": "loan-programs",
   "definition": "VA entitlement is the amount of guaranty available to the veteran. Basic entitlement and bonus entitlement are handbook concepts. A remaining entitlement can support another VA loan. The dollar amounts VA publishes change. Do not treat a remembered entitlement dollar figure as current.",
   "details": "VA Pamphlet 26-7, Chapter 2, explains how to read the certificate and how entitlement is restored after a sale or a payoff. The guaranty is what protects the lender. It is not cash to the veteran. Using entitlement on one home can reduce what is left for the next, unless restoration rules are met.",

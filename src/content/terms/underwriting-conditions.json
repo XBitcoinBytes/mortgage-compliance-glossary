@@ -1,7 +1,12 @@
 {
   "slug": "underwriting-conditions",
   "term": "Underwriting conditions",
-  "aliases": [],
+  "aliases": [
+    "UW conditions",
+    "loan conditions",
+    "underwriting condition",
+    "conditions of approval"
+  ],
   "category": "underwriting",
   "definition": "Underwriting conditions are the items that must be documented or done before the lender will draw documents or fund the loan. They come from automated findings such as Desktop Underwriter or from the underwriter. A condition is not a suggestion.",
   "details": "Fannie Mae B3-2-11 describes the DU Underwriting Findings report, including verification messages and approval conditions. Clearing a condition means the document in the file satisfies it, not that a processor marked it received. A prior-to-document condition and a prior-to-funding condition are industry timing labels, not separate federal categories.",

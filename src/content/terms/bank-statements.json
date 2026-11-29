@@ -1,7 +1,9 @@
 {
   "slug": "bank-statements",
   "term": "Bank statements",
-  "aliases": [],
+  "aliases": [
+    "bank statement"
+  ],
   "category": "underwriting",
   "definition": "Bank statements show the balances and deposits in your accounts. Lenders read them to prove funds to close and reserves, and to spot large deposits that need an explanation. In some non-agency programs, statements are also used as income evidence. That is a different product.",
   "details": "The Fannie Mae Selling Guide sets the statement period and the large-deposit rule for agency loans. All pages, including pages that show only a zero balance, belong in the file. A non-QM bank-statement program that treats deposits as income is not a Fannie Mae or Freddie Mac method and still needs evidence of ability to repay under Regulation Z if the loan is covered.",

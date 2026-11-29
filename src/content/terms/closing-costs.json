@@ -1,7 +1,10 @@
 {
   "slug": "closing-costs",
   "term": "Closing costs",
-  "aliases": [],
+  "aliases": [
+    "settlement costs",
+    "closing cost"
+  ],
   "category": "closing",
   "definition": "Closing costs are the charges to complete the mortgage, other than the price of the house itself. They include lender fees, third-party services, taxes, prepaids, and the initial escrow deposit. There is no legal fixed amount. The Loan Estimate itemizes them so you can compare.",
   "details": "12 CFR 1026.37 organizes the costs on page 2. Which costs can rise is the tolerance rule in 12 CFR 1026.19(e), not a percentage of the price. Seller credits and lender credits reduce what you bring. They do not erase the costs. A worksheet that quotes one number without sections is not a Loan Estimate.",

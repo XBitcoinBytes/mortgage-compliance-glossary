@@ -1,7 +1,11 @@
 {
   "slug": "manufactured-housing",
   "term": "Manufactured housing",
-  "aliases": [],
+  "aliases": [
+    "manufactured home",
+    "manufactured homes",
+    "HUD-code home"
+  ],
   "category": "underwriting",
   "definition": "Manufactured housing is a home built to the federal HUD code in a factory and delivered to a site. It is not the same as a modular home or a mobile home under older labels. Whether the loan can be sold to Fannie Mae or Freddie Mac depends on the foundation, the title as real property, and the guide's other conditions.",
   "details": "The Fannie Mae Selling Guide and HUD Handbook 4000.1 each set manufactured-housing rules, including titling, foundations, and ineligible features. Do not invent a width or year cutoff. Chattel loans secured only by the home and not by the land are a different product and are often outside standard TRID real-property coverage. Title must show the home is real property when the program requires that.",

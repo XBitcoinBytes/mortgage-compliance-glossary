@@ -1,7 +1,11 @@
 {
   "slug": "negative-amortization",
   "term": "Negative amortization",
-  "aliases": [],
+  "aliases": [
+    "neg am",
+    "negative am",
+    "negative amortization loan"
+  ],
   "category": "closing",
   "definition": "Negative amortization means the payment does not cover the interest due, so the unpaid interest is added to the principal and the balance grows. The Loan Estimate says whether the loan has this feature. A qualified mortgage generally cannot.",
   "details": "12 CFR 1026.37 requires the disclosure. 12 CFR 1026.43 restricts negative amortization on qualified mortgages. An interest-only payment is different: the balance does not grow if the interest is paid, but principal is not reduced. A payment-option loan that allows a minimum payment below the interest due is the classic negative-amortization product.",

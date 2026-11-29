@@ -1,7 +1,11 @@
 {
   "slug": "payoff-statement",
   "term": "Payoff statement",
-  "aliases": [],
+  "aliases": [
+    "payoff letter",
+    "payoff quote",
+    "mortgage payoff statement"
+  ],
   "category": "servicing",
   "definition": "A payoff statement is the amount required to pay the loan in full on a stated date, including interest through that date and any fees the note allows. Regulation Z addresses how quickly a servicer must provide it. The exact timing and the exceptions are in the section and should be read there rather than shortened to a slogan.",
   "details": "12 CFR 1026.36 contains the payoff-statement requirement among the mortgage servicing provisions. A statement that expires, or that omits a fee the borrower will actually be charged, creates a closing problem. A request for the statement can also be a request for information under Regulation X. Prepayment penalties, if any, must be included and must themselves be lawful.",

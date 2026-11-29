@@ -1,7 +1,10 @@
 {
   "slug": "credit-inquiry",
   "term": "Credit inquiry",
-  "aliases": [],
+  "aliases": [
+    "credit inquiries",
+    "credit pull"
+  ],
   "category": "underwriting",
   "definition": "A credit inquiry is a record that someone looked at your credit. Recent inquiries can mean you applied for new debt. Lenders ask about them so a new car loan or credit card is not left out of the debt ratio.",
   "details": "Fannie Mae B3-5.3-04 addresses recent inquiries. The lender may need a letter and proof that no new debt was opened, or the payment on the new debt. Undisclosed debt discovered later can require an AUS resubmission under the data-accuracy rules. Inquiries from the mortgage process itself should be distinguished from inquiries for new credit.",

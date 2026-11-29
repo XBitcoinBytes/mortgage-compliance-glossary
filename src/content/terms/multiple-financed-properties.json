@@ -1,7 +1,10 @@
 {
   "slug": "multiple-financed-properties",
   "term": "Multiple financed properties",
-  "aliases": [],
+  "aliases": [
+    "multiple financed properties policy",
+    "financed properties policy"
+  ],
   "category": "underwriting",
   "definition": "If you already have other financed properties, the guide can limit how many you may have and can require extra reserves when the new loan is a second home or an investment property. The numeric cap and the reserve formula are in the Selling Guide and should be read there.",
   "details": "Fannie Mae B3-4.1-01 includes the reserve calculation tied to the number of financed properties. The guide also states which properties count, including properties owned by certain entities. A primary residence the borrower is selling may be treated differently from one they are keeping. Do not quote a property-count cap from memory.",

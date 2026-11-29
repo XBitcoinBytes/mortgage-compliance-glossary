@@ -1,7 +1,10 @@
 {
   "slug": "disparate-treatment",
   "term": "Disparate treatment",
-  "aliases": [],
+  "aliases": [
+    "disparate-treatment",
+    "disparate treatment discrimination"
+  ],
   "category": "compliance",
   "definition": "Disparate treatment means treating people differently because of a prohibited basis under the Equal Credit Opportunity Act or the Fair Housing Act. It includes an overt policy and unequal treatment that is less obvious, such as helping one applicant document income and not helping another who is similarly situated. It does not require a written rule.",
   "details": "Regulation B, 12 CFR 1002.4, and the Fair Housing Act both reach disparate treatment. Evidence can be emails, pricing exceptions, or a pattern in the files. A creditor's explanation must be the true reason and must not itself be discriminatory. Comparative file review is the usual exam technique.",

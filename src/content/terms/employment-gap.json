@@ -1,7 +1,10 @@
 {
   "slug": "employment-gap",
   "term": "Employment gap",
-  "aliases": [],
+  "aliases": [
+    "employment gaps",
+    "gap in employment"
+  ],
   "category": "underwriting",
   "definition": "An employment gap is a break in your work history. A short break may need only an explanation. A longer break, or a break before variable income, can keep that income from being used as stable monthly income until the guide's history is rebuilt. There is no single maximum gap in a statute.",
   "details": "Fannie Mae's income sections, including B3-3.1-01 and the employment-income topics, tell the lender how to treat a gap for the income type being used. A gap explained by school, military service, or a documented family reason is still judged against the income rule. The borrower should explain the gap. The explanation does not create income.",

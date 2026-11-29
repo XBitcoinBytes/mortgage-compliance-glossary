@@ -1,7 +1,10 @@
 {
   "slug": "electronic-consent",
   "term": "Electronic consent",
-  "aliases": [],
+  "aliases": [
+    "E-SIGN consent",
+    "consent to electronic delivery"
+  ],
   "category": "origination",
   "definition": "Electronic consent is your agreement to receive required mortgage disclosures electronically, after you show you can open them. It is the E-SIGN step. It does not mean you have agreed to the loan or given intent to proceed.",
   "details": "15 USC 7001 describes the consent, the right to paper, the hardware and software requirements, and withdrawal. A checkbox that says the consumer agrees to the loan is not this consent. The creditor should be able to show that the consumer consented before the electronic Loan Estimate or Closing Disclosure was used to satisfy a written-disclosure requirement.",

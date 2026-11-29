@@ -1,7 +1,13 @@
 {
   "slug": "transfer-taxes",
   "term": "Transfer taxes",
-  "aliases": [],
+  "aliases": [
+    "transfer tax",
+    "conveyance tax",
+    "documentary stamp tax",
+    "doc stamps",
+    "realty transfer tax"
+  ],
   "category": "closing",
   "definition": "Transfer taxes are state or local taxes on the transfer of the property. They are usually based on the price. On the Loan Estimate they are in Section E, and they are generally zero tolerance. Who pays them is a contract and local-custom question.",
   "details": "12 CFR 1026.19(e)(3)(i) puts transfer taxes in the group that may not increase. A change in the sale price can be new information that permits a revised estimate if the changed-circumstance rule is met. Recording fees in the same section are in the 10 percent group. Do not blend the two.",

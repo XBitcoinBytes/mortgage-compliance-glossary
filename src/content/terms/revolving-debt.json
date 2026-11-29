@@ -1,7 +1,10 @@
 {
   "slug": "revolving-debt",
   "term": "Revolving debt",
-  "aliases": [],
+  "aliases": [
+    "revolving credit",
+    "revolving accounts"
+  ],
   "category": "underwriting",
   "definition": "Revolving debt is an account you can draw, repay, and draw again, such as a credit card or some credit lines. If the credit report shows a payment, that payment is generally used in the debt-to-income ratio. If it shows a balance and no payment, the guide tells the lender what payment to use.",
   "details": "Fannie Mae B3-6-05 states the payment to use when the report does not show one. Do not invent a percentage of the balance. Read the current section. A HELOC secured by the subject property is also part of the combined loan-to-value analysis, which is separate from the monthly payment test. Paying a card down before closing can change the payment only if the supplement or the new statement is documented.",

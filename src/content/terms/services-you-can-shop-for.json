@@ -1,7 +1,11 @@
 {
   "slug": "services-you-can-shop-for",
   "term": "Services you can shop for",
-  "aliases": [],
+  "aliases": [
+    "shoppable services",
+    "Section C services",
+    "services you can shop"
+  ],
   "category": "origination",
   "definition": "Section C of the Loan Estimate lists services the creditor requires, such as title insurance or a survey, that you may shop for. You can use a provider on the creditor's written list or one you find yourself.",
   "details": "12 CFR 1026.37 assigns these charges to Section C. Tolerance treatment is in 12 CFR 1026.19(e)(3). If you choose a provider identified on the written list, the charge is generally part of the charges that, together with recording fees, may not increase by more than 10 percent in total. If you choose another provider, the charge is generally not limited by that percentage. The creditor still cannot require you to use an affiliate without meeting the affiliated-business rules.",

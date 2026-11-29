@@ -1,7 +1,11 @@
 {
   "slug": "pre-qualification",
   "term": "Pre-qualification",
-  "aliases": [],
+  "aliases": [
+    "prequalification",
+    "pre-qual",
+    "prequal"
+  ],
   "category": "origination",
   "definition": "A pre-qualification is an informal estimate of what you might borrow, usually from figures you provide and that the creditor has not verified. It is a conversation aid. It is not an underwriting decision and not a Loan Estimate.",
   "details": "Because income, credit, and the property are unverified, a pre-qualification does not start the TRID application clock unless the six Regulation Z items have in fact been received. A written worksheet must not be formatted to look like the Loan Estimate. If it is, the creditor may have issued a Loan Estimate and taken on its timing and tolerance duties.",

@@ -1,7 +1,10 @@
 {
   "slug": "dry-funding",
   "term": "Dry funding",
-  "aliases": [],
+  "aliases": [
+    "dry closing",
+    "dry settlement"
+  ],
   "category": "closing",
   "definition": "Dry funding, unlike a wet settlement, means the documents are signed and the money is disbursed later, after the lender or the title company reviews the package. It is common in some western states. The borrower has not received the funds, and the seller has not been paid, at the signing table.",
   "details": "This is state and investor practice. Consummation may still occur at signing if state law says the note obligates the borrower then. Prior-to-funding conditions can be cleared in the gap. The Closing Disclosure three-day wait still applies to consummation. A rescission period, if any, also runs before funding.",

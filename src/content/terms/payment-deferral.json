@@ -1,7 +1,10 @@
 {
   "slug": "payment-deferral",
   "term": "Payment deferral",
-  "aliases": [],
+  "aliases": [
+    "mortgage payment deferral",
+    "deferral of payments"
+  ],
   "category": "servicing",
   "definition": "A payment deferral moves missed amounts to the end of the loan, often without changing the interest rate or the monthly principal and interest. It is one way to exit a forbearance. It is not the same as capitalizing the arrears into a modification, and the available program is the one in the current investor guide.",
   "details": "Fannie Mae and Freddie Mac publish deferral options that have changed since the pandemic programs. Do not offer a closed program. Regulation X still governs the application review when 12 CFR 1024.41 applies. A deferral should say whether interest accrues on the deferred amount and when it is due.",

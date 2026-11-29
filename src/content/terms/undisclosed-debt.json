@@ -1,7 +1,10 @@
 {
   "slug": "undisclosed-debt",
   "term": "Undisclosed debt",
-  "aliases": [],
+  "aliases": [
+    "undisclosed liabilities",
+    "undisclosed liability"
+  ],
   "category": "underwriting",
   "definition": "Undisclosed debt is a loan or payment that was not on the original application or credit report and shows up later, often from a new inquiry or a monitoring service. It can change the debt ratio and the automated findings. Hiding it is not a paperwork issue only.",
   "details": "Fannie Mae B3-2-10 requires accurate DU data and resubmission when tolerances are exceeded. B3-5.3-04 addresses new credit inquiries. A debt the borrower opened after the application is new information. The lender adds the payment, resubmits if required, and, if the loan no longer qualifies, does not fund it.",

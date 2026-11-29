@@ -1,7 +1,11 @@
 {
   "slug": "escrow-account-disclosure",
   "term": "Escrow account disclosure",
-  "aliases": [],
+  "aliases": [
+    "initial escrow account statement",
+    "initial escrow statement",
+    "escrow account on the Loan Estimate"
+  ],
   "category": "closing",
   "definition": "The Loan Estimate says whether your loan will have an escrow account for taxes and insurance. A separate initial escrow disclosure lists the charges the servicer expects to pay from that account in the first year. One is a TRID statement. The other is a RESPA escrow statement.",
   "details": "12 CFR 1026.37 requires the Loan Estimate to state whether there will be an escrow account. 12 CFR 1024.17 requires the escrow accounting disclosures, including the initial statement. An HPML may be required to have an escrow under 12 CFR 1026.35. Waiving escrow when the rule requires one is not a borrower convenience.",

@@ -1,7 +1,10 @@
 {
   "slug": "early-intervention",
   "term": "Early intervention",
-  "aliases": [],
+  "aliases": [
+    "early intervention notice",
+    "early intervention (servicing)"
+  ],
   "category": "servicing",
   "definition": "Early intervention is the servicer's outreach soon after you miss payments. It includes trying to talk with you and sending a written notice about loss-mitigation options. The day counts are in Regulation X. The point is to start the conversation long before foreclosure.",
   "details": "12 CFR 1024.39 generally requires live contact by the 36th day of delinquency and a written notice by the 45th day, with exemptions and modifications, including for some small servicers and certain borrowers. Those day counts are the regulatory text. The written notice must include the information the section requires, including how to contact personnel who can discuss loss mitigation.",

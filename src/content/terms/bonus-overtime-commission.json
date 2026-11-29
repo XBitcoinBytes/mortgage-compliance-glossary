@@ -1,7 +1,9 @@
 {
   "slug": "bonus-overtime-commission",
   "term": "Bonus, overtime, and commission income",
-  "aliases": [],
+  "aliases": [
+    "bonus, overtime and commission income"
+  ],
   "category": "underwriting",
   "definition": "Bonus, overtime, and commission income can count toward stable monthly income if there is a history of receiving it and a reason to expect it to continue. A single large check is not a history. The guide, not a two-year slogan, states the documentation.",
   "details": "Fannie Mae B3-3.3-02 covers these income types. Unreimbursed employee expenses and a declining trend can reduce the amount. The lender calculates a monthly average from the documented history. Do not describe a universal two-year average as a statute. Follow the section, including any shorter history it allows.",

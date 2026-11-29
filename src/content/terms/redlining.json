@@ -1,7 +1,9 @@
 {
   "slug": "redlining",
   "term": "Redlining",
-  "aliases": [],
+  "aliases": [
+    "red-lining"
+  ],
   "category": "compliance",
   "definition": "Redlining is denying or discouraging credit in a geographic area because of the race, color, or national origin of the people who live there, or another protected characteristic. It can be a refusal to lend, a failure to market, or a branch and loan-officer pattern. It is not the same as a written credit-score cutoff applied everywhere.",
   "details": "The Fair Housing Act and ECOA are the main authorities. Examiners compare applications, originations, and marketing with the demographics of the assessment area, often using HMDA data. A lender can serve a wide area on paper and still discourage applicants from particular neighborhoods. This entry does not describe how to target or avoid a community.",

@@ -1,7 +1,11 @@
 {
   "slug": "trigger-terms",
   "term": "Trigger terms",
-  "aliases": [],
+  "aliases": [
+    "trigger term",
+    "advertising trigger terms",
+    "Regulation Z trigger terms"
+  ],
   "category": "compliance",
   "definition": "Trigger terms are specific credit terms in an advertisement that require additional disclosures. In closed-end credit, examples that Regulation Z treats as triggers include the amount or percentage of any down payment, the number of payments or the period of repayment, the amount of any payment, and the amount of any finance charge. The note rate by itself is not on that list.",
   "details": "12 CFR 1026.24 states the triggers and the required additional disclosures, including the APR and other terms. Open-end credit, such as a HELOC, has its own advertising triggers in the same section. Do not invent extra trigger terms, and do not omit one of the examples above. A payment that is interest-only or bought down must not be advertised as the ordinary payment.",

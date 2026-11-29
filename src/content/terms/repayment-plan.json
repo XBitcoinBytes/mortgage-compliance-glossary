@@ -1,7 +1,10 @@
 {
   "slug": "repayment-plan",
   "term": "Repayment plan",
-  "aliases": [],
+  "aliases": [
+    "mortgage repayment plan",
+    "repayment agreement"
+  ],
   "category": "servicing",
   "definition": "A repayment plan lets you catch up by paying your regular installment plus an extra amount for a stated time. The loan terms do not permanently change. If you complete the plan, the delinquency is cured. If you miss the plan, the servicer may return to the loss-mitigation review or to foreclosure as the rules allow.",
   "details": "The plan is an investor and servicing option reviewed inside the 12 CFR 1024.41 framework when it is part of a loss-mitigation application. The extra amount should be an amount the borrower can actually pay. A plan that fails immediately helps no one and may not meet the investor's guidelines.",

@@ -1,7 +1,10 @@
 {
   "slug": "home-equity-loan",
   "term": "Home equity loan",
-  "aliases": [],
+  "aliases": [
+    "home-equity loan",
+    "closed-end home equity loan"
+  ],
   "category": "loan-programs",
   "definition": "A home equity loan is a closed-end second mortgage for a fixed amount. You receive the money once and repay it on a schedule. It is not a HELOC. Because it is closed-end and secured by a home, TRID generally applies, and a right to cancel often applies when the home is your principal dwelling.",
   "details": "12 CFR 1026.19 requires the Loan Estimate and Closing Disclosure for covered closed-end loans. 12 CFR 1026.23 provides rescission for many non-purchase closed-end loans on a principal dwelling. The new second lien counts in the combined loan-to-value ratio of any first mortgage. Do not use HELOC disclosures for this product.",

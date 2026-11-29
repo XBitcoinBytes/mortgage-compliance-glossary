@@ -1,7 +1,13 @@
 {
   "slug": "settlement-agent",
   "term": "Settlement agent",
-  "aliases": [],
+  "aliases": [
+    "closing agent",
+    "escrow agent",
+    "closing attorney",
+    "settlement attorney",
+    "escrow officer"
+  ],
   "category": "closing",
   "definition": "The settlement agent is the person who conducts the closing, collects the funds, and disburses them. Depending on the state, that person may be a title company, an escrow company, or an attorney. The agent is not always the lender.",
   "details": "Regulation X treats settlement services broadly in 12 CFR 1024.2. The Closing Disclosure identifies the settlement agent under 12 CFR 1026.38. Wiring instructions should be verified with the agent by a phone number you look up, because fake instructions are a common fraud. The agent follows the lender's instructions and the title commitment.",

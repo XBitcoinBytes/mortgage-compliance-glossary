@@ -1,7 +1,10 @@
 {
   "slug": "demand-feature",
   "term": "Demand feature",
-  "aliases": [],
+  "aliases": [
+    "payable on demand",
+    "demand loan"
+  ],
   "category": "closing",
   "definition": "A demand feature lets the lender require early repayment of the loan for a reason other than your default. Most standard home mortgages do not have one. If the Loan Estimate says yes, the form explains the feature. Acceleration after default is a different concept.",
   "details": "12 CFR 1026.37 requires the disclosure. A true demand feature is rare in agency fixed-rate notes. Do not mark yes because the note lets the lender accelerate after a payment default. That is default acceleration, disclosed through the note and servicing practice, not this box.",

@@ -1,7 +1,11 @@
 {
   "slug": "lender-paid-compensation",
   "term": "Lender-paid compensation",
-  "aliases": [],
+  "aliases": [
+    "LPC",
+    "lender-paid LO compensation",
+    "lender paid compensation"
+  ],
   "category": "origination",
   "definition": "Lender-paid compensation is originator pay that the creditor pays, often from the price of the loan rather than from a separate borrower fee. The originator still may not be paid based on the rate or other terms, apart from loan amount.",
   "details": "12 CFR 1026.36(d) allows the creditor to pay the originator and forbids the consumer from also paying that originator on the same loan. A higher rate that produces a lender credit is a loan term. The originator's pay may not increase because that credit, or the rate that produced it, is larger. The credit itself is disclosed under 12 CFR 1026.37.",
@@ -26,7 +30,9 @@
   "reviewed": "2026-11-19",
   "es": {
     "term": "Compensación pagada por el prestamista",
-    "aliases": [],
+    "aliases": [
+      "LPC"
+    ],
     "definition": "La compensación pagada por el prestamista es el pago del originador que paga el acreedor, a menudo desde el precio del préstamo y no desde un cargo aparte del prestatario. El originador igual no puede recibir un pago basado en la tasa u otros términos, aparte del monto del préstamo.",
     "details": "12 CFR 1026.36(d) permite que el acreedor pague al originador y prohíbe que el consumidor también pague a ese originador en el mismo préstamo. Una tasa más alta que produce un crédito del prestamista es un término del préstamo. El pago del originador no puede aumentar porque ese crédito, o la tasa que lo produjo, sea mayor. El crédito se divulga según 12 CFR 1026.37.",
     "complianceNotes": "Separe el cálculo de la compensación del originador del crédito del prestamista que se muestra al consumidor. Un plan que paga más cuando la tasa es más alta está basado en un término. Documente qué método se eligió antes de emitir la Estimación del préstamo.",

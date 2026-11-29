@@ -1,7 +1,11 @@
 {
   "slug": "escrow-waiver",
   "term": "Escrow waiver",
-  "aliases": [],
+  "aliases": [
+    "impound waiver",
+    "waive escrow",
+    "escrow waivers"
+  ],
   "category": "servicing",
   "definition": "An escrow waiver means the lender does not collect a monthly escrow for taxes and insurance, and you pay those bills yourself. Some loans, including many higher-priced mortgage loans, cannot waive escrow. A lender may charge for the waiver. That charge is a price of the loan, not a tax.",
   "details": "12 CFR 1026.35 requires escrow on certain higher-priced loans, with exemptions. Fannie Mae's Selling Guide has its own conditions for an escrow waiver, often tied to loan-to-value and history. A waiver does not remove the duty to keep hazard insurance and to pay taxes. If the insurance lapses, force-placed insurance can follow.",

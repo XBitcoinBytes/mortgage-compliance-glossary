@@ -1,7 +1,10 @@
 {
   "slug": "arm-index",
   "term": "ARM index",
-  "aliases": [],
+  "aliases": [
+    "adjustable-rate mortgage index",
+    "ARM note index"
+  ],
   "category": "loan-programs",
   "definition": "The ARM index is the published rate the note uses when the interest rate adjusts. The new rate starts from the index plus the margin, then the caps apply. For new loans, the index should be a current one named in the note. LIBOR is not the standard index for new mortgage notes.",
   "details": "Regulation Z requires the index to be disclosed and beyond the creditor's control in the way 12 CFR 1026.20 and the ARM rules describe. The lookback is the date the index is read before the change. Replacement of legacy LIBOR notes is a servicing project with its own notices. Do not originate a new note on LIBOR.",

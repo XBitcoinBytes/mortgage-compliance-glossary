@@ -1,7 +1,10 @@
 {
   "slug": "anti-steering",
   "term": "Anti-steering",
-  "aliases": [],
+  "aliases": [
+    "anti-steering rule",
+    "loan originator anti-steering"
+  ],
   "category": "compliance",
   "definition": "The anti-steering rule prohibits a loan originator from directing a consumer to a loan that increases the originator's compensation, unless the originator satisfies the rule's safe harbor by presenting the loan options the section describes. It is a compensation rule. It is related to, but not the same as, fair-lending steering.",
   "details": "12 CFR 1026.36(e) states the ban and the safe harbor. The safe harbor generally involves presenting the consumer with loan options from a significant number of creditors with whom the originator regularly does business, including the lowest rate, the lowest points and fees, and the lowest rate without risky features, as the section defines those options. Read the current paragraph before you design the form. A creditor's own retail originator has a different analysis than a broker.",

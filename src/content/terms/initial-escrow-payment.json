@@ -1,7 +1,11 @@
 {
   "slug": "initial-escrow-payment",
   "term": "Initial escrow payment at closing",
-  "aliases": [],
+  "aliases": [
+    "initial escrow deposit",
+    "escrow deposit at closing",
+    "initial escrow payment"
+  ],
   "category": "origination",
   "definition": "The initial escrow payment is the deposit you make at closing to start the account the servicer will use to pay taxes and insurance. Section G of the Loan Estimate itemizes the months collected. It is not the same as the insurance premium in Section F.",
   "details": "12 CFR 1026.37 requires Section G. The amount that may be collected is limited by the escrow accounting rules in Regulation X, 12 CFR 1024.17, including the aggregate adjustment and the cushion of up to one-sixth of the estimated annual disbursements. Collecting extra months for comfort, beyond that rule, is a RESPA problem. The aggregate adjustment often appears as a negative number that reduces the deposit.",

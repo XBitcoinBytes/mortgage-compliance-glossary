@@ -1,7 +1,10 @@
 {
   "slug": "arm-margin",
   "term": "ARM margin",
-  "aliases": [],
+  "aliases": [
+    "adjustable-rate mortgage margin",
+    "ARM note margin"
+  ],
   "category": "loan-programs",
   "definition": "The margin is the fixed percentage added to the index to calculate the fully indexed rate on an adjustable-rate mortgage before caps. It does not change when the index changes. It is not the starting rate, which may be lower than the fully indexed rate during an initial fixed or discounted period.",
   "details": "The margin is a term of the note and is part of the ARM disclosures under Regulation Z. A larger margin means a higher rate after adjustment, even if the index is the same. It should be visible to the borrower before they lock. It is not a lender credit and not a discount point.",

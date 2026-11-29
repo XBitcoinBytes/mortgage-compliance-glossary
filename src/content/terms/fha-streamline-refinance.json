@@ -1,7 +1,11 @@
 {
   "slug": "fha-streamline-refinance",
   "term": "FHA streamline refinance",
-  "aliases": [],
+  "aliases": [
+    "FHA streamline",
+    "streamline refinance",
+    "FHA streamline refi"
+  ],
   "category": "loan-programs",
   "definition": "An FHA streamline refinance replaces an existing FHA loan with a new FHA loan using reduced documentation. The borrower must receive a net tangible benefit as the handbook defines it. An appraisal is not always required. The handbook states when. Do not assume it is never required and do not assume it always is.",
   "details": "HUD 4000.1 contains the streamline rules, including seasoning, payment history, and the net tangible benefit test. Mortgage insurance is recalculated under the current mortgagee letter. A streamline is not a cash-out refinance. Adding cash changes the product. TRID disclosures still apply to the new closed-end loan.",

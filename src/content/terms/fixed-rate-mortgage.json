@@ -1,7 +1,12 @@
 {
   "slug": "fixed-rate-mortgage",
   "term": "Fixed-rate mortgage",
-  "aliases": [],
+  "aliases": [
+    "FRM",
+    "fixed rate mortgage",
+    "fixed-rate loan",
+    "fixed rate loan"
+  ],
   "category": "loan-programs",
   "definition": "A fixed-rate mortgage keeps the same note rate for the full term. The principal and interest payment does not change because of an index. The total monthly payment can still change if taxes, insurance, or mortgage insurance change.",
   "details": "The Loan Estimate identifies a fixed-rate product under 12 CFR 1026.37. There is no ARM adjustment notice. The qualifying payment is generally the note payment plus taxes, insurance, and mortgage insurance. A temporary buydown can make the early payment lower than the note payment. That subsidy is not a fixed rate at the reduced level.",
@@ -27,7 +32,9 @@
   "reviewed": "2026-11-19",
   "es": {
     "term": "Hipoteca de tasa fija",
-    "aliases": [],
+    "aliases": [
+      "FRM"
+    ],
     "definition": "Una hipoteca de tasa fija mantiene la misma tasa del pagaré por todo el plazo. El pago de capital e interés no cambia por un índice. El pago mensual total igual puede cambiar si cambian los impuestos, el seguro o el seguro hipotecario.",
     "details": "La Estimación del préstamo identifica un producto de tasa fija según 12 CFR 1026.37. No hay aviso de ajuste de ARM. El pago de calificación por lo general es el pago del pagaré más impuestos, seguro y seguro hipotecario. Una reducción temporal puede hacer que el pago inicial sea menor que el pago del pagaré. Ese subsidio no es una tasa fija al nivel reducido.",
     "complianceNotes": "Divulgue tasa fija solo si la tasa del pagaré no puede cambiar. Explique que el depósito en garantía igual puede mover el pago total. No llame fija a una ARM híbrida porque los primeros años no se ajustan.",

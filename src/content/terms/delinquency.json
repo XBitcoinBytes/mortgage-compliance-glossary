@@ -1,7 +1,10 @@
 {
   "slug": "delinquency",
   "term": "Delinquency",
-  "aliases": [],
+  "aliases": [
+    "mortgage delinquency",
+    "delinquent payment"
+  ],
   "category": "servicing",
   "definition": "Delinquency means the loan is past due. Under the servicing rules it is the starting point for early intervention and for the 120-day limit on the first foreclosure step. One missed payment is a delinquency. It is not, by itself, a foreclosure.",
   "details": "Regulation X defines delinquency for the servicing rules. The contractual due date and the regulatory delinquency date should be aligned in the system. A partial payment may leave the loan delinquent. A forbearance agreement may treat the status differently and must be coded as the agreement and the investor require. Foreclosure is a later legal step.",

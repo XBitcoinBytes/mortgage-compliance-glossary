@@ -1,7 +1,9 @@
 {
   "slug": "permissible-purpose",
   "term": "Permissible purpose",
-  "aliases": [],
+  "aliases": [
+    "FCRA permissible purpose"
+  ],
   "category": "compliance",
   "definition": "A permissible purpose is a reason listed in the Fair Credit Reporting Act for which a consumer report may be obtained. For a mortgage, the usual purpose is a credit transaction involving the consumer. Curiosity, a referral source's request, or a spouse who is not applying is not automatically a purpose.",
   "details": "15 USC 1681b lists the purposes. A creditor with a permissible purpose may still have to make the adverse-action disclosures if it denies credit based on the report. Pulling a report before the consumer has asked for credit, or pulling a report on a person who only co-signed a different debt, needs its own analysis. Prescreening is a separate permissible purpose with its own rules.",

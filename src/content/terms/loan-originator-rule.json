@@ -1,7 +1,10 @@
 {
   "slug": "loan-originator-rule",
   "term": "Loan originator rule",
-  "aliases": [],
+  "aliases": [
+    "LO rule",
+    "loan originator compensation rule"
+  ],
   "category": "compliance",
   "definition": "The loan originator rule is the Regulation Z package that covers who counts as a loan originator, how they may be paid, how they must be qualified, and which steering and loan-document practices are banned. It sits beside the SAFE Act. The SAFE Act is the license. This rule is the conduct and pay standard.",
   "details": "12 CFR 1026.36 includes the compensation limits in paragraph (d), the anti-steering provisions in paragraph (e), and qualification and identification duties. It also reaches prohibited acts such as directing a consumer to a particular title provider in the circumstances the section describes. A compliant license does not prove the compensation plan is compliant.",

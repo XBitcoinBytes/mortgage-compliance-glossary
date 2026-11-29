@@ -1,7 +1,9 @@
 {
   "slug": "payment-during-transfer",
   "term": "Payment during a servicing transfer",
-  "aliases": [],
+  "aliases": [
+    "payments during servicing transfer"
+  ],
   "category": "servicing",
   "definition": "If you send an on-time payment to the old servicer during the protection period in the transfer rule, the new servicer cannot treat that payment as late. The point is to protect you while the companies change the address on the coupon. The length of the period is in the regulation.",
   "details": "12 CFR 1024.33 is the section. It also addresses application of the payment and late fees. This entry does not restate the day count so that servicing procedures are checked against the current sentence. A payment that was already late before the transfer is not cured by the protection.",

@@ -1,7 +1,10 @@
 {
   "slug": "comparisons-table",
   "term": "Comparisons table",
-  "aliases": [],
+  "aliases": [
+    "Loan Estimate comparisons",
+    "LE comparisons"
+  ],
   "category": "closing",
   "definition": "The comparisons table shows how much you will have paid in principal, interest, and mortgage insurance in five years, and how much principal you will have paid off. It also shows the APR and the total interest percentage. It is a comparison, not a bill.",
   "details": "12 CFR 1026.38 requires these comparisons on the Closing Disclosure, and 12 CFR 1026.37 requires related comparisons on the Loan Estimate. The five-year figures assume scheduled payments. They change if the loan amount, the rate, or mortgage insurance changes. The APR in the table should match the APR in the loan calculations.",

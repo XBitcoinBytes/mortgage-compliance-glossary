@@ -1,7 +1,12 @@
 {
   "slug": "arm-caps",
   "term": "ARM caps",
-  "aliases": [],
+  "aliases": [
+    "interest rate caps",
+    "initial adjustment cap",
+    "periodic cap",
+    "lifetime cap"
+  ],
   "category": "loan-programs",
   "definition": "ARM caps limit how much the interest rate can change at the first adjustment, at later adjustments, and over the life of the loan. They are contract terms. There is no single federal cap for every adjustable mortgage. The Loan Estimate discloses the caps that apply to the loan you are offered.",
   "details": "12 CFR 1026.37 requires the disclosure of the maximum rate and the adjustment limits. A 2/1/5 example means different things on different notes. Read the note's cap section rather than assuming a market shorthand. The index plus the margin can point above the cap. The cap wins. The adjustment notice later estimates the payment inside those caps.",

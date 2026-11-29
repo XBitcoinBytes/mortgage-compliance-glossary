@@ -1,7 +1,10 @@
 {
   "slug": "error-resolution",
   "term": "Error resolution",
-  "aliases": [],
+  "aliases": [
+    "error resolution procedures",
+    "servicing error resolution"
+  ],
   "category": "servicing",
   "definition": "Error resolution is the servicer's duty to investigate a covered error and to correct it or explain why it believes there was no error. Covered errors include failing to accept a payment, imposing an improper fee, and failing to credit a payment the way the section describes.",
   "details": "12 CFR 1024.35 is the procedure. The servicer generally acknowledges within five business days and responds within 30, with an extension the section allows. During the investigation the servicer may not furnish adverse information to a consumer reporting agency regarding a payment that is the subject of the notice, for the period the section states. A response that only says the account is correct, without the documents relied on, is weak.",

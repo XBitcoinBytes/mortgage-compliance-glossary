@@ -1,7 +1,10 @@
 {
   "slug": "acceleration",
   "term": "Acceleration",
-  "aliases": [],
+  "aliases": [
+    "acceleration clause",
+    "accelerate the loan"
+  ],
   "category": "servicing",
   "definition": "Acceleration is the lender's declaration, after default, that the full balance is due, if the note and state law allow it. It is a step toward foreclosure. It is not the demand feature box on the Loan Estimate, which is about requiring payment even without a default.",
   "details": "The note states the default and the right to accelerate. State law may require a notice and a chance to cure before acceleration is effective. Regulation X's 120-day rule and dual-tracking limits still apply to the foreclosure steps that follow. A reinstatement, if the note or state law allows it, undoes the acceleration if the borrower pays the required amount.",

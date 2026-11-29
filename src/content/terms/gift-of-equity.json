@@ -1,7 +1,9 @@
 {
   "slug": "gift-of-equity",
   "term": "Gift of equity",
-  "aliases": [],
+  "aliases": [
+    "equity gift"
+  ],
   "category": "underwriting",
   "definition": "A gift of equity is value the seller gives the buyer, usually a relative, by selling below the value or crediting equity. It is not cash in a bank account. Fannie Mae B3-4.3-05 says a gift of equity may not be used as reserves.",
   "details": "The guide requires a gift letter and treats the equity as a credit in the transaction, not as seasoned cash. The loan-to-value ratio still uses the guide's value rules. A gift of equity from a seller is also an interested-party issue that must be tested against contribution limits when the donor is not an acceptable gift donor under the gift section. Read both B3-4.3-04 and B3-4.3-05.",

@@ -1,7 +1,11 @@
 {
   "slug": "charge-off",
   "term": "Charge-off",
-  "aliases": [],
+  "aliases": [
+    "charge off",
+    "charged off",
+    "charged-off account"
+  ],
   "category": "underwriting",
   "definition": "A charge-off means the creditor wrote the debt off its books as a loss. You may still owe it, and a collector may still pursue it. A charge-off is a derogatory event. It is not the same thing as a bankruptcy discharge.",
   "details": "Fannie Mae B3-5.3-07 addresses significant derogatory credit, and the liability sections address whether any payment is included in the ratio. Waiting periods after a charge-off, if the guide has them, should be read from the current topic. Paying a charge-off at closing can be required, prohibited, or neutral depending on the program. Do not assume it must always be paid or that paying it always helps the score before funding.",

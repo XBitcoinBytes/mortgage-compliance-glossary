@@ -1,7 +1,9 @@
 {
   "slug": "foreclosure",
   "term": "Foreclosure",
-  "aliases": [],
+  "aliases": [
+    "mortgage foreclosure"
+  ],
   "category": "servicing",
   "definition": "Foreclosure is the legal process of enforcing the lien after default. Some states use a court. Others use a nonjudicial sale under the deed of trust. There is no single national foreclosure procedure. Federal servicing rules limit when the first step may be taken and what must pause if a loss-mitigation application is complete.",
   "details": "12 CFR 1024.41(f) generally bars the first foreclosure notice or filing until the borrower is more than 120 days delinquent, with exceptions in the section. The 120 days is regulatory. State law supplies the sale procedure, the reinstatement amount, and the borrower's rights after sale. The SCRA adds protections for servicemembers. A servicer must still evaluate a complete loss-mitigation application under the dual-tracking limits.",

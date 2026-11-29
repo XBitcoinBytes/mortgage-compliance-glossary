@@ -1,7 +1,11 @@
 {
   "slug": "usda-guarantee-fee",
   "term": "USDA guarantee fee",
-  "aliases": [],
+  "aliases": [
+    "USDA upfront guarantee fee",
+    "RD guarantee fee",
+    "Section 502 guarantee fee"
+  ],
   "category": "loan-programs",
   "definition": "The USDA guarantee fee is the upfront fee on a Section 502 guaranteed loan. It supports the guarantee. The rate is set in the program rules and changes. It can often be financed. It is not an FHA upfront premium and not a VA funding fee.",
   "details": "7 CFR Part 3555 and HB-1-3555, plus USDA notices, state the current percentage. Financing the fee increases the loan amount and must stay within the program's maximum. There is also an annual fee collected with the payment. Disclose them separately.",

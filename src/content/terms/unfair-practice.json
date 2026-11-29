@@ -1,7 +1,10 @@
 {
   "slug": "unfair-practice",
   "term": "Unfair act or practice",
-  "aliases": [],
+  "aliases": [
+    "unfair practice",
+    "unfair acts or practices"
+  ],
   "category": "compliance",
   "definition": "An unfair act or practice causes substantial injury to consumers, the injury is not reasonably avoidable, and it is not outweighed by benefits to consumers or to competition. That three-part test is in the statute and is part of UDAAP. A practice is not unfair merely because a borrower dislikes the price.",
   "details": "12 USC 5531(c) states the unfairness standard. Substantial injury is usually monetary harm. A consumer who was given a clear choice and the required disclosure may be able to avoid the injury. The benefits test looks at countervailing benefits. Do not add a fourth element. Mortgage servicing conduct, such as charging a fee the contract does not allow, is a common place the test is applied.",

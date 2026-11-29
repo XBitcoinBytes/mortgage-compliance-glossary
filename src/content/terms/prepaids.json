@@ -1,7 +1,11 @@
 {
   "slug": "prepaids",
   "term": "Prepaids",
-  "aliases": [],
+  "aliases": [
+    "prepaid items",
+    "prepaid expenses",
+    "pre-paids"
+  ],
   "category": "origination",
   "definition": "Prepaids are costs you pay at closing for a future period, before the monthly bills start. Section F of the Loan Estimate typically includes prepaid interest, homeowners insurance premium, and prepaid property taxes.",
   "details": "12 CFR 1026.37 places prepaids in Section F. Prepaid interest, property insurance premiums, and amounts placed in escrow have special tolerance treatment under 12 CFR 1026.19(e)(3)(iii): they can change, because they depend on the closing date, the insurance bill, or the tax bill. They are not a blank check. The amounts still have to be estimated in good faith.",

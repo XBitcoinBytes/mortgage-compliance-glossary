@@ -1,7 +1,10 @@
 {
   "slug": "loan-calculations",
   "term": "Loan calculations",
-  "aliases": [],
+  "aliases": [
+    "CD Loan Calculations",
+    "loan calculations table"
+  ],
   "category": "closing",
   "definition": "The loan calculations box on the Closing Disclosure shows the total of payments, the finance charge, the amount financed, the APR, and the total interest percentage. These are Truth in Lending figures. They are not the cash you bring to closing.",
   "details": "12 CFR 1026.38 requires the box. The finance charge and the APR come from Regulation Z's definitions. An inaccurate APR in this box can reset the three-business-day wait. The total of payments assumes the scheduled payments. It is larger than the loan amount because it includes interest.",

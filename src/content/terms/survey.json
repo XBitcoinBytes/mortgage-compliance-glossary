@@ -1,7 +1,11 @@
 {
   "slug": "survey",
   "term": "Survey",
-  "aliases": [],
+  "aliases": [
+    "property survey",
+    "land survey",
+    "mortgage survey"
+  ],
   "category": "closing",
   "definition": "A survey is a measurement of the property's boundaries and the location of improvements. Lenders and title companies use it to see encroachments and easements. It is not an appraisal and not a home inspection.",
   "details": "If the lender requires a survey and lets the consumer shop, the fee is a Section C charge under 12 CFR 1026.37 and the tolerance depends on the provider list. Some title policies insure without a new survey and take exception to matters a survey would show. State practice varies. There is no federal requirement that every purchase include a survey.",

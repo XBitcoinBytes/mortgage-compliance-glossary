@@ -1,7 +1,10 @@
 {
   "slug": "down-payment-assistance",
   "term": "Down payment assistance",
-  "aliases": [],
+  "aliases": [
+    "DPA",
+    "downpayment assistance"
+  ],
   "category": "loan-programs",
   "definition": "Down payment assistance is money from a housing agency or a nonprofit to help with the down payment or closing costs. It may be a grant, a deferred loan, or a second lien. It is not a personal gift from a relative, and the repayment terms decide how it is underwritten.",
   "details": "The Fannie Mae Selling Guide treats repayable assistance as subordinate financing and may treat it as a community second when the provider and the terms qualify. A forgivable grant is different from a lien that has a payment. That payment belongs in the debt ratio if the guide says so. The assistance does not remove the need for a minimum borrower contribution when the guide requires one.",
@@ -23,7 +26,9 @@
   "reviewed": "2026-11-19",
   "es": {
     "term": "Asistencia para el pago inicial",
-    "aliases": [],
+    "aliases": [
+      "DPA"
+    ],
     "definition": "La asistencia para el pago inicial es dinero de una agencia de vivienda o de una organización sin fines de lucro para ayudar con el pago inicial o los costos de cierre. Puede ser una subvención, un préstamo diferido o un segundo gravamen. No es un regalo personal de un familiar, y los términos de pago deciden cómo se suscribe.",
     "details": "La Selling Guide de Fannie Mae trata la asistencia reembolsable como financiamiento subordinado y puede tratarla como un segundo comunitario cuando el proveedor y los términos califican. Una subvención condonable es distinta de un gravamen que tiene un pago. Ese pago pertenece a la relación de deudas si la guía lo dice. La asistencia no elimina la necesidad de una aportación mínima del prestatario cuando la guía la exige.",
     "complianceNotes": "Lea los documentos de la asistencia antes de fijar. Ingrese cualquier gravamen en la CLTV. No codifique un segundo gravamen como un regalo.",

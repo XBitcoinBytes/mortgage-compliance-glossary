@@ -1,7 +1,10 @@
 {
   "slug": "settlement-service",
   "term": "Settlement service",
-  "aliases": [],
+  "aliases": [
+    "settlement services",
+    "RESPA settlement service"
+  ],
   "category": "origination",
   "definition": "A settlement service is work done for a covered mortgage closing, such as title, appraisal, document preparation, or the closing itself. The term matters because paying someone for a referral of that business is illegal.",
   "details": "Regulation X defines settlement service broadly in 12 CFR 1024.2. RESPA Section 8, 12 USC 2607 and 12 CFR 1024.14, prohibits kickbacks and unearned fees for referrals of settlement-service business. A bona fide payment for actual services is different from a payment for the referral. The Loan Estimate is where the consumer sees the charges for those services.",

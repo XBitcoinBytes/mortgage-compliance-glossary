@@ -1,7 +1,10 @@
 {
   "slug": "hybrid-arm",
   "term": "Hybrid ARM",
-  "aliases": [],
+  "aliases": [
+    "hybrid adjustable-rate mortgage",
+    "fixed-period ARM"
+  ],
   "category": "loan-programs",
   "definition": "A hybrid ARM has a fixed interest rate for an initial period and then adjusts. A 5/6 ARM is fixed for five years and then can adjust every six months. Those numbers are product names. The caps and the index are in the note, not in a universal federal schedule.",
   "details": "The Loan Estimate must describe the product under 12 CFR 1026.37 so the borrower can see the fixed period and that the rate can change. Agency eligibility for a particular ARM plan is in the Selling Guide. The qualifying rate may not be the start rate. Do not advertise the fixed period as if the loan were fixed for the full term.",

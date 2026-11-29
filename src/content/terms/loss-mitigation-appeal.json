@@ -1,7 +1,11 @@
 {
   "slug": "loss-mitigation-appeal",
   "term": "Loss mitigation appeal",
-  "aliases": [],
+  "aliases": [
+    "loss mit appeal",
+    "appeal of loss mitigation denial",
+    "appeal of denial of loss mitigation"
+  ],
   "category": "servicing",
   "definition": "You may appeal the denial of certain loan-modification options when Regulation X gives that right. The appeal is not available for every loss-mitigation denial. It has a deadline, and the foreclosure sale generally cannot occur while a proper appeal is pending.",
   "details": "12 CFR 1024.41 states which denials may be appealed, who must review the appeal, and the time to decide. The right is focused on loan-modification denials that meet the section's conditions, not on every forbearance or short-sale decision. A sale scheduled inside the appeal protection has to be stopped.",

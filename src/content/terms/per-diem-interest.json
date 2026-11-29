@@ -1,7 +1,11 @@
 {
   "slug": "per-diem-interest",
   "term": "Per diem interest",
-  "aliases": [],
+  "aliases": [
+    "daily interest",
+    "odd-days interest",
+    "per diem"
+  ],
   "category": "closing",
   "definition": "Per-diem interest is one day's interest on the loan. Prepaid interest is that daily amount multiplied by the number of days until the first payment period. The day-count method, such as 365 or 360, should match the note.",
   "details": "The Loan Estimate discloses the resulting prepaid interest in Section F under 12 CFR 1026.37. A mismatch between a 360-day quote and a 365-day note changes the cash to close. The amount is allowed to vary with the closing date under the tolerance rule, but the math itself should be reproducible from the rate and the amount.",

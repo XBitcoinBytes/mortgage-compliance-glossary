@@ -1,7 +1,9 @@
 {
   "slug": "escrow-surplus",
   "term": "Escrow surplus",
-  "aliases": [],
+  "aliases": [
+    "escrow overage"
+  ],
   "category": "servicing",
   "definition": "An escrow surplus is money in the account above the target balance, including the allowed cushion, after the annual analysis. If the surplus meets the regulation's refund threshold, the servicer refunds it. A smaller surplus may be credited to next year's account.",
   "details": "12 CFR 1024.17 states the refund rule. The figure long used in the text is a surplus of $50 or more, which must be refunded within the time the section states. Confirm the current text before you build the letter, because a procedure should not outlive an amendment. A surplus is not a gift. It is the borrower's money.",

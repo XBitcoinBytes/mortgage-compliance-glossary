@@ -1,7 +1,11 @@
 {
   "slug": "approve-eligible",
   "term": "Approve/Eligible",
-  "aliases": [],
+  "aliases": [
+    "Approve Eligible",
+    "DU Approve/Eligible",
+    "A/E"
+  ],
   "category": "underwriting",
   "definition": "Approve/Eligible is a Desktop Underwriter recommendation that the loan meets Fannie Mae's credit-risk assessment and eligibility rules, if the data are accurate and every condition is cleared. It is not a funding commitment and not a Loan Estimate.",
   "details": "Selling Guide B3-2-05 describes the recommendation, including the limited waiver of certain representations when the guide's conditions are met. B3-2-01 says the lender must confirm the data, review the credit report, and investigate information DU did not analyze. A later change to income or loan amount can invalidate the finding if it exceeds DU tolerances in B3-2-10.",
@@ -29,7 +33,8 @@
   "es": {
     "term": "Approve/Eligible",
     "aliases": [
-      "Aprobado/Elegible"
+      "Aprobado/Elegible",
+      "A/E"
     ],
     "definition": "Approve/Eligible es una recomendación de Desktop Underwriter de que el préstamo cumple la evaluación de riesgo de crédito y las reglas de elegibilidad de Fannie Mae, si los datos son exactos y se levanta cada condición. No es un compromiso de desembolso ni una Estimación del préstamo.",
     "details": "La Selling Guide B3-2-05 describe la recomendación, incluida la renuncia limitada de ciertas declaraciones cuando se cumplen las condiciones de la guía. B3-2-01 dice que el prestamista debe confirmar los datos, revisar el informe de crédito e investigar la información que DU no analizó. Un cambio posterior del ingreso o del monto puede invalidar el hallazgo si excede las tolerancias de DU en B3-2-10.",

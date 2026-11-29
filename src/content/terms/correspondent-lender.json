@@ -1,7 +1,10 @@
 {
   "slug": "correspondent-lender",
   "term": "Correspondent lender",
-  "aliases": [],
+  "aliases": [
+    "correspondent lending",
+    "correspondent channel"
+  ],
   "category": "origination",
   "definition": "A correspondent lender originates and funds a mortgage in its own name and then sells it. On that loan it is the creditor. It is not the same thing as a broker, and it is not the same thing as table funding, where another company provides the money at the closing table.",
   "details": "Creditor status follows 12 CFR 1026.2: the person to whom the obligation is initially payable. Regulation X defines table funding separately in 12 CFR 1024.2. A correspondent uses its own warehouse line and is identified as the lender on the note and the Loan Estimate. Compensation and disclosure duties attach to that creditor and to any loan originators it employs.",

@@ -1,7 +1,10 @@
 {
   "slug": "bona-fide-discount-point",
   "term": "Bona fide discount point",
-  "aliases": [],
+  "aliases": [
+    "bona fide discount points",
+    "bona fide points"
+  ],
   "category": "origination",
   "definition": "A bona fide discount point is a point that truly buys down the rate, under the tests in Regulation Z, and that may be left out of the qualified-mortgage and high-cost points-and-fees calculation. Not every charge labeled a point qualifies.",
   "details": "The exclusion is in 12 CFR 1026.32(b), and the qualified-mortgage cap uses that definition through 12 CFR 1026.43. The dollar thresholds that decide which percentage cap applies are adjusted periodically. Do not rely on last year's cutoff. The starting rate, the rate reduction, and whether the points are bona fide all have to be documented. Average-prime-offer comparisons in the rule should be read from the current section.",

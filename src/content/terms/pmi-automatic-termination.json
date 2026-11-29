@@ -1,7 +1,11 @@
 {
   "slug": "pmi-automatic-termination",
   "term": "Automatic PMI termination",
-  "aliases": [],
+  "aliases": [
+    "HPA automatic termination",
+    "78 percent PMI termination",
+    "PMI 78% termination"
+  ],
   "category": "servicing",
   "definition": "Automatic termination ends borrower-paid PMI on the termination date even if you do not ask, if you are current. That date is based on the principal balance reaching 78 percent of original value on the amortization schedule. If you are not current, termination waits until you are.",
   "details": "12 USC 4902(b) is automatic termination. The statute also provides a final termination at the midpoint of the amortization period for loans that have not already terminated, with the conditions in the text. The servicer must stop charging premiums and must return unearned premium. Being delinquent on the termination date delays the end. It does not cancel the right forever.",

@@ -1,7 +1,10 @@
 {
   "slug": "collection-account",
   "term": "Collection account",
-  "aliases": [],
+  "aliases": [
+    "collection accounts",
+    "account in collection"
+  ],
   "category": "underwriting",
   "definition": "A collection account is a debt a creditor has sent to a collector or sold. It can still be owed. Whether you must pay it before closing, and whether a payment is counted in your debt ratio, depends on the program and the guide. There is no single payoff rule for every collection.",
   "details": "Fannie Mae's liability sections, including B3-6-05, and the derogatory-credit topic address collections. FHA and USDA handbooks have their own payoff and capacity tests. Medical and non-medical collections are often treated differently. A letter that disputes the debt does not remove it unless the guide says a dispute may be set aside.",

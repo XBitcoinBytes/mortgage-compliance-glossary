@@ -1,7 +1,10 @@
 {
   "slug": "hpml-escrow",
   "term": "HPML escrow requirement",
-  "aliases": [],
+  "aliases": [
+    "HPML escrow",
+    "higher-priced mortgage escrow rule"
+  ],
   "category": "compliance",
   "definition": "Certain higher-priced mortgage loans must have an escrow account for taxes and insurance. The borrower cannot simply waive it. The requirement is in Regulation Z, separate from an investor's own escrow rule.",
   "details": "12 CFR 1026.35(b) states the escrow requirement and the exemptions, including some small creditors and some loans the section excludes. Exemption thresholds that use dollars or origination counts are adjusted or defined in the regulation. Do not apply an exemption from a remembered loan count. The escrow that is established still follows Regulation X accounting.",

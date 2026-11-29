@@ -1,7 +1,10 @@
 {
   "slug": "portfolio-loan",
   "term": "Portfolio loan",
-  "aliases": [],
+  "aliases": [
+    "portfolio mortgage",
+    "held in portfolio"
+  ],
   "category": "loan-programs",
   "definition": "A portfolio loan is a mortgage the lender keeps on its own books. The lender can use its own guidelines. If the loan is a covered mortgage, ability to repay still applies. Keeping the loan does not erase Regulation Z.",
   "details": "12 CFR 1026.43 applies to covered portfolio loans, including the qualified-mortgage options that may be available to some small creditors. A portfolio jumbo is still subject to TRID if it is a covered closed-end loan. The lender's overlay can be tighter or looser than the Selling Guide. Looser does not mean undocumented.",

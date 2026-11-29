@@ -1,7 +1,10 @@
 {
   "slug": "disparate-impact",
   "term": "Disparate impact",
-  "aliases": [],
+  "aliases": [
+    "disparate-impact",
+    "discriminatory effect"
+  ],
   "category": "compliance",
   "definition": "Disparate impact is a theory that a neutral policy can violate fair-lending law if it disproportionately harms people on a prohibited basis and is not justified by a legitimate business need, or if a less discriminatory alternative would serve that need. It is fact-specific. A statistical gap by itself is not a final finding of liability.",
   "details": "The Fair Housing Act and Regulation B are the authorities examiners and courts discuss. The legal standard has been litigated and can change. A lender that uses a minimum loan amount, a credit-score overlay, or a geography limit should be able to explain the business need and should look at the effect. Do not treat every difference in approval rates as a violation, and do not ignore a large unexplained difference.",

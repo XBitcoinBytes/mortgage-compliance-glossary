@@ -1,7 +1,10 @@
 {
   "slug": "conditional-approval",
   "term": "Conditional approval",
-  "aliases": [],
+  "aliases": [
+    "conditionally approved",
+    "approved with conditions"
+  ],
   "category": "underwriting",
   "definition": "A conditional approval means the underwriter will approve the loan if the listed conditions are met. It is not clear to close. If a condition fails, the approval can be withdrawn and, if the application is denied, an adverse-action notice is required.",
   "details": "Automated findings under B3-2-11 are themselves conditional on the messages. A manual conditional approval should state the conditions in writing. Marketing a conditional approval as a final approval is misleading. The Loan Estimate and lock are separate from this credit status.",

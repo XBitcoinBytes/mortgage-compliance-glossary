@@ -1,7 +1,13 @@
 {
   "slug": "fha-203k",
   "term": "FHA 203(k)",
-  "aliases": [],
+  "aliases": [
+    "203(k)",
+    "203k",
+    "FHA 203k",
+    "FHA rehabilitation loan",
+    "203(k) rehabilitation mortgage"
+  ],
   "category": "loan-programs",
   "definition": "The FHA 203(k) is a rehabilitation mortgage that finances the purchase or refinance of a home plus repairs. HUD offers a limited version and a standard version. The repair limits, the consultant rules, and the draws are in Handbook 4000.1. Do not quote a repair cap from memory.",
   "details": "4000.1 distinguishes the limited 203(k) from the standard 203(k), including when a consultant is required and which repairs are eligible. The loan still has FHA mortgage insurance. Renovation programs from Fannie Mae, such as HomeStyle, are different products. A draw schedule holds back repair funds. Those funds are not cash to the borrower for unrestricted use.",

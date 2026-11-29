@@ -1,7 +1,11 @@
 {
   "slug": "manual-underwriting",
   "term": "Manual underwriting",
-  "aliases": [],
+  "aliases": [
+    "manual UW",
+    "manually underwritten",
+    "manual underwrite"
+  ],
   "category": "underwriting",
   "definition": "Manual underwriting means a person, not an automated underwriting system, makes the credit decision using the guide's risk factors. It is required when the system refers the file or when the product is not eligible for an automated decision. The underwriter signs the analysis.",
   "details": "Fannie Mae B3-1-01 is the comprehensive risk assessment for manual loans. Documentation is usually heavier than on an Approve recommendation, and the debt-to-income maximums in B3-6-02 can be tighter. FHA manual underwriting follows HUD 4000.1, including compensating factors. A lender may not manually approve a loan the investor says must receive an automated approval.",

@@ -1,7 +1,10 @@
 {
   "slug": "cash-to-close-calculation",
   "term": "Calculating cash to close",
-  "aliases": [],
+  "aliases": [
+    "cash-to-close calculation",
+    "cash to close table"
+  ],
   "category": "closing",
   "definition": "The cash-to-close calculation is the table that starts from the Loan Estimate figure and shows what changed, ending at the final cash the borrower brings or receives. On the Closing Disclosure it should agree with the summaries of transactions on page 3.",
   "details": "12 CFR 1026.37 requires the table on the Loan Estimate. 12 CFR 1026.38 requires the comparison version on the Closing Disclosure. A mismatch between the table and page 3 is a form error even if the wire amount happens to be right. Credits, payoffs, and prorations are the usual reasons the number moves.",

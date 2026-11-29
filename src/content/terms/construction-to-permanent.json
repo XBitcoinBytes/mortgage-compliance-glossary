@@ -1,7 +1,11 @@
 {
   "slug": "construction-to-permanent",
   "term": "Construction-to-permanent loan",
-  "aliases": [],
+  "aliases": [
+    "construction to permanent",
+    "construction-to-perm",
+    "C2P"
+  ],
   "category": "loan-programs",
   "definition": "A construction-to-permanent loan finances building the home and then converts to a mortgage you pay over time. One closing can cover both phases, or there can be two transactions. How many Loan Estimates are required is a technical Regulation Z question.",
   "details": "12 CFR 1026.17(c)(6) and the TRID rules in 1026.19 address construction and construction-permanent disclosure options. The creditor's choice of treating the phases as one transaction or as more than one changes the disclosures. Those options are easy to apply incorrectly. Draws during construction are not the permanent payment.",
@@ -25,7 +29,8 @@
   "es": {
     "term": "Préstamo de construcción a permanente",
     "aliases": [
-      "préstamo de construcción-permanente"
+      "préstamo de construcción-permanente",
+      "C2P"
     ],
     "definition": "Un préstamo de construcción a permanente financia la construcción de la vivienda y luego se convierte en una hipoteca que usted paga a lo largo del tiempo. Un cierre puede cubrir ambas fases, o puede haber dos transacciones. Cuántas Estimaciones del préstamo se exigen es una cuestión técnica del Reglamento Z.",
     "details": "12 CFR 1026.17(c)(6) y las reglas de TRID en 1026.19 tratan las opciones de divulgación de construcción y de construcción a permanente. La elección del acreedor de tratar las fases como una transacción o como más de una cambia las divulgaciones. Esas opciones son fáciles de aplicar mal. Los desembolsos durante la construcción no son el pago permanente.",

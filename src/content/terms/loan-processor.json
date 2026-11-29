@@ -1,7 +1,10 @@
 {
   "slug": "loan-processor",
   "term": "Loan processor",
-  "aliases": [],
+  "aliases": [
+    "mortgage processor",
+    "loan processing"
+  ],
   "category": "origination",
   "definition": "A loan processor collects documents, orders verifications, and keeps the file moving after the application is taken. Processing is support work. It becomes loan-originator work if the person takes the application or negotiates the rate or terms for pay.",
   "details": "The SAFE Act and 12 CFR 1026.36 define a loan originator by activity. Whether a processor needs a license depends on whether that activity is present, and on state law. It is not accurate to say processors are never licensed, or that they always are. Clerical updates at a loan officer's direction are the core of the processing role.",

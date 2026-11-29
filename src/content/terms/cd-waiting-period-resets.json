@@ -1,7 +1,11 @@
 {
   "slug": "cd-waiting-period-resets",
   "term": "Closing Disclosure waiting-period reset",
-  "aliases": [],
+  "aliases": [
+    "CD waiting-period reset",
+    "Closing Disclosure waiting period",
+    "Closing Disclosure 3-day reset"
+  ],
   "category": "closing",
   "definition": "Only three changes require a new three-business-day wait after a Closing Disclosure: the APR becomes inaccurate under the regulation, the loan product changes, or a prepayment penalty is added. Other corrections can require a new Closing Disclosure without restarting the wait. Not every fee change resets the clock.",
   "details": "12 CFR 1026.19(f)(2)(ii) lists those three events. APR accuracy is measured under 12 CFR 1026.22. A product change means the product disclosed, such as from a fixed rate to an ARM, not a small pricing tweak. Adding a prepayment penalty is the third event. A tolerance cure is handled under the cure provision and does not, by itself, reset the wait.",

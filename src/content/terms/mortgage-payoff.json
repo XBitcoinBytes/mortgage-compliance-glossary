@@ -1,7 +1,10 @@
 {
   "slug": "mortgage-payoff",
   "term": "Mortgage payoff",
-  "aliases": [],
+  "aliases": [
+    "loan payoff",
+    "mortgage pay-off"
+  ],
   "category": "servicing",
   "definition": "A mortgage payoff is payment of the full amount required to satisfy the loan. After payoff, the lender or servicer should release the lien and refund any remaining escrow, and private mortgage insurance premiums should stop. State law sets how the release is recorded.",
   "details": "The payoff figure comes from the payoff statement under 12 CFR 1026.36. A prepayment penalty, if the note has a lawful one, is included. Escrow surplus after payoff is the borrower's money. PMI termination at payoff is practical as well as statutory for loans already past the HPA dates. The release document is a state filing. A delay can cloud title.",

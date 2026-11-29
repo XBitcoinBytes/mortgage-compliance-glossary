@@ -1,7 +1,11 @@
 {
   "slug": "valuation-independence",
   "term": "Valuation independence",
-  "aliases": [],
+  "aliases": [
+    "appraiser independence",
+    "Reg Z valuation independence",
+    "appraiser independence rule"
+  ],
   "category": "compliance",
   "definition": "Valuation independence is the Regulation Z rule that the person who prepares an appraisal or other valuation must not be coerced, and that their pay must not depend on hitting a value. It applies beyond the agency Appraiser Independence Requirements. A broker price opinion used as a valuation can be covered.",
   "details": "12 CFR 1026.42 prohibits causing the value to be based on a desired result, and it restricts conflicts and compensation. Asking an appraiser to consider additional comparable sales is different from telling the appraiser the number the loan needs. The rule has a safe harbor for reasonable compensation and for certain communications. Read it before you write the email.",

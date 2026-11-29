@@ -1,7 +1,11 @@
 {
   "slug": "condominium-project",
   "term": "Condominium project review",
-  "aliases": [],
+  "aliases": [
+    "condo project review",
+    "condo review",
+    "condominium project approval"
+  ],
   "category": "underwriting",
   "definition": "A condominium project review looks at the whole building or association, not only the unit you are buying. The agency must be willing to accept the project. A unit appraisal does not do that work. A project the agencies will not accept is often called non-warrantable in market speech.",
   "details": "The Fannie Mae Selling Guide sets project-review methods, ineligible characteristics, and documents such as budgets, insurance, and delinquency information. Owner-occupancy and delinquency percentages are in the guide and change. Do not quote them from memory. Limited reviews and full reviews are different paths. A non-warrantable condo may still be a portfolio loan, but it is not a standard agency delivery.",

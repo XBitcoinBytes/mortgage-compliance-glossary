@@ -1,7 +1,10 @@
 {
   "slug": "ginnie-mae",
   "term": "Ginnie Mae",
-  "aliases": [],
+  "aliases": [
+    "GNMA",
+    "Government National Mortgage Association"
+  ],
   "category": "loan-programs",
   "definition": "Ginnie Mae guarantees securities backed by pools of FHA, VA, USDA, and certain other government loans. It does not buy loans the way Fannie Mae and Freddie Mac do, and it does not set FHA credit policy. The lender still underwrites to the agency handbook.",
   "details": "Ginnie Mae's role is the guarantee of the security, which lets lenders fund government loans. A conventional loan is not pooled in a standard Ginnie Mae security. Servicers of Ginnie Mae pools have issuer duties on top of the agency servicing rules. Investors in the security are not the borrower's point of contact.",
@@ -24,7 +27,8 @@
   "es": {
     "term": "Ginnie Mae",
     "aliases": [
-      "Asociación Hipotecaria Nacional Gubernamental"
+      "Asociación Hipotecaria Nacional Gubernamental",
+      "GNMA"
     ],
     "definition": "Ginnie Mae garantiza valores respaldados por grupos de préstamos FHA, VA, USDA y ciertos otros préstamos del gobierno. No compra préstamos como lo hacen Fannie Mae y Freddie Mac, y no fija la política de crédito de la FHA. El prestamista igual suscribe según el manual de la agencia.",
     "details": "El papel de Ginnie Mae es la garantía del valor, que permite a los prestamistas financiar préstamos del gobierno. Un préstamo convencional no se agrupa en un valor estándar de Ginnie Mae. Los administradores de grupos de Ginnie Mae tienen deberes de emisor además de las reglas de administración de la agencia. Los inversionistas del valor no son el contacto del prestatario.",

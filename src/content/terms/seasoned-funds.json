@@ -1,7 +1,10 @@
 {
   "slug": "seasoned-funds",
   "term": "Seasoned funds",
-  "aliases": [],
+  "aliases": [
+    "seasoning of funds",
+    "seasoned assets"
+  ],
   "category": "underwriting",
   "definition": "Seasoned funds are money that has been in your account long enough, under the guide, that the lender does not have to trace the original deposit the same way as a large deposit. They are still your funds. The seasoning period is a guide rule, not a statute.",
   "details": "The Fannie Mae Selling Guide describes when funds are considered seasoned and when a large deposit still must be sourced. Moving money from an undisclosed account into the borrower's account the week before closing does not make it seasoned. The lender should read the current section for the number of days rather than rely on memory.",

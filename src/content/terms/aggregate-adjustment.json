@@ -1,7 +1,9 @@
 {
   "slug": "aggregate-adjustment",
   "term": "Aggregate adjustment",
-  "aliases": [],
+  "aliases": [
+    "aggregate accounting adjustment"
+  ],
   "category": "closing",
   "definition": "The aggregate adjustment is the line that keeps the lender from collecting more escrow at closing than Regulation X allows. It is often negative, which reduces the deposit. It is not a lender credit and not a discount.",
   "details": "12 CFR 1024.17 is the escrow accounting rule, including the aggregate analysis and the cushion of up to one-sixth of estimated annual disbursements, which is two months, unless a smaller cushion is required. 12 CFR 1026.38 requires the adjustment to appear with the initial escrow payment. Collecting a flat number of months without the analysis can over-collect.",

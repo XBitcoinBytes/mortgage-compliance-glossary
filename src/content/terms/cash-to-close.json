@@ -1,7 +1,10 @@
 {
   "slug": "cash-to-close",
   "term": "Cash to close",
-  "aliases": [],
+  "aliases": [
+    "funds to close",
+    "cash-to-close"
+  ],
   "category": "origination",
   "definition": "Cash to close is the amount you must bring, or that you receive, to finish the transaction. It includes the down payment and closing costs, minus deposits, seller credits, and lender credits. It is the bottom line, not a single fee.",
   "details": "12 CFR 1026.37 requires the Calculating Cash to Close table on the Loan Estimate, and 12 CFR 1026.38 requires the Closing Disclosure version that compares the final number with the Loan Estimate. A change in the loan amount, credits, or prorations changes the cash. Tolerance rules still apply to the individual charges inside the number.",

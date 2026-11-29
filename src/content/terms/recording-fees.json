@@ -1,7 +1,11 @@
 {
   "slug": "recording-fees",
   "term": "Recording fees",
-  "aliases": [],
+  "aliases": [
+    "recording fee",
+    "recordation fees",
+    "recording charges"
+  ],
   "category": "closing",
   "definition": "Recording fees are the government charges to record the deed and the mortgage or deed of trust in the land records. They are in Section E. Together with certain shoppable services, they are in the 10 percent cumulative tolerance, not the zero-tolerance group.",
   "details": "12 CFR 1026.19(e)(3)(ii) includes recording fees in the 10 percent bucket. Transfer taxes, which are also government charges in Section E, are generally zero tolerance. Do not put both on one line and then apply one bucket to the total. The amounts come from the county or the title company and can change if the loan amount or the page count changes.",

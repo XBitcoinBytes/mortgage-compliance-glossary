@@ -1,7 +1,9 @@
 {
   "slug": "conforming-loan",
   "term": "Conforming loan",
-  "aliases": [],
+  "aliases": [
+    "conforming mortgage"
+  ],
   "category": "loan-programs",
   "definition": "A conforming loan is a conventional mortgage that meets the FHFA loan limit for the county and the Fannie Mae or Freddie Mac guide. It can be sold to those companies. The dollar limit changes. This glossary does not print this year's number.",
   "details": "FHFA publishes the baseline limit and higher limits in designated high-cost areas. A loan at or under the limit is not automatically eligible. Credit, property, and mortgage insurance still have to meet the guide. A loan above the local limit is jumbo even if it would have been conforming in another county.",

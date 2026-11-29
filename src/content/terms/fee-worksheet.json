@@ -1,7 +1,10 @@
 {
   "slug": "fee-worksheet",
   "term": "Fee worksheet",
-  "aliases": [],
+  "aliases": [
+    "fee sheet",
+    "itemized fee worksheet"
+  ],
   "category": "origination",
   "definition": "A fee worksheet is an early, unofficial list of possible costs a creditor may show before you have applied. It is a conversation piece. If it is designed to look like the Loan Estimate, regulators can treat it as a Loan Estimate.",
   "details": "12 CFR 1026.19 and the CFPB's form rules restrict imitating the Loan Estimate. A worksheet given before the six application items should be clearly labeled as an estimate and should not use the Loan Estimate headings in a way that copies the required form. Once an application exists, the creditor must provide the real Loan Estimate. Fees other than a credit-report fee still wait for receipt and intent to proceed.",

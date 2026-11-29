@@ -1,7 +1,10 @@
 {
   "slug": "reinstatement",
   "term": "Reinstatement",
-  "aliases": [],
+  "aliases": [
+    "loan reinstatement",
+    "reinstate the mortgage"
+  ],
   "category": "servicing",
   "definition": "Reinstatement means bringing the loan current by paying the missed payments, fees, and costs the note or state law requires, so the acceleration stops. It is not a federal right with one national formula. It is also not a loan modification.",
   "details": "The note and state foreclosure law state whether reinstatement is available and until when. A servicer must quote the amount accurately. Regulation X does not create a universal reinstatement right, but a wrongful refusal can be a notice of error, and loss-mitigation duties continue. A forbearance or repayment plan is a different agreement.",

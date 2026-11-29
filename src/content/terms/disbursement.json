@@ -1,7 +1,9 @@
 {
   "slug": "disbursement",
   "term": "Disbursement",
-  "aliases": [],
+  "aliases": [
+    "loan disbursement"
+  ],
   "category": "closing",
   "definition": "Disbursement is the release of the loan funds. It may happen at signing or later. It is not the defined term consummation. Prepaid interest usually starts when the loan funds, not when the borrower first talked to the lender.",
   "details": "Regulation Z defines consummation by state law in 12 CFR 1026.2. Investors and state good-funds laws control when money may move. A prior-to-funding condition must be clear before the wire. On a rescindable loan, funds should not be disbursed until the rescission period ends, except as 12 CFR 1026.23 allows.",

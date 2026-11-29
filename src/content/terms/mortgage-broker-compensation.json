@@ -1,7 +1,9 @@
 {
   "slug": "mortgage-broker-compensation",
   "term": "Mortgage broker compensation",
-  "aliases": [],
+  "aliases": [
+    "broker compensation"
+  ],
   "category": "origination",
   "definition": "Mortgage broker compensation is what the broker is paid for arranging the loan. The consumer may pay it as a Section A charge, or the creditor may pay it. The broker may not be paid by both on the same loan, and the pay may not depend on the rate.",
   "details": "12 CFR 1026.36(d) is the compensation rule, including the ban on dual compensation and on compensation based on a term of the transaction. If the consumer pays the broker, the charge is disclosed in Section A under 12 CFR 1026.37 and is generally zero-tolerance. The anti-steering provisions in 12 CFR 1026.36(e) address directing the consumer to a loan that increases the broker's pay.",

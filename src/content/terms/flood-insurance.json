@@ -1,7 +1,10 @@
 {
   "slug": "flood-insurance",
   "term": "Flood insurance",
-  "aliases": [],
+  "aliases": [
+    "flood policy",
+    "NFIP insurance"
+  ],
   "category": "compliance",
   "definition": "Flood insurance is the coverage federal law requires on many loans secured by a building in a Special Flood Hazard Area. Homeowners insurance does not replace it. The premium depends on the map, the elevation, and the NFIP or private policy, and it changes. Do not quote a current premium as if it were fixed.",
   "details": "42 USC 4012a requires flood insurance on designated loans and sets the coverage framework. FEMA administers the National Flood Insurance Program. If the determination shows the improvements are in a special flood hazard area, the lender generally may not fund without evidence of insurance. Escrow of flood premiums is required in the circumstances the flood rules state. A private policy must meet the statutory standards if it is accepted.",

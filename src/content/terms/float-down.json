@@ -1,7 +1,11 @@
 {
   "slug": "float-down",
   "term": "Float-down",
-  "aliases": [],
+  "aliases": [
+    "float down",
+    "float-down option",
+    "rate float-down"
+  ],
   "category": "origination",
   "definition": "A float-down is an optional contract term that lets the borrower take a lower rate before closing if the creditor's price improves, usually once and sometimes for a fee. It is not a federal right. If the lock agreement does not include it, a later drop in market rates does not change the locked rate.",
   "details": "Float-downs are pricing agreements. They are not listed as a TRID tolerance category and they are not a changed circumstance. If the creditor grants one, the note rate, points, and lender credits on the Closing Disclosure must match the new confirmed price. The Loan Estimate rate-lock section must stay accurate if a revised disclosure is required for another permitted reason.",

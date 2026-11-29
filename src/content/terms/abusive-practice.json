@@ -1,7 +1,11 @@
 {
   "slug": "abusive-practice",
   "term": "Abusive act or practice",
-  "aliases": [],
+  "aliases": [
+    "abusive practice",
+    "abusive acts or practices",
+    "abusiveness"
+  ],
   "category": "compliance",
   "definition": "An abusive act or practice materially interferes with a consumer's ability to understand a term or condition, or takes unreasonable advantage of a consumer's lack of understanding, inability to protect their interests, or reasonable reliance on the company. Those are the statutory UDAAP paths. A high price alone is not the test.",
   "details": "12 USC 5531(d) states the two branches. Material interference is about understanding. Unreasonable advantage is about the consumer's situation or reliance. Mortgage examples in enforcement have included steering borrowers into loans they did not understand when the originator benefited. Do not add elements that are not in the statute.",

@@ -1,7 +1,10 @@
 {
   "slug": "partial-claim",
   "term": "FHA partial claim",
-  "aliases": [],
+  "aliases": [
+    "partial claim",
+    "HUD partial claim"
+  ],
   "category": "servicing",
   "definition": "An FHA partial claim lets the Department of Housing and Urban Development pay some missed amounts and place them in a subordinate, often zero-interest, note that is due when the borrower pays off the loan, sells, or otherwise ends the mortgage. It is an FHA tool. It is not a conventional deferral and not a principal reduction of the first mortgage.",
   "details": "HUD Handbook 4000.1 states when a partial claim is available and the maximum the Department will advance. That maximum changes. Do not quote a percentage from memory. The borrower signs the subordinate note. The first mortgage may also be modified. A servicer offers the option only if the current handbook's waterfall includes it.",

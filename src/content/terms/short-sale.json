@@ -1,7 +1,10 @@
 {
   "slug": "short-sale",
   "term": "Short sale",
-  "aliases": [],
+  "aliases": [
+    "pre-foreclosure sale",
+    "short-sale"
+  ],
   "category": "servicing",
   "definition": "A short sale is a sale of the home for less than the amount owed, with the investor's approval. The investor may forgive the remaining debt or may not. The approval letter controls. A short sale is an alternative to foreclosure. It is not a right you can force.",
   "details": "Agency and FHA guides state the documentation, the hardship, and the borrower's contribution, if any. 12 CFR 1024.41 includes short sales among loss-mitigation options for purposes of the application rules. A later mortgage may have a waiting period under the new lender's seasoning rules. The deficiency, if not waived in writing, can still be collected as state law allows.",

@@ -1,7 +1,10 @@
 {
   "slug": "partial-payments",
   "term": "Partial payment policy",
-  "aliases": [],
+  "aliases": [
+    "partial payments",
+    "partial payment"
+  ],
   "category": "closing",
   "definition": "The partial-payment disclosure tells you whether the servicer may accept a payment that is less than the full amount due, and how that payment will be applied. Accepting a partial payment is not a promise that the loan is current.",
   "details": "12 CFR 1026.38 requires the disclosure of the servicer's partial-payment policy. The policy itself is usually in the note or the servicing practices. A partial payment held in suspense is not the same as a loss-mitigation agreement. Regulation X still governs how a servicer must respond if the borrower later asserts an error.",

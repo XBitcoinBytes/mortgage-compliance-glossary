@@ -1,7 +1,10 @@
 {
   "slug": "rental-income",
   "term": "Rental income",
-  "aliases": [],
+  "aliases": [
+    "rental proceeds",
+    "income from rents"
+  ],
   "category": "underwriting",
   "definition": "Rental income is rent from a property you own, sometimes including a unit in the home you are buying. Lenders start from the tax returns and do not count the full rent. They subtract expenses the way the guide requires, which may include a vacancy factor. The factor is in the guide, not in a universal percentage you should memorize.",
   "details": "The Fannie Mae Selling Guide distinguishes rental income on the subject property from income on other real estate, and it distinguishes tax-return history from a lease on a new rental. Schedule E depreciation may be added back when the guide says so. PITIA on the rental is part of the math. A lease that is above market does not automatically increase qualifying income.",

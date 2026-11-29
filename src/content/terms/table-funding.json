@@ -1,7 +1,10 @@
 {
   "slug": "table-funding",
   "term": "Table funding",
-  "aliases": [],
+  "aliases": [
+    "table funded",
+    "table-funded"
+  ],
   "category": "origination",
   "definition": "Table funding is a closing at which the loan is funded by a contemporaneous advance from another company, and the loan is assigned to that company at the same time. The mortgage broker or original name on the papers is not the real source of the money.",
   "details": "Regulation X defines table funding in 12 CFR 1024.2. It matters because the person who table-funds may be treated as the lender for RESPA purposes, and creditor status under Regulation Z follows who the obligation is initially payable to. Calling a table-funded loan a correspondent funding, when the correspondent did not use its own money, misstates the channel.",

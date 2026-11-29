@@ -1,7 +1,10 @@
 {
   "slug": "bankruptcy-seasoning",
   "term": "Bankruptcy seasoning",
-  "aliases": [],
+  "aliases": [
+    "bankruptcy waiting period",
+    "BK seasoning"
+  ],
   "category": "underwriting",
   "definition": "Bankruptcy seasoning is the waiting period after a bankruptcy before a new mortgage is allowed under a given guide. The period depends on the bankruptcy chapter and on whether the guide's extenuating-circumstances path applies. It is not the same as foreclosure seasoning, and it is not one number of years for every case.",
   "details": "Fannie Mae B3-5.3-07 states the waiting periods and the re-established credit expectation. FHA, VA, and USDA publish their own periods in their handbooks. A discharge date and a filing date are different. A bankruptcy that also included a foreclosure can have the longer waiting period. Quote the current section, not a remembered four-year rule.",

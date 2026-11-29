@@ -1,7 +1,11 @@
 {
   "slug": "qualifying-rate",
   "term": "Qualifying rate",
-  "aliases": [],
+  "aliases": [
+    "qualifying interest rate",
+    "underwriting rate",
+    "qual rate"
+  ],
   "category": "underwriting",
   "definition": "The qualifying rate is the interest rate used to calculate the payment that enters your debt ratio. On a fixed-rate loan it is usually the note rate. On an adjustable-rate loan or a temporary buydown, the guide may require a higher rate than the payment you will make in the first year.",
   "details": "Fannie Mae B3-6-04 states qualifying-payment rules by product. Do not apply one formula, such as note rate plus two percent, to every ARM. The current guide and the product determine the rate. Ability to repay also requires the creditor to consider the payment using substantially equal monthly payments under 12 CFR 1026.43, which is related but not identical to the agency qualifying rate.",

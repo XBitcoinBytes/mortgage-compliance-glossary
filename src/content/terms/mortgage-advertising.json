@@ -1,7 +1,10 @@
 {
   "slug": "mortgage-advertising",
   "term": "Mortgage advertising",
-  "aliases": [],
+  "aliases": [
+    "mortgage ads",
+    "credit advertising"
+  ],
   "category": "compliance",
   "definition": "Mortgage advertising is covered by Regulation Z when it states specific credit terms, and by the MAP Rule whenever a commercial communication about a mortgage product could mislead. A social-media post is an advertisement. A rate in a text message can be one too.",
   "details": "12 CFR 1026.24 contains the advertising rules, including trigger terms and the disclosures they require. 12 CFR 1014, the MAP Rule, prohibits material misrepresentations. A payment advertisement that assumes a temporary buydown must not look like the permanent payment. The APR, when it is required, must be as conspicuous as the rules require.",

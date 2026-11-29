@@ -1,7 +1,9 @@
 {
   "slug": "credit-report-fee",
   "term": "Credit report fee",
-  "aliases": [],
+  "aliases": [
+    "credit report charge"
+  ],
   "category": "origination",
   "definition": "The credit-report fee is the charge for pulling your credit report. It is the one fee a creditor may collect before you receive the Loan Estimate and say you want to proceed, and only if the fee is bona fide and reasonable.",
   "details": "12 CFR 1026.19(e)(2) is the fee restriction. A markup that turns a small vendor invoice into a large application fee is not a bona fide and reasonable credit-report fee. The charge, when imposed, is disclosed in Section B if the consumer cannot shop for the provider, and it is generally subject to zero tolerance. The permissible purpose for the pull is a Fair Credit Reporting Act question as well.",

@@ -1,7 +1,11 @@
 {
   "slug": "va-cash-out-refinance",
   "term": "VA cash-out refinance",
-  "aliases": [],
+  "aliases": [
+    "VA cash out",
+    "VA cash-out refi",
+    "VA cash out refinance"
+  ],
   "category": "loan-programs",
   "definition": "A VA cash-out refinance replaces a loan and lets the veteran take equity out or pay debts, under the VA handbook's loan-to-value, seasoning, and net-tangible-benefit rules. It is not an IRRRL. The numbers in those rules change. Read Chapter 6.",
   "details": "Chapter 6 of Pamphlet 26-7 separates cash-out from the IRRRL and states the underwriting, including residual income in many cases. A comparison of the old and new loan is part of the benefit test. Entitlement must support the new guaranty. The funding fee schedule is VA's current table, not a percentage printed here.",
