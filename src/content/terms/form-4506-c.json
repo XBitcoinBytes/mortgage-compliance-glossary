@@ -14,7 +14,8 @@
     "text": "A sample 4506-C might request transcripts for two example tax years for a borrower qualifying on $54,000 of self-employment income. Fannie Mae B3-3.1-02 describes when transcripts are required and how the 4506-C is used. The signed form is not itself the transcript; the lender still has to obtain and compare the transcript when the guide requires it. A mismatch is a reason to stop, not a clerical note. Example figures."
   },
   "citations": [
-    "fannie-b3-3-1-02"
+    "fannie-b3-3-1-02",
+    "irs-4506c"
   ],
   "related": [
     "form-w-2",

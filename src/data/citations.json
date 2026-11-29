@@ -1443,6 +1443,14 @@
     "partId": "ginnie"
   },
   {
+    "id": "irs-4506c",
+    "label": "IRS Form 4506-C",
+    "title": "IRS \u2014 Income Verification Express Service for taxpayers (Form 4506-C)",
+    "url": "https://www.irs.gov/individuals/income-verification-express-service-for-taxpayers",
+    "kind": "agency-guide",
+    "partId": "irs"
+  },
+  {
     "id": "nmls",
     "label": "NMLS",
     "title": "Nationwide Multistate Licensing System",
@@ -1523,6 +1531,22 @@
     "partId": "cfpb"
   },
   {
+    "id": "cfpb-permissible-purpose",
+    "label": "CFPB credit report access",
+    "title": "CFPB \u2014 Who can request to see my credit report?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/who-can-request-to-see-my-credit-report-en-1305/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-force-placed",
+    "label": "CFPB force-placed insurance",
+    "title": "CFPB \u2014 What can I do if my mortgage servicer is charging me for force-placed insurance?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-can-i-do-if-my-mortgage-lender-servicer-is-charging-me-for-force-placed-homeowners-insurance-en-219/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
     "id": "fema-flood",
     "label": "FEMA flood insurance",
     "title": "FEMA National Flood Insurance Program",
@@ -1535,6 +1559,14 @@
     "label": "OFAC",
     "title": "Treasury Office of Foreign Assets Control sanctions programs",
     "url": "https://ofac.treasury.gov/",
+    "kind": "agency-guide",
+    "partId": "ofac"
+  },
+  {
+    "id": "ofac-sls",
+    "label": "OFAC Sanctions List Service",
+    "title": "Treasury OFAC \u2014 Sanctions List Service",
+    "url": "https://ofac.treasury.gov/sanctions-list-service",
     "kind": "agency-guide",
     "partId": "ofac"
   },
