@@ -13,7 +13,9 @@
     "text": "A sample non-QM file might use an example 24 months of deposits to support income and still keep the ATR worksheet. 12 CFR 1026.43(c) is the ability-to-repay duty. 1026.43(e) is the qualified-mortgage definition. Interest-only, many balloons, and loans over the points-and-fees cap are common reasons a loan is non-QM. Bank-statement and debt-service-coverage products are investor designs. They do not repeal the verification duty if the loan is a covered transaction. Agency delivery is generally unavailable. Example figures, not a substitute for the regulation."
   },
   "citations": [
-    "reg-1026-43"
+    "reg-1026-43",
+    "reg-1026-43-c",
+    "reg-1026-43-e"
   ],
   "related": [
     "ability-to-repay",

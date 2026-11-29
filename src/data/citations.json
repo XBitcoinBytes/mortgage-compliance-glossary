@@ -63,6 +63,26 @@
     "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/20/"
   },
   {
+    "id": "reg-1026-20-c",
+    "label": "12 CFR 1026.20(c)",
+    "title": "Regulation Z \u2014 Rate adjustments with a corresponding change in payment",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.20#p-1026.20(c)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/20/#c",
+    "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/20/#20-c-Interp"
+  },
+  {
+    "id": "reg-1026-20-d",
+    "label": "12 CFR 1026.20(d)",
+    "title": "Regulation Z \u2014 Initial rate adjustment",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.20#p-1026.20(d)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/20/#d",
+    "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/20/#20-d-Interp"
+  },
+  {
     "id": "reg-1026-22",
     "label": "12 CFR 1026.22",
     "title": "Regulation Z \u2014 Determination of the annual percentage rate",
@@ -117,6 +137,26 @@
     "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/35/"
   },
   {
+    "id": "reg-1026-35-a",
+    "label": "12 CFR 1026.35(a)",
+    "title": "Regulation Z \u2014 Higher-priced mortgage loan definitions",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.35#p-1026.35(a)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/35/#a",
+    "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/35/#35-a-Interp"
+  },
+  {
+    "id": "reg-1026-35-b",
+    "label": "12 CFR 1026.35(b)",
+    "title": "Regulation Z \u2014 Escrow accounts for higher-priced mortgage loans",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.35#p-1026.35(b)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/35/#b",
+    "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/35/#35-b-Interp"
+  },
+  {
     "id": "reg-1026-36",
     "label": "12 CFR 1026.36",
     "title": "Regulation Z \u2014 Loan originator compensation and mortgage-related prohibitions",
@@ -124,6 +164,26 @@
     "kind": "regulation",
     "partId": "1026",
     "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/36/"
+  },
+  {
+    "id": "reg-1026-36-d",
+    "label": "12 CFR 1026.36(d)",
+    "title": "Regulation Z \u2014 Prohibited payments to loan originators",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.36#p-1026.36(d)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/36/#d",
+    "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/36/#36-d-Interp"
+  },
+  {
+    "id": "reg-1026-36-e",
+    "label": "12 CFR 1026.36(e)",
+    "title": "Regulation Z \u2014 Prohibition on steering",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.36#p-1026.36(e)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/36/#e",
+    "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/36/#36-e-Interp"
   },
   {
     "id": "reg-1026-37",
@@ -187,6 +247,24 @@
     "kind": "regulation",
     "partId": "1026",
     "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/43/"
+  },
+  {
+    "id": "reg-1026-43-c",
+    "label": "12 CFR 1026.43(c)",
+    "title": "Regulation Z \u2014 Repayment ability",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.43#p-1026.43(c)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/43/#c"
+  },
+  {
+    "id": "reg-1026-43-e",
+    "label": "12 CFR 1026.43(e)",
+    "title": "Regulation Z \u2014 Qualified mortgages",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.43#p-1026.43(e)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/43/#e"
   },
   {
     "id": "reg-1024",
@@ -349,6 +427,16 @@
     "kind": "regulation",
     "partId": "1024",
     "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1024/41/"
+  },
+  {
+    "id": "reg-1024-41-f",
+    "label": "12 CFR 1024.41(f)",
+    "title": "Regulation X \u2014 Prohibition on foreclosure referral",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1024/section-1024.41#p-1024.41(f)",
+    "kind": "regulation",
+    "partId": "1024",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1024/41/#f",
+    "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1024/41/#41-f-Interp"
   },
   {
     "id": "reg-1002",
@@ -1273,10 +1361,50 @@
     "partId": "fha"
   },
   {
+    "id": "hud-203k",
+    "label": "HUD 203(k) program",
+    "title": "HUD \u2014 203(k) Rehabilitation Mortgage Insurance Program",
+    "url": "https://www.hud.gov/hud-partners/single-family-mortgage-programs-203k",
+    "kind": "agency-guide",
+    "partId": "fha"
+  },
+  {
+    "id": "hud-total",
+    "label": "FHA TOTAL Scorecard",
+    "title": "HUD \u2014 FHA TOTAL Scorecard",
+    "url": "https://www.hud.gov/stat/sfh/fha-total",
+    "kind": "agency-guide",
+    "partId": "fha"
+  },
+  {
+    "id": "hud-partial-claim",
+    "label": "FHA partial claim",
+    "title": "HUD \u2014 FHA's Loss Mitigation Program (partial claim)",
+    "url": "https://www.hud.gov/helping-americans/fha-loss-mitigation",
+    "kind": "agency-guide",
+    "partId": "fha"
+  },
+  {
     "id": "va-pamphlet",
     "label": "VA Pamphlet 26-7",
     "title": "VA Lenders Handbook, Pamphlet 26-7",
     "url": "https://www.benefits.va.gov/homeloans/lenders.asp",
+    "kind": "agency-guide",
+    "partId": "va"
+  },
+  {
+    "id": "va-coe",
+    "label": "VA Certificate of Eligibility",
+    "title": "VA \u2014 How to request a home loan Certificate of Eligibility",
+    "url": "https://www.va.gov/housing-assistance/home-loans/how-to-request-coe/",
+    "kind": "agency-guide",
+    "partId": "va"
+  },
+  {
+    "id": "va-cash-out",
+    "label": "VA cash-out refinance",
+    "title": "VA \u2014 Cash-out refinance loan",
+    "url": "https://www.va.gov/housing-assistance/home-loans/loan-types/cash-out-loan/",
     "kind": "agency-guide",
     "partId": "va"
   },
@@ -1365,6 +1493,14 @@
     "label": "CFPB mortgage resources",
     "title": "CFPB mortgage compliance resources",
     "url": "https://www.consumerfinance.gov/compliance/compliance-resources/mortgage-resources/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-pmi-cancellation",
+    "label": "CFPB PMI cancellation",
+    "title": "CFPB \u2014 When can I remove private mortgage insurance (PMI) from my loan?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/",
     "kind": "agency-guide",
     "partId": "cfpb"
   },

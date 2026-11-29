@@ -14,7 +14,8 @@
     "text": "A sample HPML might collect an example initial escrow deposit of $1,100 in Section G. The borrower cannot simply waive this escrow. Default to establishing it unless a current exemption is documented, and do not apply an exemption from a remembered loan count. The escrow that is established still follows Regulation X accounting. Example figures, not the exemption threshold."
   },
   "citations": [
-    "reg-1026-35"
+    "reg-1026-35",
+    "reg-1026-35-b"
   ],
   "related": [
     "escrow-account",

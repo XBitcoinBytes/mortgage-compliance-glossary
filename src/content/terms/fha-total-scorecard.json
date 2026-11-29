@@ -13,7 +13,8 @@
     "text": "A sample TOTAL result might refer an example FHA loan of $240,000, sending it to manual underwriting. HUD Handbook 4000.1 still requires the documentation in the file. TOTAL does not override FHA eligibility, mortgage insurance, or borrower rules, and a conventional Desktop Underwriter approval is not an FHA TOTAL decision. Run the correct FHA case number and program, and do not deliver a refer file as an accept. Example figures."
   },
   "citations": [
-    "hud-4000-1"
+    "hud-4000-1",
+    "hud-total"
   ],
   "related": [
     "automated-underwriting-system",

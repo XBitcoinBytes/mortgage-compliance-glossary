@@ -14,7 +14,8 @@
     "text": "A sample broker worksheet might show three example options: a lower rate with points, a lower-fee option, and a no-risky-feature option, on a requested example amount of $240,000. 12 CFR 1026.36(e) states the ban and the safe harbor. The safe harbor generally involves presenting the consumer with loan options from a significant number of creditors with whom the originator regularly does business, including the lowest rate, the lowest points and fees, and the lowest rate without risky features, as the section defines those options. Read the current paragraph before you design the form. A creditor's own retail originator has a different analysis than a broker. Example figures. The safe-harbor content must match 1026.36(e)."
   },
   "citations": [
-    "reg-1026-36"
+    "reg-1026-36",
+    "reg-1026-36-e"
   ],
   "related": [
     "borrower-paid-compensation",
