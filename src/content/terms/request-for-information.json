@@ -13,7 +13,8 @@
     "text": "A sample request might ask for the last example 12 months of payment history. 12 CFR 1024.36 states the acknowledgment, the response time, and which fees are prohibited. A request for a payoff may also implicate Regulation Z's payoff rule. Do not send only a payoff quote when the borrower asked for a payment history. Example figures for the period requested."
   },
   "citations": [
-    "reg-1024-36"
+    "reg-1024-36",
+    "reg-1026-36"
   ],
   "related": [
     "error-resolution",

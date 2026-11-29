@@ -114,6 +114,17 @@ const termLocs = locMatches.filter((loc) => /\/terms\/[^/]+$/.test(loc));
 if (sitemapBody && termLocs.length < 780) {
   errors.push(`sitemap-0.xml has only ${termLocs.length} term URLs (expected 393 English + 393 Spanish)`);
 }
+const termEntries = sitemapBody
+  ? [...sitemapBody.matchAll(/<url>([\s\S]*?)<\/url>/g)]
+      .map((m) => m[1])
+      .filter((block) => /<loc>[^<]*\/terms\/[^/<]+<\/loc>/.test(block))
+  : [];
+const termLastmods = termEntries.filter((block) => /<lastmod>\d{4}-\d{2}-\d{2}/.test(block));
+if (termEntries.length && termLastmods.length !== termEntries.length) {
+  errors.push(
+    `sitemap-0.xml has lastmod on ${termLastmods.length} of ${termEntries.length} term URLs (expected every term page)`,
+  );
+}
 
 const sampleHtml = [
   path.join(dist, "index.html"),
@@ -231,5 +242,5 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(
-  `check-dist-origin ok: origin ${origin}, ${htmlFiles.length} html files, ${termLocs.length} term URLs in sitemap, ${jsonLdPages} DefinedTerm pages, 0 broken internal hrefs`,
+  `check-dist-origin ok: origin ${origin}, ${htmlFiles.length} html files, ${termLocs.length} term URLs in sitemap, ${termLastmods.length} term lastmods, ${jsonLdPages} DefinedTerm pages, 0 broken internal hrefs`,
 );

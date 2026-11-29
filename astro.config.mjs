@@ -1,6 +1,32 @@
 // @ts-check
+import { readFileSync, readdirSync } from "node:fs";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "astro/config";
 import sitemap from "@astrojs/sitemap";
+
+const termsDir = path.join(path.dirname(fileURLToPath(import.meta.url)), "src/content/terms");
+/** @type {Map<string, string>} */
+const termReviewed = new Map();
+for (const name of readdirSync(termsDir)) {
+  if (!name.endsWith(".json")) continue;
+  const data = JSON.parse(readFileSync(path.join(termsDir, name), "utf8"));
+  if (data.slug && data.reviewed) termReviewed.set(data.slug, data.reviewed);
+}
+
+/** @param {string} url */
+function termLastmod(url) {
+  try {
+    const pathname = new URL(url).pathname;
+    const match = pathname.match(/^(?:\/es)?\/terms\/([^/]+)\/?$/);
+    if (!match) return undefined;
+    const reviewed = termReviewed.get(match[1]);
+    if (!reviewed) return undefined;
+    return new Date(`${reviewed}T00:00:00.000Z`);
+  } catch {
+    return undefined;
+  }
+}
 
 const PRODUCTION_SITE = "https://mortgagecomplianceglossary.com";
 const isBuild = process.argv.includes("build");
@@ -32,6 +58,8 @@ export default defineConfig({
         if (english && !links.some((link) => link.lang === "x-default")) {
           item.links = [...links, { url: english, lang: "x-default" }];
         }
+        const lastmod = termLastmod(item.url);
+        if (lastmod) item.lastmod = lastmod;
         return item;
       },
     }),

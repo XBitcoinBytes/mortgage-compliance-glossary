@@ -128,13 +128,16 @@ export interface LinkOptions {
   terms: Term[];
   hrefFor: (slug: string) => string;
   phrases?: Phrase[];
+  /** Slugs already linked earlier on the same page (first mention stays in the definition). */
+  usedSlugs?: Iterable<string>;
 }
 
 /**
- * Link the first mention of each other glossary term in a definition.
+ * Link the first mention of each other glossary term in a passage.
  * Longest match wins, word-boundary, case- and accent-insensitive.
  * Acronyms (2–5 letters) match only when the source token is uppercase.
  * Never links a term to itself. Skips legal citation spans (CFR, U.S.C., §, URLs).
+ * Pass usedSlugs to keep a single first mention across definition, details, and notes.
  */
 export function linkDefinition(text: string, options: LinkOptions): LinkSegment[] {
   const { currentSlug, terms, hrefFor, lang } = options;
@@ -142,7 +145,7 @@ export function linkDefinition(text: string, options: LinkOptions): LinkSegment[
   const bySlug = new Map(terms.map((term) => [term.slug, term]));
   const { folded, index } = foldMap(text);
   const skips = citationRanges(text);
-  const used = new Set<string>([currentSlug]);
+  const used = new Set<string>([currentSlug, ...(options.usedSlugs ?? [])]);
   const taken = new Uint8Array(folded.length);
   const hits: Array<{ from: number; to: number; slug: string }> = [];
 

@@ -10,7 +10,7 @@ import {
   resolvedCitations,
 } from "../lib/content";
 import { hrefFor, t } from "../lib/i18n";
-import { linkDefinition, linkedSlugs } from "../lib/autolink";
+import { buildPhrases, linkDefinition, linkedSlugs } from "../lib/autolink";
 import AutolinkText from "./AutolinkText.astro";
 import { categoryMap } from "../data/categories";
 import figures from "../data/figures.json";
@@ -35,19 +35,34 @@ const aliases = es ? term.es.aliases : term.aliases;
 const sources = resolvedCitations(term);
 const related = relatedTerms(term);
 const catalog = getTerms();
-const defLinked = linkDefinition(definition, {
+const phrases = buildPhrases(catalog, lang);
+const otherLang = es ? "en" : "es";
+const linkOpts = {
   lang,
   currentSlug: term.slug,
   terms: catalog,
-  hrefFor: (slug) => hrefFor(lang, `/terms/${slug}`),
+  hrefFor: (slug: string) => hrefFor(lang, `/terms/${slug}`),
+  phrases,
+};
+const defLinked = linkDefinition(definition, linkOpts);
+const detailsLinked = linkDefinition(details, { ...linkOpts, usedSlugs: linkedSlugs(defLinked) });
+const notesLinked = linkDefinition(notes, {
+  ...linkOpts,
+  usedSlugs: [...linkedSlugs(defLinked), ...linkedSlugs(detailsLinked)],
 });
 const otherLinked = linkDefinition(otherDefinition, {
-  lang: es ? "en" : "es",
+  lang: otherLang,
   currentSlug: term.slug,
   terms: catalog,
-  hrefFor: (slug) => hrefFor(es ? "en" : "es", `/terms/${slug}`),
+  hrefFor: (slug: string) => hrefFor(otherLang, `/terms/${slug}`),
+  phrases: buildPhrases(catalog, otherLang),
 });
-const mentioned = new Set([...linkedSlugs(defLinked), ...linkedSlugs(otherLinked)]);
+const mentioned = new Set([
+  ...linkedSlugs(defLinked),
+  ...linkedSlugs(detailsLinked),
+  ...linkedSlugs(notesLinked),
+  ...linkedSlugs(otherLinked),
+]);
 const relatedSorted = [...related].sort((a, b) => {
   const am = mentioned.has(a.slug) ? 0 : 1;
   const bm = mentioned.has(b.slug) ? 0 : 1;
@@ -124,7 +139,7 @@ const changing = figures.filter((f) => f.terms.includes(term.slug));
       </h2>
       <div class="pro-body" id="why-body">
         <p class="pro-dek">{ui.whyDek}</p>
-        <p>{details}</p>
+        <p><AutolinkText segments={detailsLinked} /></p>
       </div>
     </section>
 
@@ -133,7 +148,7 @@ const changing = figures.filter((f) => f.terms.includes(term.slug));
         <button type="button" class="pro-toggle" aria-expanded="true" aria-controls="notes-body">{ui.notes}</button>
       </h2>
       <div class="pro-body" id="notes-body">
-        <p>{notes}</p>
+        <p><AutolinkText segments={notesLinked} /></p>
       </div>
     </section>
 

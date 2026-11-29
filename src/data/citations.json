@@ -128,6 +128,16 @@
     "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/34/"
   },
   {
+    "id": "reg-1026-34-a-5",
+    "label": "12 CFR 1026.34(a)(5)",
+    "title": "Regulation Z \u2014 Pre-loan counseling for high-cost mortgages",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1026/section-1026.34#p-1026.34(a)(5)",
+    "kind": "regulation",
+    "partId": "1026",
+    "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/34/#a-5",
+    "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/34/#34-a-5-Interp"
+  },
+  {
     "id": "reg-1026-35",
     "label": "12 CFR 1026.35",
     "title": "Regulation Z \u2014 Higher-priced mortgage loans",
@@ -1501,6 +1511,14 @@
     "label": "CFPB PMI cancellation",
     "title": "CFPB \u2014 When can I remove private mortgage insurance (PMI) from my loan?",
     "url": "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-rescission",
+    "label": "CFPB right of rescission",
+    "title": "CFPB \u2014 What is the right of rescission?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/can-i-change-my-mind-after-i-sign-the-loan-closing-documents-for-my-second-mortgage-or-refinance-what-is-the-right-of-rescission-en-186/",
     "kind": "agency-guide",
     "partId": "cfpb"
   },

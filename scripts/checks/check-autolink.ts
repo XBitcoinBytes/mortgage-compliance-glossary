@@ -142,6 +142,67 @@ for (const row of densest) {
   console.log(`- ${row.lang} ${row.slug}: ${row.found.length} links (${row.found.map((item) => item.slug).join(", ")})`);
 }
 
+// Details and notes share first-mention state with the definition.
+const defThenDetails = links(
+  linkDefinition("Then send a payoff statement.", {
+    lang: "en",
+    currentSlug: "creditor",
+    terms,
+    hrefFor,
+    usedSlugs: ["payoff-statement"],
+  }),
+).filter((item) => item.slug === "payoff-statement");
+if (defThenDetails.length !== 0) {
+  failures.push(`usedSlugs did not suppress a later payoff-statement link, got ${defThenDetails.length}`);
+}
+const detailsFresh = links(
+  linkDefinition("Then send a payoff statement.", {
+    lang: "en",
+    currentSlug: "creditor",
+    terms,
+    hrefFor,
+  }),
+).filter((item) => item.slug === "payoff-statement");
+if (detailsFresh.length !== 1) {
+  failures.push(`expected a payoff-statement link in details text, got ${detailsFresh.length}`);
+}
+
+let enDetailLinked = 0;
+let esDetailLinked = 0;
+let enDetailCount = 0;
+let esDetailCount = 0;
+for (const term of terms) {
+  for (const [lang, def, details, notes] of [
+    ["en", term.definition, term.details, term.complianceNotes],
+    ["es", term.es.definition, term.es.details, term.es.complianceNotes],
+  ] as const) {
+    const defFound = links(linkDefinition(def, { lang, currentSlug: term.slug, terms, hrefFor }));
+    const used = defFound.map((item) => item.slug!);
+    const detailFound = links(
+      linkDefinition(details, { lang, currentSlug: term.slug, terms, hrefFor, usedSlugs: used }),
+    );
+    const noteFound = links(
+      linkDefinition(notes, {
+        lang,
+        currentSlug: term.slug,
+        terms,
+        hrefFor,
+        usedSlugs: [...used, ...detailFound.map((item) => item.slug!)],
+      }),
+    );
+    if (lang === "en") {
+      if (detailFound.length || noteFound.length) enDetailLinked += 1;
+      enDetailCount += detailFound.length + noteFound.length;
+    } else {
+      if (detailFound.length || noteFound.length) esDetailLinked += 1;
+      esDetailCount += detailFound.length + noteFound.length;
+    }
+    if ([...detailFound, ...noteFound].some((item) => item.slug === term.slug)) {
+      failures.push(`self-link in details/notes on ${lang} ${term.slug}`);
+    }
+  }
+}
+
 console.log("\nStats:");
 console.log(
   `  EN: ${stats.enLinked}/${stats.enDefs} definitions linked, ${stats.enLinkCount} links, avg ${(stats.enLinkCount / stats.enDefs).toFixed(2)}`,
@@ -149,10 +210,16 @@ console.log(
 console.log(
   `  ES: ${stats.esLinked}/${stats.esDefs} definitions linked, ${stats.esLinkCount} links, avg ${(stats.esLinkCount / stats.esDefs).toFixed(2)}`,
 );
+console.log(
+  `  EN details/notes: ${enDetailLinked}/${stats.enDefs} terms with added links, ${enDetailCount} links`,
+);
+console.log(
+  `  ES details/notes: ${esDetailLinked}/${stats.esDefs} terms with added links, ${esDetailCount} links`,
+);
 
 if (failures.length) {
   console.error("\nFAIL:");
   for (const line of failures) console.error(`  - ${line}`);
   process.exit(1);
 }
-console.log("\nPASS: no self-links, no LE-in-legal, no lowercase TOTAL, citation spans skipped.");
+console.log("\nPASS: no self-links, no LE-in-legal, no lowercase TOTAL, citation spans skipped, usedSlugs honored.");
