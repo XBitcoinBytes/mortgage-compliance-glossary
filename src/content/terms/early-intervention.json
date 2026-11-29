@@ -14,7 +14,8 @@
     "text": "A sample file delinquent since the 1st might show a live-contact attempt on day 20 and the written notice on day 40, both inside the regulatory days. 12 CFR 1024.39 generally requires live contact by the 36th day of delinquency and a written notice by the 45th day, with exemptions and modifications, including for some small servicers and certain borrowers. Those day counts are the regulatory text. The written notice must include the information the section requires, including how to contact personnel who can discuss loss mitigation. Example figures."
   },
   "citations": [
-    "reg-1024-39"
+    "reg-1024-39",
+    "cfpb-avoid-foreclosure"
   ],
   "related": [
     "continuity-of-contact",

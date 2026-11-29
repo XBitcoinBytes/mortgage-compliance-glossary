@@ -14,7 +14,8 @@
     "text": "A sample hello letter might name an effective date and an example new payment address for a loan with a $1,450 installment. 12 CFR 1024.33 states when each notice is due relative to the effective date of transfer; quote those day counts from the current section, not from memory. The notices must include the content the section lists, including that the transfer does not affect the terms or the continuing escrow duties. Example figures."
   },
   "citations": [
-    "reg-1024-33"
+    "reg-1024-33",
+    "cfpb-servicing-transfer"
   ],
   "related": [
     "mortgage-servicer",

@@ -15,7 +15,8 @@
     "text": "A sample statement might show an example amount due of $1,642, including principal, interest, and escrow. 12 CFR 1026.41 states the content, the timing, and the exemptions. A statement that hides fees or shows a suspense balance without explanation is a problem. The statement is also how many borrowers first see an escrow change. It does not replace the annual escrow analysis. Example figures."
   },
   "citations": [
-    "reg-1026-41"
+    "reg-1026-41",
+    "cfpb-periodic-statement"
   ],
   "related": [
     "arm-adjustment-notice",

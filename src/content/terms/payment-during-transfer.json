@@ -13,7 +13,8 @@
     "text": "A sample on-time payment of $1,375 sent to the prior servicer during the protected window should not draw a late fee. 12 CFR 1024.33 is the section; the length of the period is in the current text. A payment that was already late before the transfer is not cured by the protection, and late fees that violate the section should be reversed. Example figures."
   },
   "citations": [
-    "reg-1024-33"
+    "reg-1024-33",
+    "cfpb-servicing-transfer"
   ],
   "related": [
     "delinquency",

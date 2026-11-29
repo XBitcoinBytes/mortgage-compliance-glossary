@@ -14,7 +14,8 @@
     "text": "On an example annual tax and insurance bill of $3,600, one-sixth is $600, about two months. 12 CFR 1024.17 states the one-sixth limit and the aggregate analysis that applies it across the year. A servicer may not add a third or fourth month of cushion for comfort. The aggregate adjustment at closing exists so the initial deposit respects the same limit. State law can be stricter. Example figures illustrating the regulatory fraction."
   },
   "citations": [
-    "reg-1024-17"
+    "reg-1024-17",
+    "cfpb-escrow-limit"
   ],
   "related": [
     "aggregate-adjustment",
