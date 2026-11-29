@@ -13,7 +13,8 @@
     "text": "A sample verification might show an example checking balance of $22,400 and a savings balance of $9,100. The Selling Guide accepts statements or a verification of deposit, but a balance without the recent deposits can hide an unsourced wire, and the form is not a substitute for sourcing a large deposit the guide requires the lender to explain. Do not accept a borrower-completed form as the bank's verification. Example figures."
   },
   "citations": [
-    "fannie-guide"
+    "fannie-guide",
+    "fannie-b3-4-2-01"
   ],
   "related": [
     "asset-documentation",

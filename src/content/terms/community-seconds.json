@@ -14,7 +14,8 @@
     "text": "A sample community second of an example $12,000 might be deferred and included in the CLTV. The Fannie Mae Selling Guide has a community-seconds topic. Eligible providers and acceptable terms, including deferred payments, are defined there. The second counts in the CLTV. A payment, if one is due, counts in the debt ratio. A second that does not meet the topic is ordinary subordinate financing and may not be eligible at the same CLTV. It is not a personal gift, and it should not be called a grant if it must be repaid. Example figures."
   },
   "citations": [
-    "fannie-guide"
+    "fannie-guide",
+    "fannie-b5-5-1-01"
   ],
   "related": [
     "combined-loan-to-value",

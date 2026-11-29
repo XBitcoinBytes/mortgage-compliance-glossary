@@ -849,10 +849,26 @@
     "partId": "fannie"
   },
   {
+    "id": "fannie-b2-1-1-01",
+    "label": "B2-1.1-01",
+    "title": "Fannie Mae Selling Guide \u2014 Occupancy Types",
+    "url": "https://selling-guide.fanniemae.com/sel/b2-1.1-01/occupancy-types",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
     "id": "fannie-b2-1-2-01",
     "label": "B2-1.2-01",
     "title": "Fannie Mae Selling Guide \u2014 Loan-to-value (LTV) ratios",
     "url": "https://selling-guide.fanniemae.com/sel/b2-1.2-01/loan-value-ltv-ratios",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b2-1-3-03",
+    "label": "B2-1.3-03",
+    "title": "Fannie Mae Selling Guide \u2014 Cash-Out Refinance Transactions",
+    "url": "https://selling-guide.fanniemae.com/sel/b2-1.3-03/cash-out-refinance-transactions",
     "kind": "agency-guide",
     "partId": "fannie"
   },
@@ -1017,10 +1033,34 @@
     "partId": "fannie"
   },
   {
+    "id": "fannie-b3-3-8-01",
+    "label": "B3-3.8-01",
+    "title": "Fannie Mae Selling Guide \u2014 General Rental Income Information",
+    "url": "https://selling-guide.fanniemae.com/sel/b3-3.8-01/general-rental-income-information",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
     "id": "fannie-b3-4-1-01",
     "label": "B3-4.1-01",
     "title": "Fannie Mae Selling Guide \u2014 Minimum reserve requirements",
     "url": "https://selling-guide.fanniemae.com/sel/b3-4.1-01/minimum-reserve-requirements",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b3-4-2-01",
+    "label": "B3-4.2-01",
+    "title": "Fannie Mae Selling Guide \u2014 Verification of Deposits and Assets",
+    "url": "https://selling-guide.fanniemae.com/sel/b3-4.2-01/verification-deposits-and-assets",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b3-4-2-02",
+    "label": "B3-4.2-02",
+    "title": "Fannie Mae Selling Guide \u2014 Depository Accounts",
+    "url": "https://selling-guide.fanniemae.com/sel/b3-4.2-02/depository-accounts",
     "kind": "agency-guide",
     "partId": "fannie"
   },
@@ -1157,6 +1197,30 @@
     "label": "B4-1.4-11",
     "title": "Fannie Mae Selling Guide \u2014 Value acceptance + property data",
     "url": "https://selling-guide.fanniemae.com/sel/b4-1.4-11/value-acceptance-property-data",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b4-2-1-01",
+    "label": "B4-2.1-01",
+    "title": "Fannie Mae Selling Guide \u2014 General Information on Project Standards",
+    "url": "https://selling-guide.fanniemae.com/sel/b4-2.1-01/general-information-project-standards",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b4-2-3-01",
+    "label": "B4-2.3-01",
+    "title": "Fannie Mae Selling Guide \u2014 Eligibility Requirements for Units in PUD Projects",
+    "url": "https://selling-guide.fanniemae.com/sel/b4-2.3-01/eligibility-requirements-units-pud-projects",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b5-5-1-01",
+    "label": "B5-5.1-01",
+    "title": "Fannie Mae Selling Guide \u2014 Community Seconds",
+    "url": "https://selling-guide.fanniemae.com/sel/b5-5.1-01/community-seconds-loans",
     "kind": "agency-guide",
     "partId": "fannie"
   },

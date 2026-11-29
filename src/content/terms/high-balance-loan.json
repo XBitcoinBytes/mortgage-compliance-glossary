@@ -6,7 +6,7 @@
   ],
   "category": "loan-programs",
   "definition": "A high-balance loan, sometimes called a super-conforming loan, is above the national baseline conforming limit and at or under the higher limit FHFA set for that high-cost county. It can still be sold to Fannie Mae or Freddie Mac. It is not a jumbo loan. Pricing is often a step above baseline conforming.",
-  "details": "FHFA designates the counties and the limits each year. The Selling Guide states any additional eligibility or loan-level price adjustment. A loan that exceeds even the high-cost limit is jumbo. Do not print this year's high-cost maximum here.",
+  "details": "A high-balance loan, also called a super-conforming loan, is above the national baseline conforming limit and at or under the higher limit FHFA set for that high-cost county, and it can still be sold to Fannie Mae or Freddie Mac. FHFA designates the counties and the limits each year. The Selling Guide states any additional eligibility or loan-level price adjustment. Confirm the county is high-cost and the amount is inside its limit before you use high-balance pricing, and deliver it on the high-balance product codes, not the baseline codes. A loan that exceeds even the high-cost limit is jumbo. Pricing is often a step above baseline conforming. Do not print this year's high-cost maximum here.",
   "complianceNotes": "Confirm the county is high-cost and the amount is inside its limit before you use high-balance pricing. Deliver it on the high-balance product codes, not the baseline codes.",
   "example": {
     "setting": "Loan amount above the baseline limit and at or under the high-cost-area limit",
@@ -27,7 +27,7 @@
     "term": "Préstamo de saldo alto",
     "aliases": [],
     "definition": "Un préstamo de saldo alto, a veces llamado préstamo superconforme, está por encima del límite conforme base nacional y es igual o menor que el límite más alto que la FHFA fijó para ese condado de alto costo. Igual puede venderse a Fannie Mae o Freddie Mac. No es un préstamo jumbo. El precio a menudo es un escalón por encima del conforme base.",
-    "details": "La FHFA designa los condados y los límites cada año. La Selling Guide establece cualquier elegibilidad adicional o ajuste de precio a nivel del préstamo. Un préstamo que excede incluso el límite de alto costo es jumbo. No imprima aquí el máximo de alto costo de este año.",
+    "details": "Un préstamo de saldo alto, también llamado préstamo superconforme, está por encima del límite conforme base nacional y es igual o menor que el límite más alto que la FHFA fijó para ese condado de alto costo, y igual puede venderse a Fannie Mae o Freddie Mac. La FHFA designa los condados y los límites cada año. La Selling Guide establece cualquier elegibilidad adicional o ajuste de precio a nivel del préstamo. Confirme que el condado es de alto costo y que el monto está dentro de su límite antes de usar el precio de saldo alto, y entréguelo con los códigos de producto de saldo alto, no con los códigos base. Un préstamo que excede incluso el límite de alto costo es jumbo. El precio a menudo es un escalón por encima del conforme base. No imprima aquí el máximo de alto costo de este año.",
     "complianceNotes": "Confirme que el condado es de alto costo y que el monto está dentro de su límite antes de usar el precio de saldo alto. Entréguelo con los códigos de producto de saldo alto, no con los códigos base.",
     "example": {
       "setting": "Monto del préstamo por encima del límite base y igual o menor que el límite del área de alto costo",

@@ -13,7 +13,8 @@
     "text": "A sample statement might show an example payroll deposit of $2,200 and a separate $12,000 deposit that the underwriter sources to a gift. The Fannie Mae Selling Guide tells the lender when a deposit must be sourced. An unsourced deposit generally cannot be used for funds to close, and a deposit that is actually a loan may add a payment or be ineligible. Do not invent a percentage threshold, and do not tell the borrower to move the money and reprint a statement to hide the deposit. Example figures."
   },
   "citations": [
-    "fannie-guide"
+    "fannie-guide",
+    "fannie-b3-4-2-02"
   ],
   "related": [
     "asset-documentation",

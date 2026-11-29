@@ -4,7 +4,7 @@
   "aliases": [],
   "category": "borrower-faqs",
   "definition": "A forbearance temporarily reduces or pauses your payments. It does not erase them. When it ends, the missed amount is repaid through a plan, a deferral, a modification, or another option the investor allows. Get the agreement in writing.",
-  "details": "12 CFR 1024.41 is the review procedure. The product terms come from the investor guide. Interest can keep accruing. A pandemic program that has ended should not be offered as if it were open. Credit reporting should match the agreement.",
+  "details": "12 CFR 1024.41 is the Regulation X loss-mitigation review procedure. The product terms come from the investor guide. A forbearance does not erase the missed payments. Interest can keep accruing, and when it ends the missed amount is repaid through a plan, a deferral, a modification, or another option the investor allows. Put the agreement in writing, state the dates and the exit, and do not say the debt is forgiven. A pandemic program that has ended should not be offered as if it were open. Credit reporting should match the agreement.",
   "complianceNotes": "State the dates and the exit. Do not say the debt is forgiven. Do not leave the end of the forbearance unwritten.",
   "example": {
     "setting": "Written forbearance agreement that pauses or reduces payments for a stated time",
@@ -28,7 +28,7 @@
       "acuerdo de indulgencia"
     ],
     "definition": "Una indulgencia reduce o pausa temporalmente sus pagos. No los borra. Cuando termina, el monto no pagado se devuelve por un plan, un aplazamiento, una modificación u otra opción que el inversionista permite. Obtenga el acuerdo por escrito.",
-    "details": "12 CFR 1024.41 es el procedimiento de revisión. Los términos del producto vienen de la guía del inversionista. El interés puede seguir acumulándose. Un programa de la pandemia que terminó no debe ofrecerse como si estuviera abierto. El reporte de crédito debe coincidir con el acuerdo.",
+    "details": "12 CFR 1024.41 es el procedimiento de revisión de mitigación de pérdidas del Reglamento X. Los términos del producto vienen de la guía del inversionista. Una indulgencia no borra los pagos no realizados. El interés puede seguir acumulándose, y cuando termina el monto no pagado se devuelve por un plan, un aplazamiento, una modificación u otra opción que el inversionista permite. Ponga el acuerdo por escrito, indique las fechas y la salida, y no diga que la deuda está perdonada. Un programa de la pandemia que terminó no debe ofrecerse como si estuviera abierto. El reporte de crédito debe coincidir con el acuerdo.",
     "complianceNotes": "Indique las fechas y la salida. No diga que la deuda está perdonada. No deje sin escribir el fin de la indulgencia.",
     "example": {
       "setting": "Acuerdo de indulgencia por escrito que pausa o reduce los pagos por un tiempo indicado",

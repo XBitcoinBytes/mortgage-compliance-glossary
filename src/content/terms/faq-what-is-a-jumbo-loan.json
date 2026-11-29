@@ -4,7 +4,7 @@
   "aliases": [],
   "category": "borrower-faqs",
   "definition": "A jumbo loan is larger than the conforming loan limit for the county. Fannie Mae and Freddie Mac do not buy it under ordinary conforming rules. A bank or another investor sets the down payment and reserves. The dollar limit changes every year. Look it up at FHFA.",
-  "details": "FHFA publishes the baseline limit and higher limits in high-cost counties. A loan under the high-cost limit can still be conforming. Ability to repay and TRID still apply if the loan is a covered mortgage. Jumbo guidelines are not one federal rule.",
+  "details": "A jumbo loan is larger than the conforming loan limit for the county, so Fannie Mae and Freddie Mac do not buy it under ordinary conforming rules. FHFA publishes the baseline limit and higher limits in high-cost counties, and the dollar limit changes every year; look it up at FHFA. A loan under the high-cost limit can still be conforming. Check the current county limit before you call a loan jumbo, and do not quote last year's number. A bank or another investor sets the down payment and reserves. Ability to repay under 12 CFR 1026.43 and TRID under 12 CFR 1026.19 still apply if the loan is a covered mortgage. Jumbo guidelines are not one federal rule. Disclose it as the investor's product.",
   "complianceNotes": "Check the current county limit before you call a loan jumbo. Do not quote last year's number. Disclose it as the investor's product.",
   "example": {
     "setting": "Loan amount above the current FHFA conforming limit for the county",
@@ -27,7 +27,7 @@
     "term": "¿Qué es un préstamo jumbo?",
     "aliases": [],
     "definition": "Un préstamo jumbo es más grande que el límite de préstamo conforme del condado. Fannie Mae y Freddie Mac no lo compran bajo las reglas conformes ordinarias. Un banco u otro inversionista fija el pago inicial y las reservas. El límite en dólares cambia cada año. Búsquelo en la FHFA.",
-    "details": "La FHFA publica el límite base y límites más altos en condados de alto costo. Un préstamo bajo el límite de alto costo igual puede ser conforme. La capacidad de pago y TRID igual se aplican si el préstamo es una hipoteca cubierta. Las guías jumbo no son una sola regla federal.",
+    "details": "Un préstamo jumbo es más grande que el límite de préstamo conforme del condado, así que Fannie Mae y Freddie Mac no lo compran bajo las reglas conformes ordinarias. La FHFA publica el límite base y límites más altos en condados de alto costo, y el límite en dólares cambia cada año; búsquelo en la FHFA. Un préstamo bajo el límite de alto costo igual puede ser conforme. Revise el límite vigente del condado antes de llamar jumbo a un préstamo, y no cite el número del año pasado. Un banco u otro inversionista fija el pago inicial y las reservas. La capacidad de pago según 12 CFR 1026.43 y TRID según 12 CFR 1026.19 igual se aplican si el préstamo es una hipoteca cubierta. Las guías jumbo no son una sola regla federal. Divúlguelo como el producto del inversionista.",
     "complianceNotes": "Revise el límite vigente del condado antes de llamar jumbo a un préstamo. No cite el número del año pasado. Divúlguelo como el producto del inversionista.",
     "example": {
       "setting": "Monto del préstamo por encima del límite conforme vigente de la FHFA para el condado",

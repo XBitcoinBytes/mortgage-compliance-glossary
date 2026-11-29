@@ -8,7 +8,7 @@
   ],
   "category": "loan-programs",
   "definition": "The USDA guarantee fee is the upfront fee on a Section 502 guaranteed loan. It supports the guarantee. The rate is set in the program rules and changes. It can often be financed. It is not an FHA upfront premium and not a VA funding fee.",
-  "details": "7 CFR Part 3555 and HB-1-3555, plus USDA notices, state the current percentage. Financing the fee increases the loan amount and must stay within the program's maximum. There is also an annual fee collected with the payment. Disclose them separately.",
+  "details": "The USDA guarantee fee is the upfront fee on a Section 502 guaranteed loan and supports the guarantee. 7 CFR Part 3555 and HB-1-3555, plus USDA notices, state the current percentage. The rate is set in the program rules and changes; use the current fee before you issue the Loan Estimate, and recalculate if USDA changes the rate before closing. It can often be financed. Financing the fee increases the loan amount and must stay within the program's maximum. It is not an FHA upfront premium and not a VA funding fee; do not copy an FHA premium onto a USDA file. There is also an annual fee collected with the payment. Disclose them separately.",
   "complianceNotes": "Use the current fee before you issue the Loan Estimate. Do not copy an FHA premium onto a USDA file. Recalculate if USDA changes the rate before closing.",
   "example": {
     "setting": "USDA upfront guarantee fee on the Loan Estimate",
@@ -29,7 +29,7 @@
     "term": "Cuota de garantía de USDA",
     "aliases": [],
     "definition": "La cuota de garantía de USDA es la cuota inicial de un préstamo garantizado de la Sección 502. Apoya la garantía. La tasa se fija en las reglas del programa y cambia. A menudo puede financiarse. No es una prima inicial de la FHA ni una cuota de financiamiento de VA.",
-    "details": "7 CFR Parte 3555 y HB-1-3555, más los avisos de USDA, indican el porcentaje vigente. Financiar la cuota aumenta el monto del préstamo y debe mantenerse dentro del máximo del programa. También hay una cuota anual que se cobra con el pago. Divúlguelas por separado.",
+    "details": "La cuota de garantía de USDA es la cuota inicial de un préstamo garantizado de la Sección 502 y apoya la garantía. 7 CFR Parte 3555 y HB-1-3555, más los avisos de USDA, indican el porcentaje vigente. La tasa se fija en las reglas del programa y cambia; use la cuota vigente antes de emitir la Estimación del préstamo, y recalcule si USDA cambia la tasa antes del cierre. A menudo puede financiarse. Financiar la cuota aumenta el monto del préstamo y debe mantenerse dentro del máximo del programa. No es una prima inicial de la FHA ni una cuota de financiamiento de VA; no copie una prima de la FHA en un expediente de USDA. También hay una cuota anual que se cobra con el pago. Divúlguelas por separado.",
     "complianceNotes": "Use la cuota vigente antes de emitir la Estimación del préstamo. No copie una prima de la FHA en un expediente de USDA. Recalcule si USDA cambia la tasa antes del cierre.",
     "example": {
       "setting": "Cuota de garantía inicial de USDA en la Estimación del préstamo",
