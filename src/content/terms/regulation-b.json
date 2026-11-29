@@ -14,7 +14,10 @@
     "text": "A sample timeline might show a completed example application on the 1st and an adverse-action notice on the 20th, inside the 30 days of 12 CFR 1002.9. Regulation B, 12 CFR Part 1002, is organized by topic. Section 1002.4 is the discrimination rule. Section 1002.6 covers evaluation, including public assistance and child support. Section 1002.7 covers signatures. Section 1002.13 is monitoring information. Section 1002.14 is appraisal delivery. Use the section that fits the fact. The dates are example figures. Example figures, not a quote or a legal limit."
   },
   "citations": [
-    "reg-1002"
+    "reg-1002",
+    "reg-1002-4",
+    "reg-1002-6",
+    "reg-1002-9"
   ],
   "related": [
     "adverse-action-notice",

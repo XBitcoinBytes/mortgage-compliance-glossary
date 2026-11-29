@@ -11,7 +11,8 @@
     "text": "A sample conventional fixed-rate Loan Estimate would show Demand Feature: NO. Most standard home mortgages do not have one. 12 CFR 1026.37 requires the disclosure. A true demand feature is rare in agency fixed-rate notes. Do not mark yes because the note lets the lender accelerate after a payment default. That is default acceleration, disclosed through the note and servicing practice, not this box. If the Loan Estimate says yes, the form explains the feature. Example figures are not a demand amount."
   },
   "citations": [
-    "reg-1026-37"
+    "reg-1026-37",
+    "cfpb-le"
   ],
   "related": [
     "acceleration",

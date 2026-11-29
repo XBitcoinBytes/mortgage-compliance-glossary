@@ -11,7 +11,8 @@
     "text": "A sample note might cap the first change at an example 2 percentage points and the life of the loan at 5 percentage points above the start rate. 12 CFR 1026.37 requires the disclosure of the maximum rate and the adjustment limits. A 2/1/5 example means different things on different notes. Read the note's cap section rather than assuming a market shorthand. The index plus the margin can point above the cap. The cap wins. The adjustment notice later estimates the payment inside those caps. Example figures, not a required cap."
   },
   "citations": [
-    "reg-1026-37"
+    "reg-1026-37",
+    "cfpb-le"
   ],
   "related": [
     "adjustable-rate-mortgage",

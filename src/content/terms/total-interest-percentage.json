@@ -13,7 +13,8 @@
     "text": "A sample 30-year loan might show an example TIP of 118 percent, meaning total scheduled interest is 118 percent of the example loan amount. 12 CFR 1026.38 requires the TIP in the comparisons on the Closing Disclosure. It assumes the scheduled payments are made, and extra principal payments would reduce the interest actually paid. The TIP is a comparison tool, not a charge due at closing and not the rate the borrower will pay each year. Example figures."
   },
   "citations": [
-    "reg-1026-38"
+    "reg-1026-38",
+    "cfpb-cd"
   ],
   "related": [
     "annual-percentage-rate",

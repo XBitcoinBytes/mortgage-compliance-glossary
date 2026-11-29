@@ -15,7 +15,8 @@
     "text": "A sample transfer might move an example loan with a $1,600 payment from one servicer to another. The loan terms do not change. For a period the rule specifies, a payment sent on time to the old servicer cannot be treated as late, and the escrow balance and any pending loss-mitigation application should transfer. The notice dates must match 1024.33. Example figures."
   },
   "citations": [
-    "reg-1024-33"
+    "reg-1024-33",
+    "reg-1024-41"
   ],
   "related": [
     "escrow-account",

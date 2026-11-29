@@ -13,7 +13,8 @@
     "text": "A sample note and Loan Estimate might both show an example interest rate of 6.375 percent, while the APR is higher. The disclosed rate should match the note. Discount points buy a lower note rate, and a lender credit often comes with a higher note rate. The APR is not the rate that builds the payment. Read the note rate to the borrower before they compare APRs, and stop if the note and the Closing Disclosure differ. Example figures."
   },
   "citations": [
-    "reg-1026-37"
+    "reg-1026-37",
+    "cfpb-le"
   ],
   "related": [
     "adjustable-rate-mortgage",

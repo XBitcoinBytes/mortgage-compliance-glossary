@@ -14,7 +14,10 @@
     "text": "A sample compliance checklist might mark 12 CFR 1026.19(e) complete for an example Loan Estimate dated the 2nd of the month. Part 1026 is organized by topic: 1026.19, 1026.37, and 1026.38 are the TRID timing and form rules; 1026.23 is rescission; 1026.32 and 1026.34 are HOEPA; 1026.35 is higher-priced mortgage loans; 1026.36 is loan originators; and 1026.43 is ability to repay and qualified mortgages. Always read the section that matches the question, plus its official interpretation. The date is an example figure. Example figures, not a quote or a legal limit."
   },
   "citations": [
-    "reg-1026"
+    "reg-1026",
+    "reg-1026-19",
+    "reg-1026-35",
+    "reg-1026-43"
   ],
   "related": [
     "ability-to-repay",

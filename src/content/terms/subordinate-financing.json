@@ -11,7 +11,8 @@
     "text": "A sample first mortgage of $280,000 plus an example $15,000 assistance lien on a $350,000 value changes both cash to close and the CLTV. Fannie Mae B2-1.2-01 explains how subordinate balances enter CLTV and how a HELOC limit enters HCLTV. The payment is generally included under B3-6-05 unless the guide allows otherwise. A silent second that is not disclosed is a fraud problem as well as a ratio problem. Example figures."
   },
   "citations": [
-    "fannie-b2-1-2-01"
+    "fannie-b2-1-2-01",
+    "fannie-b3-6-05"
   ],
   "related": [
     "combined-loan-to-value",

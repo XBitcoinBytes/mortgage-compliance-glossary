@@ -11,7 +11,8 @@
     "text": "A sample box might show an example total of payments of $620,000 and an APR of 6.71 percent. These are Truth in Lending figures, not the cash you bring to closing. The total of payments is larger than the loan amount because it includes interest, and it is not the payoff amount today. An inaccurate APR in this box can reset the three-business-day wait. Example figures."
   },
   "citations": [
-    "reg-1026-38"
+    "reg-1026-38",
+    "cfpb-cd"
   ],
   "related": [
     "amount-financed",

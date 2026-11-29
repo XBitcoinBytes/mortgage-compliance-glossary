@@ -14,7 +14,10 @@
     "text": "A sample error notice might challenge an example $75 late fee. The response clock is the one in 12 CFR 1024.35, not a courtesy deadline the servicer invents. Regulation X, 12 CFR Part 1024, also covers kickbacks, affiliated businesses, escrow, servicing transfers, information requests, force-placed insurance, early intervention, continuity of contact, and loss mitigation. Small servicers have some exemptions defined elsewhere; read the section before you assume one applies. The dollar amount is an example figure. Example figures, not a quote or a legal limit."
   },
   "citations": [
-    "reg-1024"
+    "reg-1024",
+    "reg-1024-35",
+    "reg-1024-36",
+    "reg-1024-41"
   ],
   "related": [
     "cfpb",

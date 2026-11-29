@@ -13,7 +13,8 @@
     "text": "A sample Loan Estimate might show an example $110 monthly mortgage insurance payment. Because the borrower pays it, the Homeowners Protection Act's cancellation and automatic-termination rules can apply. The premium is not part of the note rate. FHA MIP follows different cancellation rules. Show the monthly amount in the projected payment, tell the borrower the HPA cancellation date and conditions, and do not switch the file to lender-paid MI without a new disclosure of the rate. Example figures."
   },
   "citations": [
-    "usc-12-4902"
+    "usc-12-4902",
+    "cfpb-le"
   ],
   "related": [
     "faq-what-is-pmi",

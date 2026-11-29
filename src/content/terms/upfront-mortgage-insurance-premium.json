@@ -13,7 +13,8 @@
     "text": "A sample FHA loan might add an example upfront premium to a base loan. The percentage is intentionally not stated because HUD sets it and it changes. The premium is not a discount point and not conventional PMI. The annual MIP is a separate monthly charge, and financing the upfront premium increases the loan amount. Example figures for a base amount of $250,000 only."
   },
   "citations": [
-    "hud-4000-1"
+    "hud-4000-1",
+    "cfpb-le"
   ],
   "related": [
     "fha-loan",

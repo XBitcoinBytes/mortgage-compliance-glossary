@@ -11,7 +11,8 @@
     "text": "On an example $360,000 loan at 6.5 percent on a 365-day year, one day of interest is about $64.11. Twelve days would be about $769. The Loan Estimate discloses the resulting prepaid interest in Section F under 12 CFR 1026.37. A mismatch between a 360-day quote and a 365-day note changes the cash to close. The amount is allowed to vary with the closing date under the tolerance rule, but the math itself should be reproducible. Example figures."
   },
   "citations": [
-    "reg-1026-37"
+    "reg-1026-37",
+    "cfpb-le"
   ],
   "related": [
     "disbursement",

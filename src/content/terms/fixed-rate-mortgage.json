@@ -11,7 +11,8 @@
     "text": "A sample 30-year fixed note at an example 6.25 percent would keep that rate for the term. The principal and interest payment does not change because of an index. The total monthly payment can still change if taxes, insurance, or mortgage insurance change. A temporary buydown is not a fixed rate at the reduced level. Disclose fixed rate only if the note rate cannot change, and do not call a hybrid ARM fixed because the first years do not adjust. Example figures."
   },
   "citations": [
-    "reg-1026-37"
+    "reg-1026-37",
+    "cfpb-le"
   ],
   "related": [
     "adjustable-rate-mortgage",
