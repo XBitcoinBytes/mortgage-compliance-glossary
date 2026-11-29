@@ -8,7 +8,7 @@
   "complianceNotes": "Pick limited or standard from the handbook before you disclose. Do not mix HomeStyle rules into a 203(k). Inspect draws before you release funds.",
   "example": {
     "setting": "FHA 203(k) rehabilitation loan, standard or limited, in HUD 4000.1",
-    "text": "A sample limited 203(k) might include an example $25,000 repair escrow. HUD offers a limited version and a standard version, and the consultant rules and draws are in Handbook 4000.1. Those funds are not cash to the borrower for unrestricted use. Do not mix HomeStyle rules into a 203(k). Example figures, not the handbook maximum."
+    "text": "A sample limited 203(k) might include an example $25,000 repair escrow. HUD offers a limited version and a standard version, and the consultant rules and draws are in Handbook 4000.1. Those funds are not cash to the borrower for unrestricted use. Do not mix HomeStyle rules into a 203(k). Pick limited or standard from the handbook before you disclose, and inspect draws before you release funds. Example figures, not the handbook maximum."
   },
   "citations": [
     "hud-4000-1"
@@ -31,7 +31,7 @@
     "complianceNotes": "Elija limitado o estándar a partir del manual antes de divulgar. No mezcle reglas de HomeStyle en un 203(k). Inspeccione los desembolsos antes de liberar fondos.",
     "example": {
       "setting": "Préstamo de rehabilitación FHA 203(k), estándar o limitado, en HUD 4000.1",
-      "text": "Un 203(k) limitado de muestra podría incluir un depósito de reparación de ejemplo de $25,000. HUD ofrece una versión limitada y una versión estándar, y las reglas del consultor y los desembolsos están en el Manual 4000.1. Esos fondos no son efectivo para el prestatario de uso libre. No mezcle las reglas de HomeStyle en un 203(k). Cifras de ejemplo, no el máximo del manual."
+      "text": "Un 203(k) limitado de muestra podría incluir un depósito de reparación de ejemplo de $25,000. HUD ofrece una versión limitada y una versión estándar, y las reglas del consultor y los desembolsos están en el Manual 4000.1. Esos fondos no son efectivo para el prestatario de uso libre. No mezcle las reglas de HomeStyle en un 203(k). Elija limitado o estándar a partir del manual antes de divulgar, e inspeccione los desembolsos antes de liberar fondos. Cifras de ejemplo, no el máximo del manual."
     }
   }
 }

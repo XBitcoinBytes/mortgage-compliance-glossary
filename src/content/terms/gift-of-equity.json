@@ -8,7 +8,7 @@
   "complianceNotes": "Do not count the equity as reserves or as cash to close in the bank. Show it on the contract and the Closing Disclosure. Confirm the donor is acceptable.",
   "example": {
     "setting": "Purchase contract gift-of-equity addendum and the CD seller credit or price adjustment",
-    "text": "A sample parent might sell a home appraised at an example $300,000 to a child for $250,000, a $50,000 gift of equity. A gift letter is required. The equity is a credit in the transaction, not seasoned cash, and may not be used as reserves. Show it on the contract and the Closing Disclosure, and confirm the donor is acceptable. Example figures."
+    "text": "A sample parent might sell a home appraised at an example $300,000 to a child for $250,000, a $50,000 gift of equity. A gift letter is required. The equity is a credit in the transaction, not seasoned cash, and may not be used as reserves. Show it on the contract and the Closing Disclosure, and confirm the donor is acceptable. Do not count the equity as cash to close in the bank. Example figures."
   },
   "citations": [
     "fannie-b3-4-3-05"
@@ -35,7 +35,7 @@
     "complianceNotes": "No cuente la plusvalía como reservas ni como efectivo para el cierre en el banco. Muéstrela en el contrato y en la Divulgación del cierre. Confirme que el donante es aceptable.",
     "example": {
       "setting": "Anexo de regalo de plusvalía del contrato de compra y el crédito del vendedor o el ajuste de precio en la Divulgación del cierre",
-      "text": "Un padre o una madre de muestra podría vender una vivienda tasada en un ejemplo de $300,000 a un hijo o una hija por $250,000, un regalo de plusvalía de $50,000. Se exige una carta de regalo. La plusvalía es un crédito en la transacción, no efectivo con antigüedad, y no puede usarse como reservas. Muéstrela en el contrato y en la Divulgación del cierre, y confirme que el donante es aceptable. Cifras de ejemplo."
+      "text": "Un padre o una madre de muestra podría vender una vivienda tasada en un ejemplo de $300,000 a un hijo o una hija por $250,000, un regalo de plusvalía de $50,000. Se exige una carta de regalo. La plusvalía es un crédito en la transacción, no efectivo con antigüedad, y no puede usarse como reservas. Muéstrela en el contrato y en la Divulgación del cierre, y confirme que el donante es aceptable. No cuente la plusvalía como efectivo para el cierre en el banco. Cifras de ejemplo."
     }
   }
 }
