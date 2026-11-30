@@ -1651,6 +1651,22 @@
     "partId": "cfpb"
   },
   {
+    "id": "cfpb-security-instrument",
+    "label": "CFPB security instrument",
+    "title": "CFPB \u2014 What can I expect in the mortgage closing process?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/im-about-to-close-on-a-real-estate-purchase-transaction-with-a-mortgage-what-can-expect-in-the-mortgage-closing-process-en-1905/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-how-to-avoid-foreclosure",
+    "label": "CFPB how to avoid foreclosure",
+    "title": "CFPB \u2014 How to avoid foreclosure",
+    "url": "https://www.consumerfinance.gov/consumer-tools/mortgages/how-to-avoid-foreclosure/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
     "id": "fema-flood",
     "label": "FEMA flood insurance",
     "title": "FEMA National Flood Insurance Program",
