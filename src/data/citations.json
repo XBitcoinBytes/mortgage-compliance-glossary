@@ -1667,6 +1667,30 @@
     "partId": "cfpb"
   },
   {
+    "id": "cfpb-credit-inquiry",
+    "label": "CFPB credit inquiry",
+    "title": "CFPB \u2014 What happens when a mortgage lender checks my credit?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-exactly-happens-when-a-mortgage-lender-checks-my-credit-en-2005/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-gift-funds",
+    "label": "CFPB gift funds",
+    "title": "CFPB \u2014 Where can I get money for a down payment on a home?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/where-can-i-get-money-for-a-down-payment-on-a-home-en-123/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-mortgage-credit-score",
+    "label": "CFPB mortgage credit score",
+    "title": "CFPB \u2014 Does my credit score affect my ability to get a mortgage loan or the mortgage rate I pay?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/does-my-credit-score-affect-my-ability-to-get-a-mortgage-loan-or-the-mortgage-rate-i-pay-en-319/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
     "id": "fema-flood",
     "label": "FEMA flood insurance",
     "title": "FEMA National Flood Insurance Program",

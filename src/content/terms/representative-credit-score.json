@@ -14,7 +14,8 @@
     "text": "If example scores are 700, 720, and 742, the single-borrower representative score under the usual middle-of-three method in Fannie Mae B3-5.1-02 is 720. That section also states the lower-of-two rule when a repository is missing and the rule for multiple borrowers. The representative score drives eligibility and pricing in the matrix. Desktop Underwriter uses the scores submitted. A mis-selected score can make an ineligible loan look eligible. Example figures. Confirm the current section when a score is missing."
   },
   "citations": [
-    "fannie-b3-5-1-02"
+    "fannie-b3-5-1-02",
+    "cfpb-mortgage-credit-score"
   ],
   "related": [
     "co-borrower",
