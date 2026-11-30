@@ -14,7 +14,8 @@
     "text": "A sample payment might include an example monthly MIP of $120. A borrower should not be told the premium drops at 80 percent loan-to-value unless the current HUD letter says that for that loan. MIP is not PMI and does not follow the Homeowners Protection Act schedule. Disclose the monthly MIP in the payment, do not call it PMI, and confirm the current duration before promising an end date. Example figures, not the current HUD rate."
   },
   "citations": [
-    "hud-4000-1"
+    "hud-4000-1",
+    "cfpb-mortgage-insurance"
   ],
   "related": [
     "borrower-paid-mortgage-insurance",

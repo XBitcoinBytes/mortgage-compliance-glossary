@@ -11,7 +11,8 @@
     "text": "A sample borrower with example income of $6,000 and debts of $2,400 would have a DTI of 40 percent. Fannie Mae B3-6-02 describes the ratio and says the maximum depends on the transaction and Desktop Underwriter. There is no single legal maximum for every mortgage, and 43 percent should not be quoted as a universal cap; that figure was tied to older qualified-mortgage rules and is not a universal current cutoff. The qualifying payment may be higher than the payment in the first year of an ARM or a buydown. Example figures."
   },
   "citations": [
-    "fannie-b3-6-02"
+    "fannie-b3-6-02",
+    "cfpb-dti"
   ],
   "related": [
     "debt-to-income-ratio",

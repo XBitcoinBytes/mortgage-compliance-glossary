@@ -1627,6 +1627,30 @@
     "partId": "cfpb"
   },
   {
+    "id": "ftc-unfairness",
+    "label": "FTC Policy Statement on Unfairness",
+    "title": "FTC \u2014 Policy Statement on Unfairness",
+    "url": "https://www.ftc.gov/legal-library/browse/ftc-policy-statement-unfairness",
+    "kind": "agency-guide",
+    "partId": "ftc"
+  },
+  {
+    "id": "cfpb-mortgage-insurance",
+    "label": "CFPB mortgage insurance",
+    "title": "CFPB \u2014 What is mortgage insurance and how does it work?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-mortgage-insurance-and-how-does-it-work-en-1953/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-dti",
+    "label": "CFPB debt-to-income ratio",
+    "title": "CFPB \u2014 What is a debt-to-income ratio?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
     "id": "fema-flood",
     "label": "FEMA flood insurance",
     "title": "FEMA National Flood Insurance Program",
