@@ -14,7 +14,8 @@
     "text": "A sample margin of 2.75 percentage points added to an example index of 4.20 percent points to 6.95 percent before caps. The margin is a term of the note and is part of the ARM disclosures under Regulation Z. It does not change when the index changes, and it is not a lender credit or a discount point. It should be visible to the borrower before they lock. Example figures."
   },
   "citations": [
-    "reg-1026-37"
+    "reg-1026-37",
+    "cfpb-arm-margin"
   ],
   "related": [
     "adjustable-rate-mortgage",

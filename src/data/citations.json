@@ -1611,6 +1611,22 @@
     "partId": "cfpb"
   },
   {
+    "id": "cfpb-arm-margin",
+    "label": "CFPB ARM index and margin",
+    "title": "CFPB \u2014 For an adjustable-rate mortgage, what are the index and margin, and how do they work?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-abusiveness",
+    "label": "CFPB policy statement on abusiveness",
+    "title": "CFPB \u2014 Policy Statement on Abusive Acts or Practices",
+    "url": "https://www.consumerfinance.gov/compliance/supervisory-guidance/policy-statement-on-abusiveness/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
     "id": "fema-flood",
     "label": "FEMA flood insurance",
     "title": "FEMA National Flood Insurance Program",
