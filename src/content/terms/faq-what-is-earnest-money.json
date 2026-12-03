@@ -11,7 +11,7 @@
     "text": "A sample contract might require example earnest money of $5,000, later credited against cash to close on page 3 of the Closing Disclosure. The contract says when you get the deposit back if the sale fails. The Closing Disclosure shows it as a credit under 12 CFR 1026.38. The lender still has to source the deposit if it is a large deposit or part of the funds to close. A cancelled check or the escrow receipt is the usual proof. It is not the lender's escrow account for taxes, and it is not the down payment if the down payment is larger. Example figures."
   },
   "citations": [
-    "practice-file",
+    "fannie-b3-4-3-09",
     "reg-1026-38"
   ],
   "related": [
@@ -21,7 +21,7 @@
     "purchase-agreement",
     "source-of-funds"
   ],
-  "reviewed": "2026-11-25",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "¿Qué es el dinero de arras?",
     "aliases": [],

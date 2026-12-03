@@ -118,25 +118,35 @@ export function resolvedCitations(term: Term): Citation[] {
     .filter((citation): citation is Citation => Boolean(citation));
 }
 
-export function termsCitingPart(partId: string): Term[] {
-  return getTerms().filter((term) =>
-    term.citations.some((id) => citationMap.get(id)?.partId === partId),
-  );
+export function isIndustryTerm(term: Term): boolean {
+  return term.sourceStatus === "industry-term";
 }
 
-export function partCounts(): Map<string, number> {
-  const counts = new Map<string, number>();
-  for (const part of parts) counts.set(part.id, termsCitingPart(part.id).length);
-  return counts;
+export function resolvedRelatedReading(term: Term): Citation[] {
+  return (term.relatedReading ?? [])
+    .map((id) => citationMap.get(id))
+    .filter((citation): citation is Citation => Boolean(citation));
 }
 
+/** Part ids a term is listed under. Industry terms are listed under the "practice" group. */
 export function partIdsForTerm(term: Term): string[] {
   const ids = new Set<string>();
   for (const id of term.citations) {
     const partId = citationMap.get(id)?.partId;
     if (partId) ids.add(partId);
   }
+  if (isIndustryTerm(term)) ids.add("practice");
   return [...ids];
+}
+
+export function termsCitingPart(partId: string): Term[] {
+  return getTerms().filter((term) => partIdsForTerm(term).includes(partId));
+}
+
+export function partCounts(): Map<string, number> {
+  const counts = new Map<string, number>();
+  for (const part of parts) counts.set(part.id, termsCitingPart(part.id).length);
+  return counts;
 }
 
 export function searchRecords(): SearchRecord[] {

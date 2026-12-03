@@ -14,8 +14,7 @@
     "text": "A sample reinstatement might be an example $6,400 of missed payments and allowed costs. The note and state foreclosure law state whether reinstatement is available and until when. A servicer must quote the amount accurately. Regulation X does not create a universal reinstatement right, but a wrongful refusal can be a notice of error, and loss-mitigation duties continue. A forbearance or repayment plan is a different agreement. Example figures."
   },
   "citations": [
-    "practice-file",
-    "reg-1024-41"
+    "fannie-form-3023-20"
   ],
   "related": [
     "acceleration",
@@ -24,7 +23,7 @@
     "foreclosure",
     "loss-mitigation"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Rehabilitación",
     "aliases": [
@@ -37,5 +36,8 @@
       "setting": "Monto exigido para rehabilitar el préstamo y detener la aceleración, cuando el pagaré o la ley estatal lo permite",
       "text": "Una rehabilitación de muestra podría ser un ejemplo de $6,400 de pagos no realizados y costos permitidos. El pagaré y la ley estatal de ejecución hipotecaria indican si la rehabilitación está disponible y hasta cuándo. El administrador debe cotizar el monto con exactitud. El Reglamento X no crea un derecho universal de rehabilitación, pero una negativa indebida puede ser un aviso de error, y los deberes de mitigación de pérdidas continuan. Una moratoria o un plan de pago es un acuerdo distinto. Cifras de ejemplo."
     }
-  }
+  },
+  "relatedReading": [
+    "reg-1024-41"
+  ]
 }

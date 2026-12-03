@@ -56,6 +56,10 @@ export interface Term {
   complianceNotes: string;
   example: ExampleBlock;
   citations: string[];
+  /** "industry-term": desk vocabulary that no single primary source defines. Such a term has no citations. */
+  sourceStatus?: "industry-term";
+  /** Closest official material for a term that is not the definition itself. Shown as "Related reading". */
+  relatedReading?: string[];
   related: string[];
   reviewed: string;
   reviewFlag?: string;

@@ -11,8 +11,7 @@
     "text": "A sample genuine cash to close of an example $24,000 should be wired only after you call the settlement agent at a number you look up. The Closing Disclosure tells you the amount. The settlement agent tells you where to send it. Those are different documents. Confirm the amount and the bank with the agent by phone. Do not rely on wiring instructions that arrive only by email. Example figures."
   },
   "citations": [
-    "practice-cfpb",
-    "cfpb-owning"
+    "cfpb-closing-scams"
   ],
   "related": [
     "cash-to-close",
@@ -20,7 +19,7 @@
     "closing-wire-fraud",
     "settlement-agent"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "¿Cómo evito el fraude de transferencia en el cierre?",
     "aliases": [],
@@ -31,5 +30,8 @@
       "setting": "Llamada a un número conocido antes de cualquier transferencia del efectivo para el cierre",
       "text": "Un efectivo para el cierre genuino de muestra de un ejemplo de $24,000 debe transferirse solo después de que usted llame al agente de liquidación a un número que usted busque. La Divulgación del cierre le indica el monto. El agente de liquidación le indica a donde enviarlo. Son documentos distintos. Confirme el monto y el banco con el agente por teléfono. No confie en instrucciones de transferencia que lleguen solo por correo electrónico. Cifras de ejemplo."
     }
-  }
+  },
+  "relatedReading": [
+    "cfpb-owning"
+  ]
 }

@@ -304,11 +304,27 @@
     "url": "https://ofac.treasury.gov/"
   },
   {
+    "id": "garn",
+    "label": "12 USC 1701j-3 / 12 CFR Part 191",
+    "short": "Due-on-sale law",
+    "name": "Garn-St Germain Act and the OCC due-on-sale rule",
+    "summary": "The federal statute and OCC rule that let lenders enforce due-on-sale clauses and list the transfers a lender may not use them against.",
+    "url": "https://uscode.house.gov/us/usc/t12/s1701j-3/"
+  },
+  {
+    "id": "uniform",
+    "label": "Uniform instruments",
+    "short": "Uniform instruments",
+    "name": "Fannie Mae / Freddie Mac uniform instruments",
+    "summary": "The standard notes and security instruments used for conventional loans. Section numbers differ from one state form to the next, so each citation names the form it was read in.",
+    "url": "https://singlefamily.fanniemae.com/fannie-mae-legal-documents"
+  },
+  {
     "id": "practice",
-    "label": "Industry practice",
-    "short": "Practice",
-    "name": "File practice and market vocabulary",
-    "summary": "Terms that desks use \u2014 clear to close, prior-to-doc, float-down \u2014 when no single regulation defines the phrase. The citation is the closest official source, marked industry practice.",
+    "label": "Industry term",
+    "short": "Industry terms",
+    "name": "Industry terms with no single primary source",
+    "summary": "Desk and market vocabulary, such as clear to close, float-down, and rate lock, that no single regulation or agency page defines. Each entry carries the label \u201cIndustry term \u2014 no single primary source\u201d and lists the closest official material as related reading, not as the definition.",
     "url": "https://selling-guide.fanniemae.com/"
   }
 ]

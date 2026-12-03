@@ -12,7 +12,7 @@ Add or improve terms used in mortgage origination, underwriting, disclosure, or 
 
 - a plain-language definition
 - an illustrative file or form example
-- at least one primary-source citation (a regulation, statute, or agency guide)
+- at least one primary-source citation (a regulation, statute, or agency guide), or, for desk vocabulary that no single source defines, `"sourceStatus": "industry-term"` with no citations (optionally `relatedReading` for the closest official material)
 - a Spanish rendering that follows [CFPB mortgage terminology](https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_spanish-style-guide-glossary.pdf) where the Bureau has published a term
 
 ## Data format

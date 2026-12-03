@@ -13,11 +13,7 @@
     "setting": "Note and Loan Estimate, page 3, the creditor to whom the obligation is initially payable",
     "text": "A sample note might be payable to Harbor Correspondent Lending and later sold, while the Loan Estimate named Harbor as creditor on an example $275,000 loan. Creditor status follows 12 CFR 1026.2: the person to whom the obligation is initially payable. Regulation X defines table funding separately in 12 CFR 1024.2. A correspondent uses its own warehouse line and is identified as the lender on the note and the Loan Estimate. Compensation and disclosure duties attach to that creditor and to any loan originators it employs. Example figures."
   },
-  "citations": [
-    "reg-1026-2",
-    "reg-1024-2",
-    "practice-file"
-  ],
+  "citations": [],
   "related": [
     "creditor",
     "mortgage-broker",
@@ -25,7 +21,7 @@
     "table-funding",
     "wholesale-lending"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Prestamista corresponsal",
     "aliases": [],
@@ -36,5 +32,10 @@
       "setting": "Pagaré y Estimación del préstamo, página 3, el acreedor a quien la obligación es inicialmente pagadera",
       "text": "Un pagaré de muestra podría ser pagadero a Harbor Correspondent Lending y venderse después, mientras que la Estimación del préstamo nombró a Harbor como acreedor en un préstamo de ejemplo de $275,000. La condición de acreedor sigue 12 CFR 1026.2: la persona a quien la obligación es pagadera inicialmente. El Reglamento X define el financiamiento en mesa por separado en 12 CFR 1024.2. Un corresponsal usa su propia línea de almacén y se identifica como el prestamista en el pagaré y en la Estimación del préstamo. Los deberes de compensación y de divulgación se adhieren a ese acreedor y a cualquier originador del préstamo que emplee. Cifras de ejemplo."
     }
-  }
+  },
+  "sourceStatus": "industry-term",
+  "relatedReading": [
+    "reg-1026-2",
+    "reg-1024-2"
+  ]
 }

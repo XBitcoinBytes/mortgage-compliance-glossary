@@ -354,6 +354,7 @@ html[data-theme="dark"] .pills a[aria-current="page"] {
   font-weight: 700;
 }
 .badge.flag { border-color: var(--clay); color: var(--clay); }
+.badge.industry { text-transform: none; letter-spacing: 0.02em; }
 h1.term { font-size: clamp(2.4rem, 5vw, 3.6rem); margin: 0.2rem 0; }
 .aka { margin: 0 0 0.8rem; color: var(--ink-soft); }
 .cross-name { font-family: var(--serif); font-style: italic; }
@@ -397,6 +398,8 @@ html:not([data-view="borrower"]) .pro-panel[data-open="false"] .pro-body { displ
 .source-list li { padding-bottom: 0.7rem; border-bottom: 1px solid var(--line); }
 .source-list a { font-weight: 700; }
 .kind { color: var(--ink-soft); font-size: 0.85rem; margin-left: 0.35rem; }
+.industry-note { margin: 0 0 0.9rem; }
+.related-reading-h { font-size: 1rem; margin: 1.1rem 0 0.6rem; }
 .rail h2 { font-size: 1.15rem; margin: 0 0 0.4rem; }
 .rail ol, .rail ul { margin: 0 0 1.2rem; padding-left: 1.1rem; }
 .rail li { margin: 0.35rem 0; }

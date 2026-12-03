@@ -13,10 +13,7 @@
     "setting": "Loan Estimate, page 3, the creditor's own loan originator, and page 2, Section A",
     "text": "A sample retail Section A might show a $1,295 origination fee on an example $350,000 loan, with the creditor's employee named as originator. Retail does not exempt the file from 12 CFR 1026.36. Individual originators may not be paid based on a term of the transaction. The same TRID timing, tolerance, and ability-to-repay rules apply as in wholesale. Example figures."
   },
-  "citations": [
-    "reg-1026-36",
-    "practice-file"
-  ],
+  "citations": [],
   "related": [
     "loan-officer",
     "loan-originator-compensation",
@@ -24,7 +21,7 @@
     "origination-charges",
     "wholesale-lending"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Originación minorista",
     "aliases": [],
@@ -35,5 +32,9 @@
       "setting": "Estimación del préstamo, página 3, el originador del propio acreedor, y página 2, Sección A",
       "text": "Una Sección A minorista de muestra puede mostrar una tarifa de originación de $1,295 sobre un préstamo de ejemplo de $350,000, con el empleado del acreedor nombrado como originador. El canal minorista no exime el expediente de 12 CFR 1026.36. Los originadores individuales no pueden pagarse con base en un término de la transacción. Las mismas reglas TRID de plazos, tolerancia y capacidad de pago aplican que en el mayoreo. Cifras de ejemplo."
     }
-  }
+  },
+  "sourceStatus": "industry-term",
+  "relatedReading": [
+    "reg-1026-36"
+  ]
 }

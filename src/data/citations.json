@@ -1915,5 +1915,117 @@
     "partId": "1026",
     "cfpbUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/2/#a-6",
     "interpUrl": "https://www.consumerfinance.gov/rules-policy/regulations/1026/2/#2-a-6-Interp"
+  },
+  {
+    "id": "usc-12-1701j-3",
+    "label": "12 USC 1701j-3(b)(1), (d)",
+    "title": "Garn-St Germain Act \u00a7 341 \u2014 lender may enforce due-on-sale clauses; transfers a lender may not act on (residential property of fewer than five units)",
+    "url": "https://uscode.house.gov/us/usc/t12/s1701j-3/",
+    "kind": "statute",
+    "partId": "garn"
+  },
+  {
+    "id": "cfr-12-191-5",
+    "label": "12 CFR 191.5(b)",
+    "title": "OCC \u2014 Limitation on exercise of due-on-sale clauses (transfers a lender may not act on)",
+    "url": "https://www.ecfr.gov/current/title-12/chapter-I/part-191/section-191.5",
+    "kind": "regulation",
+    "partId": "garn"
+  },
+  {
+    "id": "usc-12-2608",
+    "label": "12 USC 2608",
+    "title": "RESPA \u00a7 9 \u2014 a seller may not require that title insurance be bought from a particular title company",
+    "url": "https://uscode.house.gov/us/usc/t12/s2608/",
+    "kind": "statute",
+    "partId": "respa"
+  },
+  {
+    "id": "fannie-form-3023-19",
+    "label": "Form 3023 \u00a7 19",
+    "title": "Fannie Mae/Freddie Mac uniform security instrument (Michigan Mortgage, Form 3023) \u2014 \u00a7 19 Transfer of the Property or a Beneficial Interest in Borrower (due-on-sale). Section numbers differ by state form",
+    "url": "https://singlefamily.fanniemae.com/fannie-mae-legal-documents",
+    "kind": "agency-guide",
+    "partId": "uniform"
+  },
+  {
+    "id": "fannie-form-3023-20",
+    "label": "Form 3023 \u00a7 20",
+    "title": "Fannie Mae/Freddie Mac uniform security instrument (Michigan Mortgage, Form 3023) \u2014 \u00a7 20 Borrower\u2019s Right to Reinstate the Loan after Acceleration. Section numbers differ by state form",
+    "url": "https://singlefamily.fanniemae.com/fannie-mae-legal-documents",
+    "kind": "agency-guide",
+    "partId": "uniform"
+  },
+  {
+    "id": "fannie-form-3023-26",
+    "label": "Form 3023 \u00a7 26",
+    "title": "Fannie Mae/Freddie Mac uniform security instrument (Michigan Mortgage, Form 3023) \u2014 \u00a7 26 Acceleration; Remedies. Section numbers differ by state form",
+    "url": "https://singlefamily.fanniemae.com/fannie-mae-legal-documents",
+    "kind": "agency-guide",
+    "partId": "uniform"
+  },
+  {
+    "id": "fannie-form-3200-1",
+    "label": "Form 3200 \u00a7 1",
+    "title": "Fannie Mae/Freddie Mac Multistate Fixed Rate Note (Form 3200) \u2014 \u00a7 1 Borrower\u2019s Promise to Pay",
+    "url": "https://singlefamily.fanniemae.com/media/document/pdf/legal-documents/form-3200",
+    "kind": "agency-guide",
+    "partId": "uniform"
+  },
+  {
+    "id": "fannie-b8-3-01",
+    "label": "B8-3-01",
+    "title": "Fannie Mae Selling Guide \u2014 Notes for Conventional Mortgages",
+    "url": "https://selling-guide.fanniemae.com/sel/b8-3-01/notes-conventional-mortgages",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b7-2-01",
+    "label": "B7-2-01",
+    "title": "Fannie Mae Selling Guide \u2014 Provision of Title Insurance",
+    "url": "https://selling-guide.fanniemae.com/sel/b7-2-01/provision-title-insurance",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b7-2-03",
+    "label": "B7-2-03",
+    "title": "Fannie Mae Selling Guide \u2014 General Title Insurance Coverage",
+    "url": "https://selling-guide.fanniemae.com/sel/b7-2-03/general-title-insurance-coverage",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "fannie-b3-4-3-09",
+    "label": "B3-4.3-09",
+    "title": "Fannie Mae Selling Guide \u2014 Earnest Money Deposit",
+    "url": "https://selling-guide.fanniemae.com/sel/b3-4.3-09/earnest-money-deposit",
+    "kind": "agency-guide",
+    "partId": "fannie"
+  },
+  {
+    "id": "hud-4000-1-ii-a-1-b-5",
+    "label": "HUD 4000.1 II.A.1.b(5)",
+    "title": "FHA Single Family Housing Policy Handbook 4000.1 \u2014 Ordering Title Commitments",
+    "url": "https://www.hud.gov/program_offices/housing/sfh/handbook_4000-1",
+    "kind": "agency-guide",
+    "partId": "fha"
+  },
+  {
+    "id": "cfpb-lenders-title-insurance",
+    "label": "CFPB lender\u2019s title insurance",
+    "title": "CFPB \u2014 What is lender\u2019s title insurance?",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-lenders-title-insurance-en-163/",
+    "kind": "agency-guide",
+    "partId": "cfpb"
+  },
+  {
+    "id": "cfpb-closing-scams",
+    "label": "CFPB mortgage closing scams",
+    "title": "CFPB \u2014 Buying a home? Beware of mortgage closing scams (one-page guide)",
+    "url": "https://files.consumerfinance.gov/f/documents/cfpb_mortgages-scams_one-pager.pdf",
+    "kind": "agency-guide",
+    "partId": "cfpb"
   }
 ]

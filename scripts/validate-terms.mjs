@@ -8,6 +8,7 @@ const citations = JSON.parse(await readFile(path.join(root, "src/data/citations.
 const paths = JSON.parse(await readFile(path.join(root, "src/data/paths.json"), "utf8"));
 const trending = JSON.parse(await readFile(path.join(root, "src/data/trending.json"), "utf8"));
 const citationIds = new Set(citations.map((item) => item.id));
+const citationKinds = new Map(citations.map((item) => [item.id, item.kind]));
 const categories = new Set([
   "origination",
   "underwriting",
@@ -49,9 +50,25 @@ for (const file of files) {
     fail(`${data.slug} example must include the phrase "Example figures"`);
   }
   if (!Array.isArray(data.aliases)) fail(`${data.slug} aliases must be an array`);
-  if (!Array.isArray(data.citations) || data.citations.length < 1) fail(`${data.slug} needs at least one citation`);
+  const industryTerm = data.sourceStatus === "industry-term";
+  if (data.sourceStatus !== undefined && !industryTerm) fail(`${data.slug} sourceStatus must be "industry-term"`);
+  if (!Array.isArray(data.citations)) fail(`${data.slug} citations must be an array`);
   for (const id of data.citations ?? []) {
     if (!citationIds.has(id)) fail(`${data.slug} cites unknown id ${id}`);
+  }
+  // Every entry cites a primary source or is marked as an industry term (the homepage says so).
+  const primary = (data.citations ?? []).filter((id) => citationKinds.get(id) !== "industry-practice");
+  if (industryTerm) {
+    if ((data.citations ?? []).length > 0) fail(`${data.slug} is an industry term, so it must not list citations (use relatedReading)`);
+  } else if (primary.length < 1) {
+    fail(`${data.slug} needs at least one primary-source citation (regulation, statute, or agency guide) or sourceStatus "industry-term"`);
+  }
+  if (data.relatedReading !== undefined) {
+    if (!Array.isArray(data.relatedReading)) fail(`${data.slug} relatedReading must be an array`);
+    for (const id of data.relatedReading ?? []) {
+      if (!citationIds.has(id)) fail(`${data.slug} relatedReading has unknown id ${id}`);
+      if ((data.citations ?? []).includes(id)) fail(`${data.slug} lists ${id} as both a citation and related reading`);
+    }
   }
   if (!/^\d{4}-\d{2}-\d{2}$/.test(data.reviewed ?? "")) fail(`${data.slug} reviewed date is invalid`);
   const es = data.es;

@@ -14,8 +14,9 @@
     "text": "A sample lender's policy on an example $340,000 loan might be quoted at $1,280 in Section C if the borrower can shop, or in Section B and generally zero tolerance if the creditor requires its provider. The charge is a settlement service on the Loan Estimate. If the consumer can shop, it is Section C and the tolerance depends on whether the provider was on the written list. If the creditor requires its provider, it is Section B and generally zero tolerance. The policy amount is typically the loan amount. Endorsements the lender requires are separate charges. Example figures."
   },
   "citations": [
-    "reg-1026-37",
-    "practice-file"
+    "cfpb-lenders-title-insurance",
+    "fannie-b7-2-03",
+    "reg-1026-37"
   ],
   "related": [
     "closing-protection-letter",
@@ -27,7 +28,7 @@
     "title-commitment",
     "title-insurance"
   ],
-  "reviewed": "2026-11-25",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Póliza de título del prestamista",
     "aliases": [

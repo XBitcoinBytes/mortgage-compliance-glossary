@@ -14,8 +14,10 @@
     "text": "A sample lender's title premium might be an example $1,350 in Section C if you can shop, or in Section B if you cannot; that choice controls the tolerance bucket. On the Loan Estimate the premium sits in Section B if you cannot shop and in Section C if you can. That choice controls the tolerance bucket under 12 CFR 1026.19. The owner's policy on a purchase is disclosed in the manner 12 CFR 1026.37 requires, which is not always the full premium on the owner's line. An owner's policy might be offered at a simultaneous-issue price set by the state. Example figures, not a filed rate."
   },
   "citations": [
+    "cfpb-lenders-title-insurance",
+    "usc-12-2608",
+    "fannie-b7-2-01",
     "reg-1026-37",
-    "practice-file",
     "reg-1026-19"
   ],
   "related": [
@@ -34,7 +36,7 @@
     "title-commitment",
     "written-list-of-providers"
   ],
-  "reviewed": "2026-11-25",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Seguro de título",
     "aliases": [],

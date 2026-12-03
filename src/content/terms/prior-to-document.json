@@ -12,11 +12,7 @@
     "setting": "Condition sheet, items marked prior to document, before the closing package is ordered",
     "text": "A sample stack might mark the appraisal and an example $10,000 large-deposit source as prior to document. That label is file language, not a term defined in Regulation Z. Clearing those items does not replace the Closing Disclosure waiting period, and a condition that changes a fee should be checked against the Loan Estimate tolerances. Example figures."
   },
-  "citations": [
-    "practice-file",
-    "fannie-b3-2-11",
-    "reg-1026-19"
-  ],
+  "citations": [],
   "related": [
     "clear-to-close",
     "closing-package",
@@ -25,7 +21,7 @@
     "prior-to-funding",
     "underwriting-conditions"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Condición previa a los documentos",
     "aliases": [
@@ -38,5 +34,10 @@
       "setting": "Hoja de condiciones, puntos marcados como previos a los documentos, antes de pedir el paquete de cierre",
       "text": "Una pila de muestra puede marcar la tasación y el origen de un depósito grande de ejemplo de $10,000 como previos a los documentos. Esa etiqueta es lenguaje del expediente, no un término definido en el Reglamento Z. Completar esos puntos no reemplaza la espera de la Divulgación del cierre, y una condición que cambie un cargo debe revisarse frente a las tolerancias de la Estimación del préstamo. Cifras de ejemplo."
     }
-  }
+  },
+  "sourceStatus": "industry-term",
+  "relatedReading": [
+    "fannie-b3-2-11",
+    "reg-1026-19"
+  ]
 }

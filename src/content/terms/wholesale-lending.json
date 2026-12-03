@@ -13,10 +13,7 @@
     "setting": "Wholesale file: broker agreement plus the creditor named on the Loan Estimate, page 3",
     "text": "A sample wholesale lock might show a broker compensation election of lender-paid, 1.500 percent of an example $200,000 loan, while the consumer's Loan Estimate shows no broker fee in Section A. The channel is industry structure, not a separate disclosure form. Loan-originator compensation under 12 CFR 1026.36 still applies to the broker and to any individual originator. The wholesale creditor is responsible for the Loan Estimate if it is the creditor. Dual compensation, term-based pay, and steering rules do not relax because the file is wholesale. Example figures."
   },
-  "citations": [
-    "reg-1026-36",
-    "practice-file"
-  ],
+  "citations": [],
   "related": [
     "correspondent-lender",
     "lender-paid-compensation",
@@ -25,7 +22,7 @@
     "retail-lending",
     "table-funding"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Originación mayorista",
     "aliases": [],
@@ -36,5 +33,9 @@
       "setting": "Expediente mayorista: acuerdo del corredor más el acreedor nombrado en la Estimación del préstamo, página 3",
       "text": "Una fijación mayorista de muestra podría mostrar una elección de compensación del corredor pagada por el prestamista, el 1.500 por ciento de un préstamo de ejemplo de $200,000, mientras que la Estimación del préstamo del consumidor no muestra un cargo del corredor en la Sección A. El canal es una estructura de la industria, no un formulario de divulgación aparte. La compensación del originador bajo 12 CFR 1026.36 sigue aplicando al corredor y a cualquier originador individual. El acreedor mayorista es responsable de la Estimación del préstamo si es el acreedor. La compensación dual, el pago basado en términos y las reglas de dirección indebida no se relajan porque el expediente sea mayorista. Cifras de ejemplo."
     }
-  }
+  },
+  "sourceStatus": "industry-term",
+  "relatedReading": [
+    "reg-1026-36"
+  ]
 }

@@ -12,10 +12,7 @@
     "setting": "Internal status clear to close in the loan origination system, after conditions are cleared",
     "text": "A sample system note might change an example file to clear to close on Tuesday, with consummation not before Friday because of the disclosure wait. The status is industry file practice. The Closing Disclosure rules in 12 CFR 1026.19(f) still control when consummation may occur. A file can be clear to close and still have to wait until the third precise business day after the consumer receives the Closing Disclosure. A new condition, such as a fresh credit inquiry, can take the status away. The days are example figures. Example figures, not a quote or a legal limit."
   },
-  "citations": [
-    "practice-file",
-    "reg-1026-19-f-1-ii"
-  ],
+  "citations": [],
   "related": [
     "approve-eligible",
     "closing-disclosure",
@@ -27,7 +24,7 @@
     "underwriting-conditions",
     "verbal-verification-of-employment"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Autorización para cerrar",
     "aliases": [
@@ -40,5 +37,9 @@
       "setting": "Estado interno de autorización para cerrar en el sistema de originación, después de levantar las condiciones",
       "text": "Una nota de sistema de muestra puede cambiar un expediente de ejemplo a autorización para cerrar el martes, con consumación no antes del viernes por la espera de la divulgación. El estado es una práctica de expediente de la industria. Las reglas de la Divulgación del cierre en 12 CFR 1026.19(f) siguen controlando cuándo puede ocurrir la consumación. Un expediente puede tener autorización para cerrar y todavía tener que esperar hasta el tercer día hábil específico después de que el consumidor reciba la Divulgación del cierre. Una condición nueva, como una consulta de crédito reciente, puede quitar el estado. Los días son cifras de ejemplo. Cifras de ejemplo, no una cotización ni un límite legal."
     }
-  }
+  },
+  "sourceStatus": "industry-term",
+  "relatedReading": [
+    "reg-1026-19-f-1-ii"
+  ]
 }

@@ -14,10 +14,7 @@
     "setting": "Closing Disclosure, page 3, prorations of taxes, dues, or rents",
     "text": "A sample tax proration might credit the buyer an example $640 for the seller's share of the current period, on page 3 of the Closing Disclosure. 12 CFR 1026.38 shows prorations in the summaries of transactions. A tax proration can be a credit to the buyer or to the seller depending on whether the tax was already paid. The annual escrow deposit in Section G is a different collection. Do not count the same tax both as a proration and as an extra prepaid without looking at the bills. Example figures."
   },
-  "citations": [
-    "reg-1026-38",
-    "practice-file"
-  ],
+  "citations": [],
   "related": [
     "cash-to-close",
     "closing-disclosure",
@@ -26,7 +23,7 @@
     "seller-closing-disclosure",
     "seller-credits"
   ],
-  "reviewed": "2026-11-25",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Prorrateos",
     "aliases": [],
@@ -37,5 +34,9 @@
       "setting": "Divulgación del cierre, página 3, prorrateos de impuestos, cuotas o rentas",
       "text": "Un prorrateo de impuestos de muestra podría acreditar al comprador un ejemplo de $640 por la parte del vendedor del período actual, en la página 3 de la Divulgación del cierre. 12 CFR 1026.38 muestra los prorrateos en los resúmenes de transacciones. Un prorrateo de impuestos puede ser un crédito al comprador o al vendedor según si el impuesto ya se pagó. El depósito anual de la cuenta de depósito en garantía en la Sección G es una recaudación distinta. No cuente el mismo impuesto como prorrateo y como un prepago extra sin revisar las facturas. Cifras de ejemplo."
     }
-  }
+  },
+  "sourceStatus": "industry-term",
+  "relatedReading": [
+    "reg-1026-38"
+  ]
 }

@@ -5,9 +5,11 @@ import {
   displayName,
   excerpt,
   getTerms,
+  isIndustryTerm,
   pathsForTerm,
   relatedTerms,
   resolvedCitations,
+  resolvedRelatedReading,
 } from "../lib/content";
 import { hrefFor, t } from "../lib/i18n";
 import { buildPhrases, linkDefinition, linkedSlugs } from "../lib/autolink";
@@ -33,6 +35,8 @@ const notes = es ? term.es.complianceNotes : term.complianceNotes;
 const example = es ? term.es.example : term.example;
 const aliases = es ? term.es.aliases : term.aliases;
 const sources = resolvedCitations(term);
+const industryTerm = isIndustryTerm(term);
+const relatedReading = resolvedRelatedReading(term);
 const related = relatedTerms(term);
 const catalog = getTerms();
 const phrases = buildPhrases(catalog, lang);
@@ -97,6 +101,7 @@ const changing = figures.filter((f) => f.terms.includes(term.slug));
     <div class="term-kicker">
       <span class="badge">{category ? (es ? category.esLabel : category.label) : term.category}</span>
       <span>{ui.reviewed} {term.reviewed}</span>
+      {industryTerm && <span class="badge industry">{ui.industryTermLabel}</span>}
       {term.reviewFlag && <span class="badge flag">{ui.flagged}</span>}
     </div>
     <h1 class="term" lang={lang}>{name}</h1>
@@ -157,28 +162,60 @@ const changing = figures.filter((f) => f.terms.includes(term.slug));
         <button type="button" class="pro-toggle" aria-expanded="true" aria-controls="sources-body">{ui.sources}</button>
       </h2>
       <div class="pro-body" id="sources-body">
-        <ul class="source-list">
-          {
-            sources.map((source) => (
-              <li>
-                <a href={source.url} rel="noopener noreferrer">{source.label}</a>
-                <span class="kind">{kindLabel[source.kind] ?? source.kind}</span>
-                <div>{source.title}</div>
-                {source.cfpbUrl && (
-                  <div>
-                    <a href={source.cfpbUrl} rel="noopener noreferrer">{ui.cfpbText}</a>
-                    {source.interpUrl && (
-                      <>
-                        {" · "}
-                        <a href={source.interpUrl} rel="noopener noreferrer">{ui.interpText}</a>
-                      </>
+        {industryTerm && (
+          <p class="industry-note"><strong>{ui.industryTermLabel}.</strong> {ui.industryTermNote}</p>
+        )}
+        {sources.length > 0 && (
+          <ul class="source-list">
+            {
+              sources.map((source) => (
+                <li>
+                  <a href={source.url} rel="noopener noreferrer">{source.label}</a>
+                  <span class="kind">{kindLabel[source.kind] ?? source.kind}</span>
+                  <div>{source.title}</div>
+                  {source.cfpbUrl && (
+                    <div>
+                      <a href={source.cfpbUrl} rel="noopener noreferrer">{ui.cfpbText}</a>
+                      {source.interpUrl && (
+                        <>
+                          {" · "}
+                          <a href={source.interpUrl} rel="noopener noreferrer">{ui.interpText}</a>
+                        </>
+                      )}
+                    </div>
+                  )}
+                </li>
+              ))
+            }
+          </ul>
+        )}
+        {relatedReading.length > 0 && (
+          <>
+            <h3 class="related-reading-h">{ui.relatedReading}</h3>
+            <ul class="source-list related-reading">
+              {
+                relatedReading.map((source) => (
+                  <li>
+                    <a href={source.url} rel="noopener noreferrer">{source.label}</a>
+                    <span class="kind">{kindLabel[source.kind] ?? source.kind}</span>
+                    <div>{source.title}</div>
+                    {source.cfpbUrl && (
+                      <div>
+                        <a href={source.cfpbUrl} rel="noopener noreferrer">{ui.cfpbText}</a>
+                        {source.interpUrl && (
+                          <>
+                            {" · "}
+                            <a href={source.interpUrl} rel="noopener noreferrer">{ui.interpText}</a>
+                          </>
+                        )}
+                      </div>
                     )}
-                  </div>
-                )}
-              </li>
-            ))
-          }
-        </ul>
+                  </li>
+                ))
+              }
+            </ul>
+          </>
+        )}
       </div>
     </section>
     <section class="cite-panel" id="cite" aria-labelledby="cite-h">

@@ -13,10 +13,7 @@
     "setting": "The set of documents signed at closing, including the note, the security instrument, and the Closing Disclosure",
     "text": "A sample package for an example $280,000 purchase might contain the note, the deed of trust, and a five-page Closing Disclosure. The Closing Disclosure is the document with the three-day rule. The note is the promise to pay, and the security instrument is the lien. Signing the package is often consummation, if state law says so, but funding may be later. A right of rescission, if it applies, runs after the package is complete and the notices are given. Example figures for the amount only."
   },
-  "citations": [
-    "practice-file",
-    "reg-1026-38"
-  ],
+  "citations": [],
   "related": [
     "closing-disclosure",
     "confirm-receipt",
@@ -26,7 +23,7 @@
     "security-instrument",
     "settlement-agent"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Paquete de cierre",
     "aliases": [],
@@ -37,5 +34,9 @@
       "setting": "El conjunto de documentos firmados en el cierre, incluido el pagaré, el instrumento de garantía y la Divulgación del cierre",
       "text": "Un paquete de muestra para una compra de ejemplo de $280,000 podría contener el pagaré, la escritura de fideicomiso y una Divulgación del cierre de cinco páginas. La Divulgación del cierre es el documento con la regla de tres días. El pagaré es la promesa de pago, y el instrumento de garantía es el gravamen. Firmar el paquete a menudo es la consumación, si la ley estatal lo dice, pero el desembolso puede ser después. Un derecho de rescisión, si aplica, corre después de que el paquete está completo y se dan los avisos. Cifras de ejemplo solo para el monto."
     }
-  }
+  },
+  "sourceStatus": "industry-term",
+  "relatedReading": [
+    "reg-1026-38"
+  ]
 }

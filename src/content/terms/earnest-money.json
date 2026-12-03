@@ -13,8 +13,8 @@
     "text": "A sample contract might show a $5,000 earnest-money deposit credited on page 3 against an example $40,000 cash to close. Agency asset rules require the lender to verify the source when the deposit is needed to qualify, including a large deposit that funded the check. On the Closing Disclosure, the deposit reduces the cash due from the buyer. Who keeps the deposit if the contract is canceled is a contract and state-law question, not a TRID question. Example figures."
   },
   "citations": [
-    "fannie-guide",
-    "practice-file"
+    "fannie-b3-4-3-09",
+    "reg-1026-38"
   ],
   "related": [
     "cash-to-close",
@@ -25,7 +25,7 @@
     "purchase-agreement",
     "source-of-funds"
   ],
-  "reviewed": "2026-11-19",
+  "reviewed": "2026-12-02",
   "es": {
     "term": "Dinero de arras",
     "aliases": [
